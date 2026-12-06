@@ -15,3 +15,7 @@
 | Nom public | Groupe TAKATAK |
 
 > Information légale : Quadro Holdings Ltée, NEQ 1176760537.
+
+## Site web (clone de pppmtl.com)
+L'application du site est dans ce dépôt (TanStack Start). Voir `docs/CLONE-PPP-POULET-EXPRESS.md` pour l'état, les blocages et la suite.
+Commandes : `bun install` · `npx vitest run` · `npx tsc --noEmit` · `NITRO_PRESET=node-server npx vite build`. — Taktak
