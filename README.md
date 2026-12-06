@@ -15,3 +15,8 @@
 | Nom public | Groupe TAKATAK |
 
 > Information légale : Quadro Holdings Ltée, NEQ 1176760537.
+
+## Suivi
+
+- État vérifié, conflits et blocages : [docs/ETAT-VERIFIE-2026-12-05.md](docs/ETAT-VERIFIE-2026-12-05.md)
+- Calendrier de contenu janvier 2027 : [contenu/2027-01-calendrier.md](contenu/2027-01-calendrier.md) — validation : `python3 -I scripts/valider_calendrier.py contenu/2027-01-calendrier.md`
