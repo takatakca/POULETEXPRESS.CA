@@ -36,3 +36,15 @@ export function quote(id, mode, variant) {
 export function assertPublicationReady() {
   if (catalogue.publicationReady !== true) throw new Error('Catalogue non validé pour vente LIVE');
 }
+
+export function quoteMeal(id, mode, variant, meal = 'single') {
+  if (!['single','trio','combo'].includes(meal)) throw new Error('Option inconnue');
+  if (meal === 'single') return quote(id,mode,variant);
+  const eligible = (id >= 68 && id <= 83) || [97,99,102,103,104,105,106,107,108,109,111,112,113,114,115,116,117,118,119,128,129,130].includes(id);
+  if (!eligible) throw new Error('Option non admissible');
+  const item = items.find(p=>p.id===id);
+  if (item.formats ? variant !== 'Seul' : variant != null) throw new Error('Option réservée à la portion seule');
+  quote(id,mode,variant);
+  const base = Number(item.base.replace(/\D/g,'')) + (meal === 'trio' ? 500 : 700);
+  return priceCents(Math.floor(base/100)+','+String(base%100).padStart(2,'0')+' $',mode);
+}
