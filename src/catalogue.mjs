@@ -7,10 +7,25 @@ export function priceCents(base, mode) {
   const cents = Number(base.replace(/[^0-9]/g,''));
   return Math.floor((cents * (mode === 'pickup' ? 115 : 120) + 50) / 100);
 }
-export function quote(id, mode) {
+export function variantsFor(item) {
+  if (!item.formats) return [];
+  return item.formats.split(' · ').map(entry => {
+    const match = /^(.+?) : (\d+,\d{2} \$) → (\d+,\d{2} \$)$/.exec(entry);
+    if (!match) throw new Error('Format source invalide');
+    return Object.freeze({ label: match[1], base: match[2] });
+  });
+}
+export function quote(id, mode, variant) {
   const item = items.find(p => p.id === id);
   if (!item) throw new Error('Produit inconnu');
-  if (item.formats || item.category === 'Bol Choix du Chef') throw new Error('Variantes ou exception à valider');
+  if (item.category === 'Bol Choix du Chef') throw new Error('Promotion Bol à réconcilier avant vente');
+  const options = variantsFor(item);
+  if (options.length) {
+    const selected = options.find(v => v.label === variant);
+    if (!selected) throw new Error('Format explicite obligatoire');
+    return priceCents(selected.base, mode);
+  }
+  if (variant != null) throw new Error('Format inconnu');
   return priceCents(item.base, mode);
 }
 export function assertPublicationReady() {
