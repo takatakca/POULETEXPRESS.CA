@@ -19,3 +19,12 @@ test('153 formats et 306 calculs',()=>{
  assert.equal(products,50);assert.equal(count,306);
 });
 test('publication verrouillée',()=>assert.throws(assertPublicationReady));
+
+import {quoteMeal} from '../src/catalogue.mjs';
+test('options repas',()=>{
+ assert.equal(quoteMeal(111,'pickup',undefined,'trio'),1380);
+ assert.equal(quoteMeal(111,'delivery',undefined,'combo'),1680);
+ assert.equal(quoteMeal(113,'delivery','Seul','trio'),1499);
+ assert.throws(()=>quoteMeal(113,'delivery','Duo (2)','trio'));
+ assert.throws(()=>quoteMeal(30,'pickup','8"','combo'));
+});
