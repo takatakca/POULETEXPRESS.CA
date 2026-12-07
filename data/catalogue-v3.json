@@ -1,0 +1,1987 @@
+{
+  "sourceVersion": "2026-10-23",
+  "currency": "CAD",
+  "publicationReady": false,
+  "items": [
+    {
+      "id": 1,
+      "name": "6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "base": "13,99 $",
+      "formats": null,
+      "description": "6 morceaux de poulet frit croustillant ou ailes de poulet au choix, avec frites, sauce et Pepsi. Combo poulet frit avec frites et breuvage, à emporter.",
+      "visualReference": "« Croquettes De Poulet » (DAGeM8zhiKk)",
+      "notes": "MCX = morceaux; ailes ou croquettes au choix (CROQ. OU AIL)."
+    },
+    {
+      "id": 2,
+      "name": "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "10 morceaux de poulet frit croustillant ou ailes de poulet au choix, avec frites, sauce et Pepsi. Combo ailes et poulet frit avec frites et breuvage.",
+      "visualReference": "« 10 Croquettes de Poulet » (DAGknEVPXlc)",
+      "notes": "MCX = morceaux; ailes ou croquettes au choix (CROQ. OU AIL)."
+    },
+    {
+      "id": 3,
+      "name": "15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "base": "23,99 $",
+      "formats": null,
+      "description": "15 morceaux de poulet frit croustillant ou ailes de poulet au choix, avec frites, 2 sauces et Pepsi. Combo poulet frit familial avec frites et breuvage.",
+      "visualReference": "« Nos ailes de poulet » (DAGXsZOxbWo)",
+      "notes": "MCX = morceaux; ailes ou croquettes au choix (CROQ. OU AIL)."
+    },
+    {
+      "id": 4,
+      "name": "25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "base": "29,99 $",
+      "formats": null,
+      "description": "25 morceaux de poulet frit croustillant ou ailes de poulet au choix, avec frites, 3 sauces et 2 Pepsi. Grand combo poulet frit et ailes avec frites et breuvages.",
+      "visualReference": "« Nos Ails De Poulet » (DAGeNBiiBlM)",
+      "notes": "MCX = morceaux; ailes ou croquettes au choix (CROQ. OU AIL)."
+    },
+    {
+      "id": 5,
+      "name": "3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "base": "14,99 $",
+      "formats": null,
+      "description": "3 morceaux de poulet frit croustillant, avec frites, sauce, salade de choux et Pepsi. Repas poulet frit avec accompagnements et breuvage.",
+      "visualReference": "« Pilons frits poulet » (DAGXsCN9nxk)",
+      "notes": null
+    },
+    {
+      "id": 6,
+      "name": "4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "base": "17,99 $",
+      "formats": null,
+      "description": "4 morceaux de poulet frit croustillant, avec frites, sauce, salade de choux et Pepsi. Repas poulet frit avec frites, salade de choux et breuvage.",
+      "visualReference": "« 4 mcx poulet frits » (DAGkPrzVE74)",
+      "notes": null
+    },
+    {
+      "id": 7,
+      "name": "9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "base": "39,99 $",
+      "formats": null,
+      "description": "9 morceaux de poulet frit croustillant, avec frites, 2 sauces, 2 salades de choux et 3 Pepsi. Combo familial de poulet frit avec breuvages.",
+      "visualReference": "« POULET FRIT » (DAHEXXbkQV0)",
+      "notes": null
+    },
+    {
+      "id": 8,
+      "name": "15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "base": "47,99 $",
+      "formats": null,
+      "description": "15 morceaux de poulet frit croustillant, avec 2 portions de frites, 3 sauces, 2 salades de choux et 4 Pepsi. Grand combo familial de poulet frit.",
+      "visualReference": "« Repas familial poulet » (DAGZH-0fwdA)",
+      "notes": null
+    },
+    {
+      "id": 9,
+      "name": "Trio #1 — 2 hamburgers + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Trio hamburger : 2 hamburgers, frites et breuvage. Combo burger avec frites.",
+      "visualReference": "« Trio #1 — 2 hamburgers + frite + breuvage » (DAHMp5Yo98I)",
+      "notes": null
+    },
+    {
+      "id": 10,
+      "name": "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Trio cheeseburger et ailes : 1 cheeseburger, 6 ailes de poulet et breuvage. Combo burger et ailes de poulet.",
+      "visualReference": "« Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage » (DAHMpwtlvJw)",
+      "notes": null
+    },
+    {
+      "id": 11,
+      "name": "Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Trio cheeseburger double : cheeseburger double, rondelles d'oignon et breuvage. Combo burger double avec rondelles d'oignon.",
+      "visualReference": "« Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage » (DAHMp7DdEro)",
+      "notes": null
+    },
+    {
+      "id": 12,
+      "name": "Trio #4 — 2 burgers poulet + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "20,99 $",
+      "formats": null,
+      "description": "Trio burgers poulet : 2 burgers au poulet, frites et breuvage. Combo burger poulet avec frites.",
+      "visualReference": "« Trio #4 — 2 burgers poulet + frite + breuvage » (DAHMp0ZWJ1s)",
+      "notes": null
+    },
+    {
+      "id": 13,
+      "name": "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Trio burger poulet et ailes : 1 burger au poulet, 6 ailes de poulet et breuvage. Combo poulet avec burger et ailes.",
+      "visualReference": "« Trio #5 — Burger poulet + 6 ailes de poulet + breuvage » (DAHMp_s0SLA)",
+      "notes": null
+    },
+    {
+      "id": 14,
+      "name": "Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "20,99 $",
+      "formats": null,
+      "description": "Trio burger poulet mozza : burger double poulet et mozzarella, rondelles d'oignon et breuvage. Combo burger poulet avec rondelles d'oignon.",
+      "visualReference": "« Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage » (DAHMp3u2JMA)",
+      "notes": null
+    },
+    {
+      "id": 15,
+      "name": "Trio #7 — 2 hot-dogs Vapeur + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "9,50 $",
+      "formats": null,
+      "description": "Trio hot-dogs vapeur : 2 hot-dogs vapeur, frites et breuvage. Combo hot-dog de casse-croûte avec frites.",
+      "visualReference": "« Trio #7 — 2 hot-dogs Vapeur + frite + breuvage » (DAHMqSf0-d0)",
+      "notes": null
+    },
+    {
+      "id": 16,
+      "name": "Trio #8 — 2 hot-dogs Michigan + frites + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "13,99 $",
+      "formats": null,
+      "description": "Trio hot-dogs Michigan : 2 hot-dogs Michigan, frites et breuvage. Combo hot-dog de casse-croûte avec frites.",
+      "visualReference": "« Trio #8 — 2 hot-dogs Michigan + frites + breuvage » (DAHMqeQ93l0)",
+      "notes": null
+    },
+    {
+      "id": 17,
+      "name": "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "14,99 $",
+      "formats": null,
+      "description": "Trio hot-dogs suprêmes : 2 hot-dogs avec fromage et bacon, frites et breuvage. Combo hot-dog suprême avec frites.",
+      "visualReference": "« Hot-Dog Suprême — Combo » (DAHL_Dhivl0)",
+      "notes": "Aucun design Canva nommé « Trio #9 » : visuel du design Hot-Dog Suprême — Combo, même produit."
+    },
+    {
+      "id": 18,
+      "name": "Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "base": "26,99 $",
+      "formats": null,
+      "description": "Trio pitas libanais : 2 pitas au choix (shish taouk, shawarma ou gyros), 2 mini poutines et 2 breuvages. Combo pita et poutine pour deux.",
+      "visualReference": "« Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages » (DAHMtLq80OY)",
+      "notes": null
+    },
+    {
+      "id": 19,
+      "name": "Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "base": "28,99 $",
+      "formats": null,
+      "description": "Trio assiettes libanaises : 2 assiettes au choix (shish taouk, shawarma ou gyros) et 2 breuvages. Combo assiette libanaise pour deux.",
+      "visualReference": "« Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages » (DAHMtH0O860)",
+      "notes": null
+    },
+    {
+      "id": 20,
+      "name": "Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "base": "39,99 $",
+      "formats": null,
+      "description": "Trio brochettes : 2 assiettes de deux brochettes grillées, poulet ou porc, et 2 breuvages. Combo brochettes grillées pour deux.",
+      "visualReference": "« Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages » (DAHMtPznjZk)",
+      "notes": null
+    },
+    {
+      "id": 21,
+      "name": "Trio #13 — Pizza-Ghetti",
+      "category": "Trios #1 à #18",
+      "base": "21,99 $",
+      "formats": null,
+      "description": "Trio pizza-ghetti : pizza et spaghetti. Combo italien pizza et pâtes.",
+      "visualReference": "« Trio #13 — Pizza-Ghetti » (DAHMtAMpA88)",
+      "notes": null
+    },
+    {
+      "id": 22,
+      "name": "Trio #14 — Pizza César",
+      "category": "Trios #1 à #18",
+      "base": "21,99 $",
+      "formats": null,
+      "description": "Trio pizza et salade César : pizza et salade César avec laitue, parmesan et vinaigrette. Combo pizza et salade.",
+      "visualReference": "« Trio #14 — Pizza César » (DAHMtUqGifc)",
+      "notes": null
+    },
+    {
+      "id": 23,
+      "name": "Trio #15 — Pizza Lasagne",
+      "category": "Trios #1 à #18",
+      "base": "22,99 $",
+      "formats": null,
+      "description": "Trio pizza et lasagne : pizza et lasagne gratinée au fromage. Combo italien pizza et lasagne.",
+      "visualReference": "« Trio #15 — Pizza Lasagne » (DAHMtYsLz3I)",
+      "notes": null
+    },
+    {
+      "id": 24,
+      "name": "Trio #16 — Lasagne + salade du chef + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "22,99 $",
+      "formats": null,
+      "description": "Trio lasagne : lasagne gratinée, salade du chef et breuvage. Combo lasagne avec salade.",
+      "visualReference": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)",
+      "notes": null
+    },
+    {
+      "id": 25,
+      "name": "Trio #17 — Spaghetti + salade du chef + breuvage",
+      "category": "Trios #1 à #18",
+      "base": "21,99 $",
+      "formats": null,
+      "description": "Trio spaghetti : spaghetti, salade du chef et breuvage. Combo pâtes italiennes avec salade.",
+      "visualReference": "« Trio #17 — Spaghetti + salade du chef + breuvage » (DAHMtZmA_4c)",
+      "notes": null
+    },
+    {
+      "id": 26,
+      "name": "Trio #18 — Deux salades protéinées + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "base": "23,99 $",
+      "formats": null,
+      "description": "Trio salades protéinées : 2 salades avec protéine et 2 breuvages. Combo salade repas pour deux.",
+      "visualReference": "« Salade Poulet » (DAHMdbDkuEw)",
+      "notes": "Aucun design Canva nommé « Trio #18 » : visuel d'une salade protéinée de la bibliothèque FoodHub."
+    },
+    {
+      "id": 27,
+      "name": "Tacos Trio Familiale",
+      "category": "Family Combos",
+      "base": "35,99 $",
+      "formats": null,
+      "description": "Tacos format familial : tacos mexicains pour la famille. Combo tacos en grand format.",
+      "visualReference": "« Tacos Trio Familiale » (DAHMtRZ94bY)",
+      "notes": null
+    },
+    {
+      "id": 28,
+      "name": "4 Assiettes Libanais au Choix",
+      "category": "Family Combos",
+      "base": "63,99 $",
+      "formats": null,
+      "description": "4 assiettes libanaises composées au choix, avec riz et accompagnements. Combo familial de cuisine libanaise pour quatre personnes.",
+      "visualReference": "« 4 Assiettes Libanais au Choix » (DAHMtfdnuOU)",
+      "notes": null
+    },
+    {
+      "id": 29,
+      "name": "4 Pita Libanais Trio au Choix",
+      "category": "Family Combos",
+      "base": "45,99 $",
+      "formats": null,
+      "description": "4 trios de pitas libanais au choix : shish taouk, shawarma ou gyros. Combo familial de pitas libanais pour quatre personnes.",
+      "visualReference": "« 4 Pita Libanais Trio au Choix » (DAHMtfMNvc8)",
+      "notes": null
+    },
+    {
+      "id": 30,
+      "name": "Pizza Napolitaine",
+      "category": "Pizza",
+      "base": "10,00 $",
+      "formats": "10\" : 13,99 $ → 16,79 $ · 12\" : 18,25 $ → 21,90 $ · 14\" : 22,99 $ → 27,59 $",
+      "description": "Pizza napolitaine : pâte à pizza, sauce tomate et fromage fondu. Pizza italienne.",
+      "visualReference": "« Pizza 12\" » (DAHMXscE_wM)",
+      "notes": "Visuel pizza générique de la bibliothèque FoodHub; aucun design dédié à la Napolitaine."
+    },
+    {
+      "id": 31,
+      "name": "Pizza Végétarienne",
+      "category": "Pizza",
+      "base": "11,00 $",
+      "formats": "10\" : 15,99 $ → 19,19 $ · 12\" : 21,25 $ → 25,50 $ · 14\" : 25,99 $ → 31,19 $",
+      "description": "Pizza végétarienne : pâte à pizza garnie de légumes et de fromage fondu. Pizza aux légumes.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de pizza végétarienne identifié."
+    },
+    {
+      "id": 32,
+      "name": "Pizza Toute Garnie",
+      "category": "Pizza",
+      "base": "11,00 $",
+      "formats": "10\" : 15,99 $ → 19,19 $ · 12\" : 21,25 $ → 25,50 $ · 14\" : 25,99 $ → 31,19 $",
+      "description": "Pizza toute garnie : pepperoni, légumes et fromage fondu sur pâte à pizza. Pizza garnie complète.",
+      "visualReference": "« POPOULET PIZZA GARNIE 12PO » (DAGSo6qOnvo)",
+      "notes": null
+    },
+    {
+      "id": 33,
+      "name": "Pizza Pepperonata",
+      "category": "Pizza",
+      "base": "11,00 $",
+      "formats": "10\" : 15,99 $ → 19,19 $ · 12\" : 21,25 $ → 25,50 $ · 14\" : 25,99 $ → 31,19 $",
+      "description": "Pizza pepperonata au pepperoni : pâte à pizza, pepperoni et fromage fondu. Pizza au pepperoni.",
+      "visualReference": "« PPP PIZZA PEPPERONI 12 » (DAGS5ZA1DU0)",
+      "notes": "Visuel pizza pepperoni, le plus proche visuel pizza garni disponible dans Canva."
+    },
+    {
+      "id": 34,
+      "name": "Pizza Poulet",
+      "category": "Pizza",
+      "base": "11,50 $",
+      "formats": "10\" : 16,49 $ → 19,79 $ · 12\" : 21,99 $ → 26,39 $ · 14\" : 26,49 $ → 31,79 $",
+      "description": "Pizza au poulet : morceaux de poulet et fromage fondu sur pâte à pizza. Pizza poulet.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de pizza au poulet identifié."
+    },
+    {
+      "id": 35,
+      "name": "Pizza Bacon",
+      "category": "Pizza",
+      "base": "11,50 $",
+      "formats": "10\" : 16,49 $ → 19,79 $ · 12\" : 21,99 $ → 26,39 $ · 14\" : 26,49 $ → 31,79 $",
+      "description": "Pizza au bacon : bacon et fromage fondu sur pâte à pizza. Pizza bacon et fromage.",
+      "visualReference": "« 0ppp  pizza bacon 12 » (DAGS5QezcJ0)",
+      "notes": null
+    },
+    {
+      "id": 36,
+      "name": "Pizza Shawarma",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": "10\" : 16,99 $ → 20,39 $ · 12\" : 22,25 $ → 26,70 $ · 14\" : 26,99 $ → 32,39 $",
+      "description": "Pizza shawarma : viande shawarma et fromage fondu sur pâte à pizza. Pizza libanaise au shawarma.",
+      "visualReference": "« combo shawarma » (DAGRTHWSXpQ)",
+      "notes": "Visuel shawarma de la bibliothèque d'items; aucun design de pizza shawarma dédié."
+    },
+    {
+      "id": 37,
+      "name": "Pizza Shish Taouk",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": "10\" : 16,99 $ → 20,39 $ · 12\" : 22,25 $ → 26,70 $ · 14\" : 26,99 $ → 32,39 $",
+      "description": "Pizza shish taouk : poulet shish taouk mariné et grillé, fromage fondu sur pâte à pizza. Pizza libanaise au poulet.",
+      "visualReference": "« PPP combo shish taouk » (DAGRTG52Cd0)",
+      "notes": "Visuel shish taouk de la bibliothèque d'items; aucun design de pizza shish taouk dédié."
+    },
+    {
+      "id": 38,
+      "name": "Pizza Tacos",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": "10\" : 16,99 $ → 20,39 $ · 12\" : 22,25 $ → 26,70 $ · 14\" : 26,99 $ → 32,39 $",
+      "description": "Pizza tacos : garniture style tacos, épices mexicaines et fromage fondu sur pâte à pizza. Pizza mexicaine.",
+      "visualReference": "« PPPX taco » (DAGSoKzmWts)",
+      "notes": "Visuel tacos de la bibliothèque d'items; aucun design de pizza tacos dédié."
+    },
+    {
+      "id": 39,
+      "name": "Pizza Gyros",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": "10\" : 16,99 $ → 20,39 $ · 12\" : 22,25 $ → 26,70 $ · 14\" : 26,99 $ → 32,39 $",
+      "description": "Pizza gyros : viande gyros et fromage fondu sur pâte à pizza. Pizza grecque au gyros.",
+      "visualReference": "« Pita Gyros » (DAGkrYPsZ7Y)",
+      "notes": "Visuel gyros de la bibliothèque d'items; aucun design de pizza gyros dédié."
+    },
+    {
+      "id": 40,
+      "name": "Pizza Philly Steak",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": "10\" : 16,99 $ → 20,39 $ · 12\" : 22,25 $ → 26,70 $ · 14\" : 26,99 $ → 32,39 $",
+      "description": "Pizza Philly steak : steak style Philadelphie et fromage fondu sur pâte à pizza. Pizza au steak.",
+      "visualReference": "« Philly Burger — Combo » (DAHL3wfF8s8)",
+      "notes": "Visuel Philly de la bibliothèque FoodHub; aucun design de pizza Philly steak dédié."
+    },
+    {
+      "id": 41,
+      "name": "Pain Magique",
+      "category": "Pizza",
+      "base": "11,99 $",
+      "formats": null,
+      "description": "Pain magique : pain maison doré au four, spécialité de la maison. Pain en accompagnement.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva du Pain Magique identifié."
+    },
+    {
+      "id": 42,
+      "name": "Pain Magique Fromage",
+      "category": "Pizza",
+      "base": "13,99 $",
+      "formats": null,
+      "description": "Pain magique au fromage : pain maison doré garni de fromage fondu. Pain au fromage en accompagnement.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva du Pain Magique Fromage identifié."
+    },
+    {
+      "id": 43,
+      "name": "2x Pizza Petite 10\"",
+      "category": "Double 2x Pizza",
+      "base": "27,99 $",
+      "formats": null,
+      "description": "2 pizzas petites 10 pouces au choix des garnitures. Combo de deux pizzas petit format.",
+      "visualReference": "« 2x Pizza Petite 10\" » (DAGlXTdSDlI)",
+      "notes": null
+    },
+    {
+      "id": 44,
+      "name": "2x Pizza Moyenne 12\"",
+      "category": "Double 2x Pizza",
+      "base": "33,99 $",
+      "formats": null,
+      "description": "2 pizzas moyennes 12 pouces au choix des garnitures. Combo de deux pizzas format moyen.",
+      "visualReference": "« 2x Pizza Moyenne 12\" » (DAGlXS9ahE4)",
+      "notes": null
+    },
+    {
+      "id": 45,
+      "name": "2x Pizza Large 14\"",
+      "category": "Double 2x Pizza",
+      "base": "44,99 $",
+      "formats": null,
+      "description": "2 pizzas larges 14 pouces au choix des garnitures. Combo de deux pizzas grand format.",
+      "visualReference": "« 2x Pizza Large 14\" » (DAGlXV_LS48)",
+      "notes": null
+    },
+    {
+      "id": 46,
+      "name": "Combo A — Pizza Petite 10\" + petite poutine",
+      "category": "Promo Pizza",
+      "base": "24,99 $",
+      "formats": null,
+      "description": "Combo pizza et poutine : pizza petite 10 pouces et petite poutine (frites, fromage en grains, sauce). Combo pizza-poutine.",
+      "visualReference": "« Combo A — Pizza Petite 10\" + petite poutine » (DAHMtX_SnL8)",
+      "notes": null
+    },
+    {
+      "id": 47,
+      "name": "Combo B — Pizza Moyenne 12\" + moyenne poutine",
+      "category": "Promo Pizza",
+      "base": "28,99 $",
+      "formats": null,
+      "description": "Combo pizza et poutine : pizza moyenne 12 pouces et poutine moyenne (frites, fromage en grains, sauce).",
+      "visualReference": "« Combo B — Pizza Moyenne 12\" + moyenne poutine » (DAHMtg1E2L8)",
+      "notes": null
+    },
+    {
+      "id": 48,
+      "name": "Combo C — Pizza Large 14\" + grande poutine",
+      "category": "Promo Pizza",
+      "base": "34,99 $",
+      "formats": null,
+      "description": "Combo pizza et poutine : pizza large 14 pouces et grande poutine (frites, fromage en grains, sauce).",
+      "visualReference": "« Combo C — Pizza Large 14\" + grande poutine » (DAHMtoaVplU)",
+      "notes": null
+    },
+    {
+      "id": 49,
+      "name": "Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi",
+      "category": "Promo Pizza",
+      "base": "27,25 $",
+      "formats": null,
+      "description": "Combo pizza et poulet frit : pizza bambino, 2 pilons de poulet frit, salade, sauce, frites et Pepsi. Combo avec breuvage.",
+      "visualReference": "« Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi » (DAHMttQdBCg)",
+      "notes": null
+    },
+    {
+      "id": 50,
+      "name": "Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi",
+      "category": "Promo Pizza",
+      "base": "29,75 $",
+      "formats": null,
+      "description": "Combo pizza et poulet frit : pizza petite, 3 pilons de poulet frit, salade, sauce, frites et 2 Pepsi. Combo avec breuvages.",
+      "visualReference": "« Combo #2 — Pizza Petite + 3 Pilons Frit  + salade et sauce + frite + 2 Pepsi » (DAHMtglgx50)",
+      "notes": null
+    },
+    {
+      "id": 51,
+      "name": "Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "base": "35,50 $",
+      "formats": null,
+      "description": "Combo pizza et poulet frit : pizza moyenne, 4 pilons de poulet frit, salade, sauce, frites et 4 canettes de Pepsi. Combo familial avec breuvages.",
+      "visualReference": "« Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi » (DAHMthDlee0)",
+      "notes": null
+    },
+    {
+      "id": 52,
+      "name": "Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "base": "40,99 $",
+      "formats": null,
+      "description": "Combo pizza et poulet frit : pizza large, 5 pilons de poulet frit, salade, sauce, frites et 4 canettes de Pepsi. Grand combo avec breuvages.",
+      "visualReference": "« Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi » (DAHMthkStZQ)",
+      "notes": null
+    },
+    {
+      "id": 53,
+      "name": "Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi",
+      "category": "Promo Pizza",
+      "base": "27,90 $",
+      "formats": null,
+      "description": "Combo pizza et ailes : pizza bambino, 10 ailes de poulet ou 12 croquettes de poulet, et Pepsi. Combo ailes et croquettes avec breuvage.",
+      "visualReference": "« Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi » (DAHMtouyPMA)",
+      "notes": null
+    },
+    {
+      "id": 54,
+      "name": "Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi",
+      "category": "Promo Pizza",
+      "base": "30,10 $",
+      "formats": null,
+      "description": "Combo pizza et ailes : pizza petite, 12 ailes de poulet ou 15 croquettes de poulet, et 2 Pepsi. Combo ailes et croquettes avec breuvages.",
+      "visualReference": "« Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi ou 1 frite » (DAHMtq9uYxM)",
+      "notes": "Le titre du design Canva ajoute « ou 1 frite », absent du nom au menu; le nom du produit suit le menu."
+    },
+    {
+      "id": 55,
+      "name": "Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "base": "37,45 $",
+      "formats": null,
+      "description": "Combo pizza et ailes : pizza moyenne, 15 ailes de poulet ou 18 croquettes de poulet, et 4 canettes de Pepsi. Combo ailes et croquettes avec breuvages.",
+      "visualReference": "« Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi ou 2 frites » (DAHMtlIv0yQ)",
+      "notes": "Le titre du design Canva ajoute « ou 2 frites », absent du nom au menu; le nom du produit suit le menu."
+    },
+    {
+      "id": 56,
+      "name": "Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "base": "42,90 $",
+      "formats": null,
+      "description": "Combo pizza et ailes : pizza large, 20 ailes de poulet ou 25 croquettes de poulet, et 4 canettes de Pepsi. Grand combo ailes et croquettes avec breuvages.",
+      "visualReference": "« Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi ou 2 frites » (DAHMtkH-3Zw)",
+      "notes": "Le titre du design Canva ajoute « ou 2 frites », absent du nom au menu; le nom du produit suit le menu."
+    },
+    {
+      "id": 57,
+      "name": "Combo #9 — Pizza Bambino + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "base": "28,10 $",
+      "formats": null,
+      "description": "Combo pizza et sous-marin : pizza bambino, sous-marin et Pepsi. Combo avec breuvage.",
+      "visualReference": "« Combo #9 — Pizza Bambino + sous-marin + Pepsi » (DAHMtVzwtBE)",
+      "notes": null
+    },
+    {
+      "id": 58,
+      "name": "Combo #10 — Pizza Petite + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "base": "30,90 $",
+      "formats": null,
+      "description": "Combo pizza et sous-marin : pizza petite, sous-marin et Pepsi. Combo avec breuvage.",
+      "visualReference": "« Combo #10 — Pizza Petite + sous-marin + Pepsi » (DAHMtU4yIf4)",
+      "notes": null
+    },
+    {
+      "id": 59,
+      "name": "Combo #11 — Pizza Moyenne + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "base": "36,90 $",
+      "formats": null,
+      "description": "Combo pizza et sous-marin : pizza moyenne, sous-marin et Pepsi. Combo avec breuvage.",
+      "visualReference": "« Combo #11 — Pizza Moyenne + sous-marin + Pepsi » (DAHMtXpw92E)",
+      "notes": null
+    },
+    {
+      "id": 60,
+      "name": "Combo #12 — Pizza Large + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "base": "41,45 $",
+      "formats": null,
+      "description": "Combo pizza et sous-marin : pizza large, sous-marin et Pepsi. Combo avec breuvage.",
+      "visualReference": "« Combo #12 — Pizza Large + sous-marin + Pepsi » (DAHMtRukOYw)",
+      "notes": null
+    },
+    {
+      "id": 61,
+      "name": "2 Pizzas COMBO DELUXE — 2x Bambino",
+      "category": "Promo Pizza",
+      "base": "32,99 $",
+      "formats": null,
+      "description": "Combo deluxe : 2 pizzas bambino au choix des garnitures. Combo de deux pizzas petit format.",
+      "visualReference": "« 2 Pizzas COMBO DELUXE— 2x Bambino » (DAHMttZAZ6s)",
+      "notes": null
+    },
+    {
+      "id": 62,
+      "name": "2 Pizzas COMBO DELUXE — 2x Petite",
+      "category": "Promo Pizza",
+      "base": "36,45 $",
+      "formats": null,
+      "description": "Combo deluxe : 2 pizzas petites au choix des garnitures. Combo de deux pizzas.",
+      "visualReference": "« 2 Pizzas COMBO DELUXE— 2x Petite » (DAHMtocZho4)",
+      "notes": null
+    },
+    {
+      "id": 63,
+      "name": "2 Pizzas COMBO DELUXE — 2x Moyenne",
+      "category": "Promo Pizza",
+      "base": "40,45 $",
+      "formats": null,
+      "description": "Combo deluxe : 2 pizzas moyennes au choix des garnitures. Combo de deux pizzas format moyen.",
+      "visualReference": "« 2 Pizzas COMBO DELUXE— 2x Moyenne » (DAHMtubH974)",
+      "notes": null
+    },
+    {
+      "id": 64,
+      "name": "2 Pizzas COMBO DELUXE — 2x Large",
+      "category": "Promo Pizza",
+      "base": "43,95 $",
+      "formats": null,
+      "description": "Combo deluxe : 2 pizzas larges au choix des garnitures. Combo de deux pizzas grand format.",
+      "visualReference": "« 2 Pizzas COMBO DELUXE — 2x Large » (DAHMtl1uXQo)",
+      "notes": null
+    },
+    {
+      "id": 65,
+      "name": "Promo — Une pizza large 14\" (emporter seulement)",
+      "category": "Menu promotionnel",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Pizza large 14 pouces au choix : fromage, pepperoni ou champignon. Menu promotionnel, pour emporter seulement; le prix de l'affiche est indiqué + taxes.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Promotion en magasin (affiche 1) — emporter seulement."
+    },
+    {
+      "id": 66,
+      "name": "Promo — Repas familial (emporter seulement)",
+      "category": "Menu promotionnel",
+      "base": "40,99 $",
+      "formats": null,
+      "description": "Repas familial : pizza large 14 pouces (fromage, pepperoni, toute garnie ou végétarienne), 6 morceaux de poulet frit, 1 frite, 1 salade de chou et 1 sauce au choix. Menu promotionnel, pour emporter seulement; le prix de l'affiche est indiqué + taxes.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Promotion en magasin (affiche 1) — emporter seulement."
+    },
+    {
+      "id": 67,
+      "name": "Promo — Super familial (emporter seulement)",
+      "category": "Menu promotionnel",
+      "base": "59,99 $",
+      "formats": null,
+      "description": "Super familial : 2 pizzas larges 14 pouces (fromage, pepperoni, toute garnie ou végétarienne), 6 morceaux de poulet frit, 1 frite, 1 salade de chou, 1 sauce au choix et 4 breuvages. Menu promotionnel, pour emporter seulement; le prix de l'affiche est indiqué + taxes.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Promotion en magasin (affiche 1) — emporter seulement."
+    },
+    {
+      "id": 68,
+      "name": "Sous-marin Pepperoni — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Sous-marin pepperoni format 7\" : pepperoni et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 69,
+      "name": "Sous-marin Pepperoni — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,00 $",
+      "formats": null,
+      "description": "Sous-marin pepperoni format 14\" : pepperoni et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 70,
+      "name": "Sous-marin Shawarma — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,50 $",
+      "formats": null,
+      "description": "Sous-marin shawarma format 7\" : viande shawarma, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sandwich Shawarma » (DAGhU08KDVM)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 71,
+      "name": "Sous-marin Shawarma — 14\"",
+      "category": "Sous-Marins",
+      "base": "17,50 $",
+      "formats": null,
+      "description": "Sous-marin shawarma format 14\" : viande shawarma, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sandwich Shawarma » (DAGhU08KDVM)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 72,
+      "name": "Sous-marin Shish Taouk — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,50 $",
+      "formats": null,
+      "description": "Sous-marin shish taouk format 7\" : poulet shish taouk mariné et grillé, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sandwich Shish Taouk » (DAGhU4cZVl8)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 73,
+      "name": "Sous-marin Shish Taouk — 14\"",
+      "category": "Sous-Marins",
+      "base": "17,50 $",
+      "formats": null,
+      "description": "Sous-marin shish taouk format 14\" : poulet shish taouk mariné et grillé, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sandwich Shish Taouk » (DAGhU4cZVl8)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 74,
+      "name": "Sous-marin Steak — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,35 $",
+      "formats": null,
+      "description": "Sous-marin steak format 7\" : steak, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« PPP sousmarin steak » (DAGSWB8uqHI)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 75,
+      "name": "Sous-marin Steak — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,75 $",
+      "formats": null,
+      "description": "Sous-marin steak format 14\" : steak, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« PPP sousmarin steak » (DAGSWB8uqHI)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 76,
+      "name": "Sous-marin Poulet — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,35 $",
+      "formats": null,
+      "description": "Sous-marin poulet format 7\" : poulet, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sous-marin Poulet » (DAHMtuj5Rtg)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 77,
+      "name": "Sous-marin Poulet — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,75 $",
+      "formats": null,
+      "description": "Sous-marin poulet format 14\" : poulet, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sous-marin Poulet » (DAHMtuj5Rtg)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 78,
+      "name": "Sous-marin Gyros — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,35 $",
+      "formats": null,
+      "description": "Sous-marin gyros format 7\" : viande gyros, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 79,
+      "name": "Sous-marin Gyros — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,75 $",
+      "formats": null,
+      "description": "Sous-marin gyros format 14\" : viande gyros, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 80,
+      "name": "Sous-marin Tacos — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,35 $",
+      "formats": null,
+      "description": "Sous-marin tacos format 7\" : garniture tacos assaisonnée aux épices mexicaines, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sous-marin Tacos » (DAHMhfc5sSU)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 81,
+      "name": "Sous-marin Tacos — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,75 $",
+      "formats": null,
+      "description": "Sous-marin tacos format 14\" : garniture tacos assaisonnée aux épices mexicaines, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "« Sous-marin Tacos » (DAHMhfc5sSU)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 82,
+      "name": "Sous-marin Végétarienne — 7\"",
+      "category": "Sous-Marins",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Sous-marin végétarienne format 7\" : légumes grillés et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 83,
+      "name": "Sous-marin Végétarienne — 14\"",
+      "category": "Sous-Marins",
+      "base": "16,00 $",
+      "formats": null,
+      "description": "Sous-marin végétarienne format 14\" : légumes grillés et fromage, poivrons vert ou rouge, laitue, tomate, oignon et champignon dans un pain à sous-marin. Sandwich sous-marin.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Section reconstruite depuis l'affiche physique (2026-10-23) : chaque protéine × formats 7\" et 14\". TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 84,
+      "name": "Frites Maison",
+      "category": "FRITES/POUTINES",
+      "base": "4,49 $",
+      "formats": "Moyenne : 6,99 $ → 8,39 $ · Large : 9,99 $ → 11,99 $",
+      "description": "Frites maison : pommes de terre frites, dorées et croustillantes. Accompagnement de frites.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva dédié aux frites maison identifié."
+    },
+    {
+      "id": 85,
+      "name": "Poutine classique",
+      "category": "FRITES/POUTINES",
+      "base": "6,99 $",
+      "formats": "Petit (7\") : 10,85 $ → 13,02 $ · Moyen (8\") : 12,99 $ → 15,59 $ · Grande (9\") : 15,99 $ → 19,19 $",
+      "description": "Poutine classique : frites, fromage en grains et sauce à poutine. Poutine québécoise.",
+      "visualReference": "« 0PPP poutine classique 02 » (DAGSV7ALBnQ)",
+      "notes": null
+    },
+    {
+      "id": 86,
+      "name": "Poutine Tacos",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine tacos : frites, fromage en grains, sauce et garniture tacos aux épices mexicaines. Poutine mexicaine.",
+      "visualReference": "« Poutine Tacos » (DAHMQ5h1F6Y)",
+      "notes": null
+    },
+    {
+      "id": 87,
+      "name": "Poutine Toute Garnie",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine toute garnie : frites, fromage en grains, sauce et garnitures complètes. Poutine garnie.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de poutine toute garnie identifié."
+    },
+    {
+      "id": 88,
+      "name": "Poutine Gyros",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine gyros : frites, fromage en grains, sauce et viande gyros. Poutine grecque.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de poutine gyros identifié."
+    },
+    {
+      "id": 89,
+      "name": "Poutine Italienne",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine italienne : frites, fromage en grains et sauce italienne. Poutine à la sauce à spaghetti.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de poutine italienne identifié."
+    },
+    {
+      "id": 90,
+      "name": "Poutine Steak",
+      "category": "FRITES/POUTINES",
+      "base": "7,56 $",
+      "formats": null,
+      "description": "Poutine au steak : frites, fromage en grains, sauce et morceaux de steak. Poutine au bœuf.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva de poutine steak identifié."
+    },
+    {
+      "id": 91,
+      "name": "Poutine Shish Taouk",
+      "category": "FRITES/POUTINES",
+      "base": "9,25 $",
+      "formats": "Petit (7\") : 12,59 $ → 15,11 $ · Moyen (8\") : 14,69 $ → 17,63 $ · Grande (9\") : 17,69 $ → 21,23 $",
+      "description": "Poutine shish taouk : frites, fromage en grains, sauce et poulet shish taouk mariné et grillé. Poutine libanaise au poulet.",
+      "visualReference": "« Poutine Poulet Shishtaouk » (DAGfQYUWWnM)",
+      "notes": null
+    },
+    {
+      "id": 92,
+      "name": "Poutine Hot-dog",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine hot-dog : frites, fromage en grains, sauce et morceaux de hot-dog. Poutine de casse-croûte.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 93,
+      "name": "Poutine Bacon",
+      "category": "FRITES/POUTINES",
+      "base": "9,00 $",
+      "formats": "Petit (7\") : 11,99 $ → 14,39 $ · Moyen (8\") : 13,69 $ → 16,43 $ · Grande (9\") : 16,69 $ → 20,03 $",
+      "description": "Poutine au bacon : frites, fromage en grains, sauce et bacon. Poutine bacon et fromage.",
+      "visualReference": "« 0crepe poutine bacon » (DAGSV-5EUTw)",
+      "notes": null
+    },
+    {
+      "id": 94,
+      "name": "Frites Sauce",
+      "category": "FRITES/POUTINES",
+      "base": "6,74 $",
+      "formats": "Moyenne : 9,00 $ → 10,80 $ · Large : 12,00 $ → 14,40 $",
+      "description": "Frites sauce : pommes de terre frites nappées de sauce. Accompagnement de frites en sauce.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 95,
+      "name": "Frites Michigan",
+      "category": "FRITES/POUTINES",
+      "base": "8,99 $",
+      "formats": "Moyenne : 11,49 $ → 13,79 $ · Large : 13,49 $ → 16,19 $",
+      "description": "Frites Michigan : pommes de terre frites garnies façon Michigan, avec sauce. Accompagnement de frites garnies.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 96,
+      "name": "Poutine Shawarma",
+      "category": "FRITES/POUTINES",
+      "base": "9,25 $",
+      "formats": "Petit (7\") : 12,59 $ → 15,11 $ · Moyen (8\") : 14,69 $ → 17,63 $ · Grande (9\") : 17,69 $ → 21,23 $",
+      "description": "Poutine shawarma : frites, fromage en grains, sauce et viande shawarma. Poutine libanaise.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 97,
+      "name": "Big Matt",
+      "category": "Casse-Croûte",
+      "base": "10,00 $",
+      "formats": null,
+      "description": "Big Matt : hamburger avec galette de bœuf et garnitures complètes, dans un pain à burger. Burger de casse-croûte.",
+      "visualReference": "« Big Matt — Combo » (DAGkx9CbGIU)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 98,
+      "name": "Rondelles d'oignon",
+      "category": "Casse-Croûte",
+      "base": "5,99 $",
+      "formats": "Moyenne : 7,99 $ → 9,59 $ · Large : 9,99 $ → 11,99 $",
+      "description": "Rondelles d'oignon : oignons en rondelles, panés et frits. Accompagnement et entrée de casse-croûte.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 99,
+      "name": "Hot-dog Toasté",
+      "category": "Casse-Croûte",
+      "base": "2,99 $",
+      "formats": null,
+      "description": "Hot-dog toasté : saucisse dans un pain à hot-dog toasté. Hot-dog de casse-croûte.",
+      "visualReference": "« Hot-Dog Toasté — Combo » (DAHL_NOq_ps)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 100,
+      "name": "Samoussa 2(MCX)",
+      "category": "Casse-Croûte",
+      "base": "4,50 $",
+      "formats": null,
+      "description": "Samoussas (2 morceaux) : pâte frite garnie d'une farce assaisonnée aux épices. Bouchée et entrée.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 101,
+      "name": "Empanadas",
+      "category": "Casse-Croûte",
+      "base": "4,50 $",
+      "formats": null,
+      "description": "Empanadas : chaussons de pâte dorés avec garniture. Bouchée latino-américaine, en entrée ou en collation.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 102,
+      "name": "Végé Burger",
+      "category": "Casse-Croûte",
+      "base": "8,30 $",
+      "formats": null,
+      "description": "Végé burger : galette végétarienne et garnitures dans un pain à burger. Burger végétarien de casse-croûte.",
+      "visualReference": "« Végé Burger » (DAHMttEYzTk)",
+      "notes": null
+    },
+    {
+      "id": 103,
+      "name": "Burger Poulet",
+      "category": "Casse-Croûte",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Burger au poulet : filet de poulet doré et garnitures dans un pain à burger. Burger poulet de casse-croûte.",
+      "visualReference": "« Burger Poulet — Seul » (DAHLx5Ro0vY)",
+      "notes": null
+    },
+    {
+      "id": 104,
+      "name": "Burger Poisson",
+      "category": "Casse-Croûte",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Burger au poisson : filet de poisson doré et croustillant, garnitures, dans un pain à burger. Burger de poisson de casse-croûte.",
+      "visualReference": "« Burger Poisson — Seul » (DAHLxpyDKFg)",
+      "notes": null
+    },
+    {
+      "id": 105,
+      "name": "Philly Burger",
+      "category": "Casse-Croûte",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Burger Philly : bœuf style Philadelphie, fromage fondu et garnitures dans un pain à burger. Hamburger au steak et fromage.",
+      "visualReference": "« Philly Burger — Seul » (DAHL32H1mGc)",
+      "notes": null
+    },
+    {
+      "id": 106,
+      "name": "Sloppy Joe",
+      "category": "Casse-Croûte",
+      "base": "9,00 $",
+      "formats": null,
+      "description": "Sloppy Joe : préparation de bœuf haché en sauce dans un pain à burger. Burger de bœuf haché américain.",
+      "visualReference": "« Sloppy Joe — Combo » (DAHL371Xw7I)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 107,
+      "name": "Hot-dog Vapeur",
+      "category": "Casse-Croûte",
+      "base": "2,29 $",
+      "formats": null,
+      "description": "Hot-dog vapeur : saucisse dans un pain à hot-dog cuit à la vapeur. Hot-dog de casse-croûte québécois.",
+      "visualReference": "« Hot-Dog Vapeur — Combo » (DAHL_AITXHU)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 108,
+      "name": "Hot-dog Michigan",
+      "category": "Casse-Croûte",
+      "base": "4,79 $",
+      "formats": null,
+      "description": "Hot-dog Michigan : saucisse avec sauce à la viande style Michigan dans un pain à hot-dog. Hot-dog de casse-croûte.",
+      "visualReference": "« Hot-Dog Michigan — Combo » (DAHL-0kk318)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 109,
+      "name": "Hot-dog Suprême",
+      "category": "Casse-Croûte",
+      "base": "5,25 $",
+      "formats": null,
+      "description": "Hot-dog suprême : saucisse avec garnitures complètes, fromage et bacon, dans un pain à hot-dog. Hot-dog garni de casse-croûte.",
+      "visualReference": "« Hot-Dog Suprême — Combo » (DAHL_Dhivl0)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 110,
+      "name": "Pâté jamaïcain",
+      "category": "Casse-Croûte",
+      "base": "3,50 $",
+      "formats": null,
+      "description": "Pâté jamaïcain : chausson de pâte dorée avec farce épicée. Bouchée des Caraïbes, en entrée.",
+      "visualReference": "« 0ppp pate jamaicain » (DAGUasMzmqo)",
+      "notes": null
+    },
+    {
+      "id": 111,
+      "name": "Hamburger",
+      "category": "Casse-Croûte",
+      "base": "7,00 $",
+      "formats": null,
+      "description": "Hamburger : galette de bœuf et garnitures dans un pain à burger. Burger de casse-croûte.",
+      "visualReference": "« Hamburger — Combo » (DAHL35J-HY4)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 112,
+      "name": "Cheeseburger",
+      "category": "Casse-Croûte",
+      "base": "8,30 $",
+      "formats": null,
+      "description": "Cheeseburger : galette de bœuf avec fromage fondu et garnitures dans un pain à burger. Burger au fromage de casse-croûte.",
+      "visualReference": "« Cheeseburger — Combo » (DAHLx4FFkvY)",
+      "notes": "Visuel de la série casse-croûte de la bibliothèque d'items FoodHub."
+    },
+    {
+      "id": 113,
+      "name": "Pita / Wrap Shish Taouk",
+      "category": "Pita / Wrap / Assiette",
+      "base": "7,49 $",
+      "formats": "Duo (2) : 20,99 $ → 25,19 $",
+      "description": "Pita shish taouk : poulet shish taouk mariné et grillé, roulé dans un pain pita avec garnitures. Wrap libanais au poulet.",
+      "visualReference": "« Pita/Wrap Shish Taouk » (DAHMKV4rOnc)",
+      "notes": null
+    },
+    {
+      "id": 114,
+      "name": "Pita / Wrap Viande Tacos",
+      "category": "Pita / Wrap / Assiette",
+      "base": "9,49 $",
+      "formats": "Duo (2) : 22,99 $ → 27,59 $",
+      "description": "Pita viande tacos : viande tacos assaisonnée aux épices mexicaines, roulée dans un pain pita. Wrap tacos.",
+      "visualReference": "« Pita / Wrap Viande Tacos » (DAHMLVvrpm4)",
+      "notes": null
+    },
+    {
+      "id": 115,
+      "name": "Pita / Wrap Souvlaki Porc",
+      "category": "Pita / Wrap / Assiette",
+      "base": "8,99 $",
+      "formats": "Duo (2) : 22,99 $ → 27,59 $",
+      "description": "Pita souvlaki de porc : porc souvlaki grillé, roulé dans un pain pita avec garnitures. Wrap grec au porc.",
+      "visualReference": "« Pita / Wrap Souvlaki Porc » (DAHMLQ6hgus)",
+      "notes": null
+    },
+    {
+      "id": 116,
+      "name": "Pita / Wrap Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "base": "7,49 $",
+      "formats": "Duo (2) : 20,99 $ → 25,19 $",
+      "description": "Pita shawarma : viande shawarma, roulée dans un pain pita avec garnitures. Wrap libanais au shawarma.",
+      "visualReference": "« Pita / Wrap Shawarma » (DAHMLVQBscU)",
+      "notes": null
+    },
+    {
+      "id": 117,
+      "name": "Pita / Wrap Gyros",
+      "category": "Pita / Wrap / Assiette",
+      "base": "8,49 $",
+      "formats": "Duo (2) : 21,99 $ → 26,39 $",
+      "description": "Pita gyros : viande gyros, roulée dans un pain pita avec garnitures. Wrap grec au gyros.",
+      "visualReference": "« Pita / Wrap Gyros » (DAHMLa4slP0)",
+      "notes": null
+    },
+    {
+      "id": 118,
+      "name": "Pita / Wrap Souvlaki Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "base": "8,99 $",
+      "formats": "Duo (2) : 22,99 $ → 27,59 $",
+      "description": "Pita souvlaki de poulet : poulet souvlaki grillé, roulé dans un pain pita avec garnitures. Wrap grec au poulet.",
+      "visualReference": "« Pita / Wrap Souvlaki Poulet » (DAHMLRIJ6p4)",
+      "notes": null
+    },
+    {
+      "id": 119,
+      "name": "Pita / Wrap Végétarien",
+      "category": "Pita / Wrap / Assiette",
+      "base": "8,00 $",
+      "formats": "Duo (2) : 21,50 $ → 25,80 $",
+      "description": "Pita végétarien : légumes et garnitures végétariennes, roulés dans un pain pita. Wrap végétarien.",
+      "visualReference": "« Pita / Wrap Végétarien » (DAHMLamntNg)",
+      "notes": null
+    },
+    {
+      "id": 120,
+      "name": "Assiette Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "base": "14,99 $",
+      "formats": null,
+      "description": "Assiette shawarma : viande shawarma, riz et accompagnements. Assiette libanaise au shawarma.",
+      "visualReference": "« Assiette Shawarma poulet avec pepsi » (DAGMYsnvSGg)",
+      "notes": null
+    },
+    {
+      "id": 121,
+      "name": "Assiette Shish Taouk",
+      "category": "Pita / Wrap / Assiette",
+      "base": "14,99 $",
+      "formats": null,
+      "description": "Assiette shish taouk : poulet shish taouk mariné et grillé, riz et accompagnements. Assiette libanaise au poulet.",
+      "visualReference": "« Assiette Pita Poulet » (DAGhThOpc5o)",
+      "notes": "Visuel de la famille assiettes libanaises de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 122,
+      "name": "Assiette Viande Tacos",
+      "category": "Pita / Wrap / Assiette",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Assiette viande tacos : viande tacos assaisonnée, riz et accompagnements. Assiette mexicaine.",
+      "visualReference": "« Assiette Viande Tacos » (DAHMLkixNaw)",
+      "notes": null
+    },
+    {
+      "id": 123,
+      "name": "Assiette Gyros",
+      "category": "Pita / Wrap / Assiette",
+      "base": "15,99 $",
+      "formats": null,
+      "description": "Assiette gyros : viande gyros, riz et accompagnements. Assiette grecque au gyros.",
+      "visualReference": "« Assiette Pita Gyros » (DAGhTrg2paU)",
+      "notes": null
+    },
+    {
+      "id": 124,
+      "name": "Assiette Souvlaki Porc",
+      "category": "Pita / Wrap / Assiette",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Assiette souvlaki de porc : brochette de porc grillée, riz et accompagnements. Assiette grecque au porc.",
+      "visualReference": "« Assiette Pita Porc » (DAGhTsmrlPo)",
+      "notes": "Visuel de la famille assiettes souvlaki de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 125,
+      "name": "Assiette Souvlaki Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Assiette souvlaki de poulet : brochette de poulet grillée, riz et accompagnements. Assiette grecque au poulet.",
+      "visualReference": "« Assiette Souvlaki Poulet » (DAHMLtGVvzA)",
+      "notes": null
+    },
+    {
+      "id": 126,
+      "name": "Assiette Végétarien",
+      "category": "Pita / Wrap / Assiette",
+      "base": "15,50 $",
+      "formats": null,
+      "description": "Assiette végétarienne : légumes, riz et accompagnements végétariens. Assiette repas sans viande.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 127,
+      "name": "Assiette Mixte — Shish Taouk & Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "base": "15,99 $",
+      "formats": null,
+      "description": "Assiette mixte shish taouk et shawarma : poulet shish taouk mariné et viande shawarma, riz et accompagnements. Assiette libanaise mixte.",
+      "visualReference": "à identifier",
+      "notes": "Au menu DoorDash, le nom est orthographié « Assiettxe Mixte » (coquille du marchand); le nom corrigé « Assiette Mixte » est retenu. Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 128,
+      "name": "Pita / Wrap Mixte — Shish Taouk & Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "base": "8,49 $",
+      "formats": "Duo (2) : 21,99 $ → 26,39 $",
+      "description": "Pita mixte shish taouk et shawarma : poulet shish taouk et viande shawarma, roulés dans un pain pita avec garnitures. Wrap libanais mixte.",
+      "visualReference": "« Pita / Wrap Mixte — Shish Taouk & Shawarma » (DAHMLh2ammw)",
+      "notes": null
+    },
+    {
+      "id": 129,
+      "name": "Brochette de Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "base": "5,00 $",
+      "formats": "Assiette : 15,99 $ → 19,19 $ · Duo (2) : 21,99 $ → 26,39 $",
+      "description": "Brochette de poulet grillée, à l'unité. Protéine grillée pour pita, assiette ou duo; servie avec laitue, tomate, oignons, mayonnaise, sauce à l'ail ou sauce tzatziki selon la formule.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Rangée du tableau Pita / Wrap de l'affiche; TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 130,
+      "name": "Brochette de Porc",
+      "category": "Pita / Wrap / Assiette",
+      "base": "5,00 $",
+      "formats": "Assiette : 15,99 $ → 19,19 $ · Duo (2) : 21,99 $ → 26,39 $",
+      "description": "Brochette de porc grillée, à l'unité. Protéine grillée pour pita, assiette ou duo; servie avec laitue, tomate, oignons, mayonnaise, sauce à l'ail ou sauce tzatziki selon la formule.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Rangée du tableau Pita / Wrap de l'affiche; TRIO (+5,00 $) et COMBO (+7,00 $) en options."
+    },
+    {
+      "id": 131,
+      "name": "Salade Grecque",
+      "category": "Salades",
+      "base": "12,49 $",
+      "formats": "Large : 15,49 $ → 18,59 $",
+      "description": "Salade grecque : laitue, tomates, concombre, olives et fromage feta. Salade méditerranéenne.",
+      "visualReference": "« Salade Grecque » (DAHMdfOGFNw)",
+      "notes": null
+    },
+    {
+      "id": 132,
+      "name": "Salade Steak",
+      "category": "Salades",
+      "base": "12,00 $",
+      "formats": "Large : 15,00 $ → 18,00 $",
+      "description": "Salade au steak : salade verte avec morceaux de steak grillé. Salade repas protéinée au bœuf.",
+      "visualReference": "« Salade Steak » (DAHMdQXLNj0)",
+      "notes": null
+    },
+    {
+      "id": 133,
+      "name": "Salade Shish Taouk",
+      "category": "Salades",
+      "base": "12,00 $",
+      "formats": "Large : 15,00 $ → 18,00 $",
+      "description": "Salade shish taouk : salade verte avec poulet shish taouk mariné et grillé. Salade repas libanaise au poulet.",
+      "visualReference": "« Salade Shish Taouk » (DAHMdS27jZw)",
+      "notes": null
+    },
+    {
+      "id": 134,
+      "name": "Salade Shawarma",
+      "category": "Salades",
+      "base": "12,00 $",
+      "formats": "Large : 15,00 $ → 18,00 $",
+      "description": "Salade shawarma : poulet shawarma grillé, laitue, tomates, concombre, oignon rouge et sauce à l'ail. Salade repas au poulet, cuisine libanaise et méditerranéenne.",
+      "visualReference": "« Salade Shawarma » (DAHMtxjZfaw)",
+      "notes": null
+    },
+    {
+      "id": 135,
+      "name": "Salade Poulet",
+      "category": "Salades",
+      "base": "12,00 $",
+      "formats": "Large : 15,00 $ → 18,00 $",
+      "description": "Salade au poulet : salade verte avec poulet grillé. Salade repas au poulet.",
+      "visualReference": "« Salade Poulet » (DAHMdbDkuEw)",
+      "notes": null
+    },
+    {
+      "id": 136,
+      "name": "Salade Gyros",
+      "category": "Salades",
+      "base": "12,00 $",
+      "formats": "Large : 15,00 $ → 18,00 $",
+      "description": "Salade gyros : salade verte avec viande gyros. Salade repas grecque.",
+      "visualReference": "« Salade Gyros » (DAHMdVMSp4g)",
+      "notes": null
+    },
+    {
+      "id": 137,
+      "name": "Salade César",
+      "category": "Salades",
+      "base": "10,50 $",
+      "formats": "Large : 13,50 $ → 16,20 $",
+      "description": "Salade César : laitue, parmesan et vinaigrette crémeuse. Salade d'entrée et accompagnement.",
+      "visualReference": "« Salade César » (DAHMdWqW5rw)",
+      "notes": null
+    },
+    {
+      "id": 138,
+      "name": "Salade Maison",
+      "category": "Salades",
+      "base": "9,50 $",
+      "formats": "Large : 12,50 $ → 15,00 $",
+      "description": "Salade maison : salade verte et légumes frais. Salade d'entrée et accompagnement.",
+      "visualReference": "« Salade Maison » (DAHMdciSYPY)",
+      "notes": null
+    },
+    {
+      "id": 139,
+      "name": "Nachos Steak",
+      "category": "Mexicain",
+      "base": "15,99 $",
+      "formats": null,
+      "description": "Nachos au steak : croustilles de maïs, morceaux de steak, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "visualReference": "« Nachos Poulet » (DAHMt6xh1U4)",
+      "notes": "Visuel de la famille nachos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 140,
+      "name": "Quesadillas Steak",
+      "category": "Mexicain",
+      "base": "12,99 $",
+      "formats": null,
+      "description": "Quesadillas au steak : tortilla grillée avec steak et fromage fondu. Quesadilla mexicaine au bœuf.",
+      "visualReference": "« PPP quesadillas » (DAGShPTU9-0)",
+      "notes": "Classée sous Sous-Marins dans l'ancien fichier de référence; l'extraction complète du menu (2026-10-22) la range dans la catégorie Mexicain."
+    },
+    {
+      "id": 141,
+      "name": "Tacos Boeuf (Viande Hache)",
+      "category": "Mexicain",
+      "base": "4,29 $",
+      "formats": "Paquet de 3 : 10,87 $ → 13,04 $",
+      "description": "Tacos au bœuf haché : tortilla garnie de bœuf haché assaisonné. Tacos mexicain au bœuf.",
+      "visualReference": "« Tacos Boeuf » (DAHL_-9YXhM)",
+      "notes": null
+    },
+    {
+      "id": 142,
+      "name": "Quesadillas Bœuf",
+      "category": "Mexicain",
+      "base": "12,49 $",
+      "formats": null,
+      "description": "Quesadillas au bœuf : tortilla grillée avec bœuf et fromage fondu. Quesadilla mexicaine.",
+      "visualReference": "« X quesadillas » (DAGQkcYeLV0)",
+      "notes": "Classée sous Sous-Marins dans l'ancien fichier de référence; l'extraction complète du menu (2026-10-22) la range dans la catégorie Mexicain."
+    },
+    {
+      "id": 143,
+      "name": "Quesadillas Poulet",
+      "category": "Mexicain",
+      "base": "12,99 $",
+      "formats": null,
+      "description": "Quesadillas au poulet : tortilla grillée avec poulet et fromage fondu. Quesadilla mexicaine au poulet.",
+      "visualReference": "« Quesadillas Poulet » (DAHL_0qquXc)",
+      "notes": null
+    },
+    {
+      "id": 144,
+      "name": "Nachos Bœuf",
+      "category": "Mexicain",
+      "base": "14,99 $",
+      "formats": null,
+      "description": "Nachos au bœuf : croustilles de maïs, bœuf assaisonné, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "visualReference": "« Nachos Poulet » (DAHMt6xh1U4)",
+      "notes": "Visuel de la famille nachos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 145,
+      "name": "Nachos Poulet",
+      "category": "Mexicain",
+      "base": "15,99 $",
+      "formats": null,
+      "description": "Nachos au poulet : croustilles de maïs, poulet, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "visualReference": "« Nachos Poulet » (DAHMt6xh1U4)",
+      "notes": null
+    },
+    {
+      "id": 146,
+      "name": "Tacos Haricots Noir",
+      "category": "Mexicain",
+      "base": "3,89 $",
+      "formats": "Paquet de 3 : 9,67 $ → 11,60 $",
+      "description": "Tacos aux haricots noirs : tortilla garnie de haricots noirs assaisonnés. Tacos végétarien mexicain.",
+      "visualReference": "« Tacos Haricots Noir » (DAHL_vASbfk)",
+      "notes": null
+    },
+    {
+      "id": 147,
+      "name": "Tacos Poulet",
+      "category": "Mexicain",
+      "base": "4,79 $",
+      "formats": "Paquet de 3 : 12,87 $ → 15,44 $",
+      "description": "Tacos au poulet : tortilla garnie de poulet assaisonné. Tacos mexicain au poulet.",
+      "visualReference": "« Tacos Poulet » (DAHL_xHfJn4)",
+      "notes": null
+    },
+    {
+      "id": 148,
+      "name": "Tacos Steak",
+      "category": "Mexicain",
+      "base": "4,79 $",
+      "formats": "Paquet de 3 : 12,87 $ → 15,44 $",
+      "description": "Tacos au steak : tortilla garnie de morceaux de steak assaisonnés. Tacos mexicain au bœuf.",
+      "visualReference": "« Tacos Steak » (DAHL_x_l5IQ)",
+      "notes": null
+    },
+    {
+      "id": 149,
+      "name": "Quesadillas Haricots Noirs",
+      "category": "Mexicain",
+      "base": "11,49 $",
+      "formats": null,
+      "description": "Quesadillas aux haricots noirs : tortilla grillée avec haricots noirs et fromage fondu. Quesadilla végétarienne mexicaine.",
+      "visualReference": "« pita X quesadillas » (DAGShPdZbCU)",
+      "notes": "Visuel de la famille quesadillas de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 150,
+      "name": "Burritos Haricots Noirs",
+      "category": "Mexicain",
+      "base": "8,49 $",
+      "formats": null,
+      "description": "Burrito aux haricots noirs : tortilla roulée avec haricots noirs et garnitures. Burrito végétarien mexicain.",
+      "visualReference": "« Burrito » (DAGe4Zf7T_c)",
+      "notes": "Visuel de la famille burritos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 151,
+      "name": "Burritos Bœuf",
+      "category": "Mexicain",
+      "base": "9,49 $",
+      "formats": null,
+      "description": "Burrito au bœuf : tortilla roulée avec bœuf assaisonné et garnitures. Burrito mexicain au bœuf.",
+      "visualReference": "« Burrito » (DAGe4Zf7T_c)",
+      "notes": "Visuel de la famille burritos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 152,
+      "name": "Burritos Poulet",
+      "category": "Mexicain",
+      "base": "9,99 $",
+      "formats": null,
+      "description": "Burrito au poulet : tortilla roulée avec poulet et garnitures. Burrito mexicain au poulet.",
+      "visualReference": "« Burritos Poulet » (DAHL_9j2NX8)",
+      "notes": null
+    },
+    {
+      "id": 153,
+      "name": "Burritos Steak",
+      "category": "Mexicain",
+      "base": "9,99 $",
+      "formats": null,
+      "description": "Burrito au steak : tortilla roulée avec morceaux de steak et garnitures. Burrito mexicain au bœuf.",
+      "visualReference": "« Burrito » (DAGe4Zf7T_c)",
+      "notes": "Visuel de la famille burritos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 154,
+      "name": "Nachos Haricots Noirs",
+      "category": "Mexicain",
+      "base": "11,49 $",
+      "formats": null,
+      "description": "Nachos aux haricots noirs : croustilles de maïs, haricots noirs, fromage fondu et garnitures. Plateau de nachos végétariens.",
+      "visualReference": "« Nachos Poulet » (DAHMt6xh1U4)",
+      "notes": "Visuel de la famille nachos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 155,
+      "name": "Nachos Fromage en Sauce",
+      "category": "Mexicain",
+      "base": "9,99 $",
+      "formats": null,
+      "description": "Nachos fromage en sauce : croustilles de maïs nappées de sauce au fromage. Plateau de nachos au fromage.",
+      "visualReference": "« Nachos Poulet » (DAHMt6xh1U4)",
+      "notes": "Visuel de la famille nachos de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 156,
+      "name": "Lasagne",
+      "category": "Spaghetti / Lasagne",
+      "base": "16,99 $",
+      "formats": null,
+      "description": "Lasagne : feuilles de pâtes en étages, sauce et fromage gratiné au four. Plat de pâtes italien.",
+      "visualReference": "« Trio #16 — Lasagne + salade du chef + breuvage » (DAHMtQfs-p4)",
+      "notes": "Visuel de la famille lasagne de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 157,
+      "name": "Spaghetti gratinée",
+      "category": "Spaghetti / Lasagne",
+      "base": "15,99 $",
+      "formats": null,
+      "description": "Spaghetti gratiné : spaghetti avec sauce, gratiné au fromage au four. Plat de pâtes italien gratiné.",
+      "visualReference": "« PPP spaghetti sauce viande » (DAGSVdprqfQ)",
+      "notes": null
+    },
+    {
+      "id": 158,
+      "name": "Spaghetti régulière",
+      "category": "Spaghetti / Lasagne",
+      "base": "11,99 $",
+      "formats": null,
+      "description": "Spaghetti : pâtes spaghetti servies avec sauce. Plat de pâtes italien.",
+      "visualReference": "« PPP spaghetti sauce viande » (DAGSVdprqfQ)",
+      "notes": null
+    },
+    {
+      "id": 159,
+      "name": "Gâteau Nutella",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau au Nutella : gâteau au chocolat et à la pâte de noisettes Nutella. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Nutella » (DAHL9nVzPPI)",
+      "notes": null
+    },
+    {
+      "id": 160,
+      "name": "Cheesecake Oreo",
+      "category": "Desserts",
+      "base": "8,25 $",
+      "formats": null,
+      "description": "Cheesecake Oreo : gâteau au fromage avec biscuits Oreo et croûte de biscuits au chocolat. Dessert.",
+      "visualReference": "« 0ppp Gâteau au fromage » (DAGUaol_E04)",
+      "notes": "Visuel de la famille gâteaux au fromage de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 161,
+      "name": "Gâteau Skor",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau Skor : gâteau au caramel et au chocolat Skor. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Skor » (DAHL9mSLfUM)",
+      "notes": null
+    },
+    {
+      "id": 162,
+      "name": "Gâteau Oréo",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau Oréo : gâteau aux biscuits Oréo et à la crème, au chocolat. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Oreo » (DAHL9plnJ9g)",
+      "notes": null
+    },
+    {
+      "id": 163,
+      "name": "Gâteau Citron",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau au citron : gâteau parfumé au citron. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Citron » (DAHL9XjjKT4)",
+      "notes": null
+    },
+    {
+      "id": 164,
+      "name": "Gâteau Carotte",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau aux carottes : gâteau épicé aux carottes. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Carotte » (DAHL9VEucdc)",
+      "notes": null
+    },
+    {
+      "id": 165,
+      "name": "Gâteau Amaretto",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau à l'amaretto : gâteau parfumé à l'amande et à l'amaretto. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Amaretto » (DAHL55tt8ek)",
+      "notes": null
+    },
+    {
+      "id": 166,
+      "name": "Gâteau Ferrero Rocher",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau Ferrero Rocher : gâteau au chocolat et aux noisettes Ferrero Rocher. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Ferrero Rocher » (DAHL9WKzVpo)",
+      "notes": null
+    },
+    {
+      "id": 167,
+      "name": "Gâteau Red Velvet",
+      "category": "Desserts",
+      "base": "7,99 $",
+      "formats": null,
+      "description": "Gâteau red velvet : gâteau au cacao avec glaçage crémeux. Dessert et pâtisserie.",
+      "visualReference": "« Gâteau Red Velvet » (DAHL9gi8-94)",
+      "notes": null
+    },
+    {
+      "id": 168,
+      "name": "Cheesecake Fraise",
+      "category": "Desserts",
+      "base": "8,25 $",
+      "formats": null,
+      "description": "Cheesecake à la fraise : gâteau au fromage avec fraises. Dessert.",
+      "visualReference": "« 0ppp Gâteau au fromage » (DAGUaol_E04)",
+      "notes": "Visuel de la famille gâteaux au fromage de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 169,
+      "name": "Cheesecake Amaretto",
+      "category": "Desserts",
+      "base": "8,25 $",
+      "formats": null,
+      "description": "Cheesecake à l'amaretto : gâteau au fromage parfumé à l'amande et à l'amaretto. Dessert.",
+      "visualReference": "« 0ppp Gâteau au fromage » (DAGUaol_E04)",
+      "notes": "Visuel de la famille gâteaux au fromage de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 170,
+      "name": "Cheesecake Pistache",
+      "category": "Desserts",
+      "base": "8,25 $",
+      "formats": null,
+      "description": "Cheesecake à la pistache : gâteau au fromage à la pistache. Dessert.",
+      "visualReference": "« 0ppp Gâteau au fromage » (DAGUaol_E04)",
+      "notes": "Visuel de la famille gâteaux au fromage de la bibliothèque d'items FoodHub; aucun visuel dédié à ce produit précis identifié."
+    },
+    {
+      "id": 171,
+      "name": "Crêpe",
+      "category": "Desserts",
+      "base": "10,00 $",
+      "formats": null,
+      "description": "Crêpe : crêpe dorée préparée à la commande. Dessert et déjeuner.",
+      "visualReference": "« Crêpe » (DAHL5fgj6JY)",
+      "notes": null
+    },
+    {
+      "id": 172,
+      "name": "Gaufre",
+      "category": "Desserts",
+      "base": "13,00 $",
+      "formats": null,
+      "description": "Gaufre : gaufre dorée et croustillante. Dessert et déjeuner.",
+      "visualReference": "« 0ppp mtl nord gaufres » (DAGSMVNAiQU)",
+      "notes": null
+    },
+    {
+      "id": 173,
+      "name": "Gâteau entier — au choix",
+      "category": "Desserts",
+      "base": "58,95 $",
+      "formats": null,
+      "description": "Gâteau entier au choix : Skor, Oreo, citron, carotte, Nutella, Amaretto, Ferrero Rocher ou red velvet. Gâteau complet à emporter, format entier.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 174,
+      "name": "Cheesecake entier — au choix",
+      "category": "Desserts",
+      "base": "60,00 $",
+      "formats": null,
+      "description": "Cheesecake entier au choix : fraise, Oreo, Amaretto ou pistache. Gâteau au fromage complet à emporter, format entier.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 175,
+      "name": "Slush",
+      "category": "Breuvages",
+      "base": "3,42 $",
+      "formats": "Moyen : 3,90 $ → 4,68 $ · Grand : 4,53 $ → 5,44 $",
+      "description": "Slush : breuvage de glace pilée aromatisé aux fruits. Breuvage glacé, servi froid.",
+      "visualReference": "« PITA X slush » (DAGSXYjbG3g)",
+      "notes": null
+    },
+    {
+      "id": 176,
+      "name": "Root Beer",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Root beer : breuvage à la racinette, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 177,
+      "name": "7UP",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "7UP : breuvage citron-lime, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 178,
+      "name": "Orange Crush",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Orange Crush : breuvage à l'orange, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 179,
+      "name": "Cream Soda",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Cream soda : breuvage à la vanille, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 180,
+      "name": "Ginger Ale",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Ginger ale : breuvage au gingembre, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 181,
+      "name": "Coca-Cola / Coke",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Coca-Cola : breuvage cola, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 182,
+      "name": "Bouteille d'eau",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Bouteille d'eau : eau en bouteille, servie froide.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 183,
+      "name": "Pepsi",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Pepsi : breuvage cola, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 184,
+      "name": "Diet Pepsi",
+      "category": "Breuvages",
+      "base": "3,00 $",
+      "formats": null,
+      "description": "Diet Pepsi : breuvage cola diète, servi froid.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 185,
+      "name": "(1) PILON DE POULET",
+      "category": "EXTRA",
+      "base": "3,50 $",
+      "formats": null,
+      "description": "Pilon de poulet (1) : pilon de poulet frit, doré et croustillant. Extra de poulet frit en accompagnement.",
+      "visualReference": "« Pilons frits poulet » (DAGXsCN9nxk)",
+      "notes": null
+    },
+    {
+      "id": 186,
+      "name": "(1) AIL DE POULET",
+      "category": "EXTRA",
+      "base": "1,50 $",
+      "formats": null,
+      "description": "Aile de poulet (1) : aile de poulet frite, dorée et croustillante. Extra d'aile de poulet en accompagnement.",
+      "visualReference": "« Nos ailes de poulet » (DAGXsZOxbWo)",
+      "notes": "Nom tel qu'affiché au menu DoorDash."
+    },
+    {
+      "id": 187,
+      "name": "SALADE DE CHOUX",
+      "category": "EXTRA",
+      "base": "1,50 $",
+      "formats": null,
+      "description": "Salade de choux : chou râpé avec vinaigrette crémeuse. Accompagnement pour poulet frit.",
+      "visualReference": "« SALADE DE CHOUX » (DAHMt0VMHwE)",
+      "notes": null
+    },
+    {
+      "id": 188,
+      "name": "(2) FROMAGE FETA",
+      "category": "EXTRA",
+      "base": "2,79 $",
+      "formats": null,
+      "description": "Fromage feta (2 portions) : fromage feta émietté. Extra de feta pour salades et assiettes.",
+      "visualReference": "à identifier",
+      "notes": "Aucun visuel Canva identifié pour ce produit."
+    },
+    {
+      "id": 189,
+      "name": "Sauce extra",
+      "category": "EXTRA",
+      "base": "1,50 $",
+      "formats": null,
+      "description": "Sauce extra : portion de sauce supplémentaire, au choix. Extra à l'unité pour poulet frit, ailes et croquettes.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 190,
+      "name": "Extra garniture — salades",
+      "category": "EXTRA",
+      "base": "3,50 $",
+      "formats": null,
+      "description": "Extra garniture pour salade : steak, poulet, shawarma, shish taouk ou gyros. Protéine supplémentaire ajoutée à une salade.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 191,
+      "name": "Extra sauce — burgers",
+      "category": "EXTRA",
+      "base": "1,00 $",
+      "formats": null,
+      "description": "Extra sauce pour burger et hot-dog : BBQ, piquante, aigre douce, moutarde miel ou ail et miel. Sauce supplémentaire.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 192,
+      "name": "Extra pizza — Fromage",
+      "category": "EXTRA",
+      "base": "3,99 $",
+      "formats": "10\" : 4,99 $ → 5,99 $ · 12\" : 6,29 $ → 7,55 $ · 14\" : 7,49 $ → 8,99 $",
+      "description": "Extra fromage pour pizza, selon le format de la pizza : 8, 10, 12 ou 14 pouces. Fromage supplémentaire.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 193,
+      "name": "Extra pizza — Garniture",
+      "category": "EXTRA",
+      "base": "2,00 $",
+      "formats": "10\" : 3,00 $ → 3,60 $ · 12\" : 4,00 $ → 4,80 $ · 14\" : 5,00 $ → 6,00 $",
+      "description": "Extra garniture pour pizza, selon le format de la pizza : tomates, poivrons verts, olives vertes, olives noires, poivrons rouges, oignons ou champignons. Garniture supplémentaire.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 194,
+      "name": "Extra pizza — Viande",
+      "category": "EXTRA",
+      "base": "3,99 $",
+      "formats": "10\" : 4,99 $ → 5,99 $ · 12\" : 6,29 $ → 7,55 $ · 14\" : 7,49 $ → 8,99 $",
+      "description": "Extra viande pour pizza, selon le format de la pizza : viande tacos, gyros, bacon, philly steak, poulet, pepperoni, shawarma ou shish taouk. Viande supplémentaire.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": null
+    },
+    {
+      "id": 195,
+      "name": "Substitution — petite poutine",
+      "category": "EXTRA",
+      "base": "4,00 $",
+      "formats": null,
+      "description": "Substitution pour une petite poutine : remplacement de l'accompagnement d'un repas par une petite poutine. Option de substitution.",
+      "visualReference": "PHOTO : à produire (réutilisation item frère ou génération)",
+      "notes": "Option tirée de l'affiche 1 (« Substitution pour une petite poutine : 4 $ ») — ce n'est pas un plat autonome."
+    },
+    {
+      "id": 196,
+      "name": "Bol Choix du Chef — Salade régulière",
+      "category": "Bol Choix du Chef",
+      "base": "6,99 $",
+      "formats": null,
+      "description": "Bol Choix du Chef : frites, riz, salade régulière, pain pita avec sauce à salade et viande au choix du chef. Bol repas complet.",
+      "visualReference": "« Salade Maison » (DAHIan1Nxy4)",
+      "notes": "NOUVEAU (décision Matt, 2026-10-23) : le Bol est maintenant offert EN LIGNE sur DoorDash et Uber Eats avec une surcharge de +40 % sur le prix régulier (main-d'œuvre et transition), soit 6,99 $ × 1,40 = 9,79 $. En succursale, le prix régulier affiché s'applique. Angle « Too Good To Go — Choix du Chef ». (En v2, le Bol était « succursale seulement ».)"
+    },
+    {
+      "id": 197,
+      "name": "Bol Choix du Chef — Salade César",
+      "category": "Bol Choix du Chef",
+      "base": "8,99 $",
+      "formats": null,
+      "description": "Bol Choix du Chef César : frites, riz, salade César, pain pita avec sauce à salade et viande au choix du chef. Bol repas complet.",
+      "visualReference": "« SALADE César » (DAGiDzOMtUw)",
+      "notes": "NOUVEAU (décision Matt, 2026-10-23) : le Bol est maintenant offert EN LIGNE sur DoorDash et Uber Eats avec une surcharge de +40 % sur le prix régulier (main-d'œuvre et transition), soit 8,99 $ × 1,40 = 12,59 $. En succursale, le prix régulier affiché s'applique. Angle « Too Good To Go — Choix du Chef ». (En v2, le Bol était « succursale seulement ».)"
+    },
+    {
+      "id": 198,
+      "name": "Bol Choix du Chef — Salade grecque",
+      "category": "Bol Choix du Chef",
+      "base": "10,99 $",
+      "formats": null,
+      "description": "Bol Choix du Chef grecque : frites, riz, salade grecque, pain pita avec sauce à salade et viande au choix du chef. Bol repas complet.",
+      "visualReference": "« Salade Grecque » (DAGhxups01A)",
+      "notes": "NOUVEAU (décision Matt, 2026-10-23) : le Bol est maintenant offert EN LIGNE sur DoorDash et Uber Eats avec une surcharge de +40 % sur le prix régulier (main-d'œuvre et transition), soit 10,99 $ × 1,40 = 15,39 $. En succursale, le prix régulier affiché s'applique. Angle « Too Good To Go — Choix du Chef ». (En v2, le Bol était « succursale seulement ».)"
+    }
+  ]
+}
