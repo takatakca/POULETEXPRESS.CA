@@ -16,6 +16,8 @@ export function variantsFor(item) {
   });
   if ([192,193,194].includes(item.id)) options.unshift(Object.freeze({label:'8"',base:item.base}));
   if ([113,114,115,116,117,118,119,128].includes(item.id)) options.unshift(Object.freeze({label:'Seul',base:item.base}));
+  const baseLabels = {"30":"8\"","31":"8\"","32":"8\"","33":"8\"","34":"8\"","35":"8\"","36":"8\"","37":"8\"","38":"8\"","39":"8\"","40":"8\"","84":"Petit","85":"Mini","86":"Mini","87":"Mini","88":"Mini","89":"Mini","91":"Mini","92":"Mini","93":"Mini","94":"Petit","95":"Petit","96":"Mini","98":"Petit","129":"Seul","130":"Seul","131":"Petite","132":"Petite","133":"Petite","134":"Petite","135":"Petite","136":"Petite","137":"Petite","138":"Petite","141":"1 taco","146":"1 taco","147":"1 taco","148":"1 taco","175":"Petit"};
+  if (baseLabels[item.id]) options.unshift(Object.freeze({label:baseLabels[item.id],base:item.base}));
   return options;
 }
 export function quote(id, mode, variant) {
