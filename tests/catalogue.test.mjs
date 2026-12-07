@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {items,variantsFor,quote,assertPublicationReady} from '../src/catalogue.mjs';
+test('153 formats et 306 calculs',()=>{
+ let count=0, products=0;
+ for(const item of items){
+  const variants=variantsFor(item);
+  if(!variants.length) continue;
+  products++;
+  assert.equal(new Set(variants.map(v=>v.label)).size,variants.length);
+  for(const v of variants){
+   const cents=BigInt(v.base.replace(/\D/g,''));
+   for(const [mode,m] of [['pickup',115n],['delivery',120n]]){
+    assert.equal(quote(item.id,mode,v.label),Number((cents*m+50n)/100n));count++;
+   }
+  }
+  assert.throws(()=>quote(item.id,'pickup'));
+ }
+ assert.equal(products,50);assert.equal(count,306);
+});
+test('publication verrouillée',()=>assert.throws(assertPublicationReady));
