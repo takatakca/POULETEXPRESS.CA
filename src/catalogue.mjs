@@ -9,11 +9,14 @@ export function priceCents(base, mode) {
 }
 export function variantsFor(item) {
   if (!item.formats) return [];
-  return item.formats.split(' · ').map(entry => {
+  const options = item.formats.split(' · ').map(entry => {
     const match = /^(.+?) : (\d+,\d{2} \$) → (\d+,\d{2} \$)$/.exec(entry);
     if (!match) throw new Error('Format source invalide');
     return Object.freeze({ label: match[1], base: match[2] });
   });
+  if ([192,193,194].includes(item.id)) options.unshift(Object.freeze({label:'8"',base:item.base}));
+  if ([113,114,115,116,117,118,119,128].includes(item.id)) options.unshift(Object.freeze({label:'Seul',base:item.base}));
+  return options;
 }
 export function quote(id, mode, variant) {
   const item = items.find(p => p.id === id);
