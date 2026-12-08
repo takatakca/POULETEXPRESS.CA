@@ -1118,5 +1118,105 @@
       "name": "Hamburguesa con queso",
       "description": "Hamburguesa de res con queso fundido e ingredientes en pan de hamburguesa."
     }
+  },
+  "113": {
+    "en": {
+      "name": "Shish taouk pita / wrap",
+      "description": "Marinated grilled shish taouk chicken with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "114": {
+    "en": {
+      "name": "Taco meat pita / wrap",
+      "description": "Taco meat seasoned with Mexican spices, wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de carne para tacos",
+      "description": "Carne para tacos sazonada con especias mexicanas, enrollada en pan pita."
+    }
+  },
+  "115": {
+    "en": {
+      "name": "Pork souvlaki pita / wrap",
+      "description": "Grilled pork souvlaki with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de souvlaki de cerdo",
+      "description": "Souvlaki de cerdo a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "116": {
+    "en": {
+      "name": "Shawarma pita / wrap",
+      "description": "Shawarma meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de shawarma",
+      "description": "Carne de shawarma con ingredientes, enrollada en pan pita."
+    }
+  },
+  "117": {
+    "en": {
+      "name": "Gyros pita / wrap",
+      "description": "Gyros meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de gyros",
+      "description": "Carne de gyros con ingredientes, enrollada en pan pita."
+    }
+  },
+  "118": {
+    "en": {
+      "name": "Chicken souvlaki pita / wrap",
+      "description": "Grilled chicken souvlaki with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de souvlaki de pollo",
+      "description": "Souvlaki de pollo a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "119": {
+    "en": {
+      "name": "Vegetarian pita / wrap",
+      "description": "Vegetables and vegetarian toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap vegetariano",
+      "description": "Verduras e ingredientes vegetarianos enrollados en pan pita."
+    }
+  },
+  "120": {
+    "en": {
+      "name": "Shawarma plate",
+      "description": "Shawarma meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de shawarma",
+      "description": "Carne de shawarma, arroz y acompañamientos."
+    }
+  },
+  "121": {
+    "en": {
+      "name": "Shish taouk plate",
+      "description": "Marinated grilled shish taouk chicken, rice and sides."
+    },
+    "es": {
+      "name": "Plato de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "122": {
+    "en": {
+      "name": "Taco meat plate",
+      "description": "Seasoned taco meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de carne para tacos",
+      "description": "Carne para tacos sazonada, arroz y acompañamientos."
+    }
   }
 }
