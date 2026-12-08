@@ -10,6 +10,21 @@ try{
  for(const lang of ['fr','en','es']){
  await page.goto('http://localhost:'+server.address().port+'/?lang='+lang);
  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+ const delivery=page.locator('a[href="?lang='+lang+'&mode=delivery"]');
+ await delivery.click();
+ assert.equal(new URL(page.url()).searchParams.get('mode'),'delivery');
+ assert.equal(await page.locator('a[aria-current="true"]').getAttribute('href'),'?lang='+lang+'&mode=delivery');
+ const alternate=lang==='en'?'es':'en';
+ await page.locator('a[href="?lang='+alternate+'&mode=delivery"]').click();
+ assert.equal(new URL(page.url()).searchParams.get('mode'),'delivery');
+ assert.equal(await page.locator('html').getAttribute('lang'),alternate);
+ await page.locator('a[href="?lang='+alternate+'&mode=pickup"]').click();
+ assert.equal(new URL(page.url()).searchParams.get('mode'),'pickup');
+ assert.equal(await page.locator('section[id^="category-"]').count(),19);
+ assert.equal(await page.locator('article').count(),198);
+ await page.locator('a[href="#category-9"]').click();
+ assert.equal(new URL(page.url()).hash,'#category-9');
+ await page.goto('http://localhost:'+server.address().port+'/?lang='+lang);
  const dialog=page.locator('dialog[open]');assert.equal(await dialog.count(),1);
  const button=await dialog.locator('button').boundingBox(),help=await page.locator('aside').boundingBox();
  assert.ok(button&&help);
