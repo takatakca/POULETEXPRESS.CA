@@ -1,3 +1,4 @@
+import {authHandler} from './auth-http.mjs';
 import {createServer} from 'node:http';
 import {renderStorefront} from './storefront.mjs';
 import {resolveLocale,locales} from './storefront-i18n.mjs';
@@ -15,4 +16,4 @@ export function handler(req,res){
  res.setHeader('Content-Type','text/html; charset=utf-8');
  res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang));
 }
-export function start(port=3000){return createServer(handler).listen(port);}
+export function start(port=3000,authConfig={}){const auth=authHandler(authConfig);return createServer((req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);return handler(req,res);}).listen(port);}
