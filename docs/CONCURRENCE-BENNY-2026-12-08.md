@@ -1,0 +1,4 @@
+# Analyse concurrentielle — Benny & Co. — 2026-12-08
+Sources publiques : https://www.benny-co.com/ ; https://www.benny-co.com/faq/ ; https://www.benny-co.com/menu/ ; https://www.benny-co.com/commander/ .
+Concurrent sur repas poulet, poutines, bols et livraison. Le site distingue menu et commande, propose choix ramassage/livraison, recherche de succursale et vérification adresse, catégories et promotions, détails nutrition/allergènes. Les prix extraits affichent parfois 0,00 $ : aucun benchmark prix fiable. Aucun achat effectué.
+Priorités Poulet Express : sélecteur canal visible, catégories et recherche, validation adresse/zone avant paiement, photos authentiques, informations allergènes validées (ne pas inventer), options repas, confirmation commande. Différenciation : catalogue diversifié et trois langues. Aucun avantage commercial non mesuré revendiqué. Ces recommandations ne constituent pas des fonctions déjà livrées.
