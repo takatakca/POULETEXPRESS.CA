@@ -718,5 +718,105 @@
       "name": "Sándwich submarino de shish taouk — 7 pulgadas",
       "description": "Pollo shish taouk marinado y a la parrilla, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
     }
+  },
+  "73": {
+    "en": {
+      "name": "Shish taouk submarine sandwich — 14\"",
+      "description": "Marinated grilled shish taouk chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shish taouk — 14 pulgadas",
+      "description": "Pollo shish taouk marinado y a la parrilla, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "74": {
+    "en": {
+      "name": "Steak submarine sandwich — 7\"",
+      "description": "Steak, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de bistec — 7 pulgadas",
+      "description": "Bistec, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "75": {
+    "en": {
+      "name": "Steak submarine sandwich — 14\"",
+      "description": "Steak, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de bistec — 14 pulgadas",
+      "description": "Bistec, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "76": {
+    "en": {
+      "name": "Chicken submarine sandwich — 7\"",
+      "description": "Chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pollo — 7 pulgadas",
+      "description": "Pollo, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "77": {
+    "en": {
+      "name": "Chicken submarine sandwich — 14\"",
+      "description": "Chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pollo — 14 pulgadas",
+      "description": "Pollo, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "78": {
+    "en": {
+      "name": "Gyros submarine sandwich — 7\"",
+      "description": "Gyros meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de gyros — 7 pulgadas",
+      "description": "Carne de gyros, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "79": {
+    "en": {
+      "name": "Gyros submarine sandwich — 14\"",
+      "description": "Gyros meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de gyros — 14 pulgadas",
+      "description": "Carne de gyros, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "80": {
+    "en": {
+      "name": "Taco submarine sandwich — 7\"",
+      "description": "Taco filling seasoned with Mexican spices, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de tacos — 7 pulgadas",
+      "description": "Relleno de tacos sazonado con especias mexicanas, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "81": {
+    "en": {
+      "name": "Taco submarine sandwich — 14\"",
+      "description": "Taco filling seasoned with Mexican spices, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de tacos — 14 pulgadas",
+      "description": "Relleno de tacos sazonado con especias mexicanas, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "82": {
+    "en": {
+      "name": "Vegetarian submarine sandwich — 7\"",
+      "description": "Grilled vegetables and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino vegetariano — 7 pulgadas",
+      "description": "Verduras a la parrilla y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
   }
 }
