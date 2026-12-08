@@ -818,5 +818,105 @@
       "name": "Sándwich submarino vegetariano — 7 pulgadas",
       "description": "Verduras a la parrilla y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
     }
+  },
+  "83": {
+    "en": {
+      "name": "Vegetarian submarine sandwich — 14\"",
+      "description": "Grilled vegetables and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino vegetariano — 14 pulgadas",
+      "description": "Verduras a la parrilla y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "84": {
+    "en": {
+      "name": "House fries",
+      "description": "Golden, crispy fried potatoes."
+    },
+    "es": {
+      "name": "Papas fritas de la casa",
+      "description": "Papas fritas doradas y crujientes."
+    }
+  },
+  "85": {
+    "en": {
+      "name": "Classic poutine",
+      "description": "Quebec-style fries, cheese curds and poutine gravy."
+    },
+    "es": {
+      "name": "Poutine clásica",
+      "description": "Papas fritas al estilo quebequense, queso en grano y salsa para poutine."
+    }
+  },
+  "86": {
+    "en": {
+      "name": "Taco poutine",
+      "description": "Fries, cheese curds, gravy and taco filling seasoned with Mexican spices."
+    },
+    "es": {
+      "name": "Poutine de tacos",
+      "description": "Papas fritas, queso en grano, salsa y relleno de tacos con especias mexicanas."
+    }
+  },
+  "87": {
+    "en": {
+      "name": "All-dressed poutine",
+      "description": "Fries, cheese curds, gravy and assorted toppings."
+    },
+    "es": {
+      "name": "Poutine con todos los ingredientes",
+      "description": "Papas fritas, queso en grano, salsa y diversos ingredientes."
+    }
+  },
+  "88": {
+    "en": {
+      "name": "Gyros poutine",
+      "description": "Fries, cheese curds, gravy and gyros meat."
+    },
+    "es": {
+      "name": "Poutine de gyros",
+      "description": "Papas fritas, queso en grano, salsa y carne de gyros."
+    }
+  },
+  "89": {
+    "en": {
+      "name": "Italian poutine",
+      "description": "Fries, cheese curds and Italian-style spaghetti sauce."
+    },
+    "es": {
+      "name": "Poutine italiana",
+      "description": "Papas fritas, queso en grano y salsa italiana para espaguetis."
+    }
+  },
+  "90": {
+    "en": {
+      "name": "Steak poutine",
+      "description": "Fries, cheese curds, gravy and pieces of beef steak."
+    },
+    "es": {
+      "name": "Poutine de bistec",
+      "description": "Papas fritas, queso en grano, salsa y trozos de bistec de res."
+    }
+  },
+  "91": {
+    "en": {
+      "name": "Shish taouk poutine",
+      "description": "Fries, cheese curds, gravy and marinated grilled shish taouk chicken."
+    },
+    "es": {
+      "name": "Poutine de shish taouk",
+      "description": "Papas fritas, queso en grano, salsa y pollo shish taouk marinado y a la parrilla."
+    }
+  },
+  "92": {
+    "en": {
+      "name": "Hot dog poutine",
+      "description": "Fries, cheese curds, gravy and pieces of hot dog sausage."
+    },
+    "es": {
+      "name": "Poutine de salchicha",
+      "description": "Papas fritas, queso en grano, salsa y trozos de salchicha."
+    }
   }
 }
