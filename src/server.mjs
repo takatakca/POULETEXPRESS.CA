@@ -1,0 +1,18 @@
+import {createServer} from 'node:http';
+import {renderStorefront} from './storefront.mjs';
+import {resolveLocale,locales} from './storefront-i18n.mjs';
+export function handler(req,res){
+ const url=new URL(req.url,'http://localhost');
+ const selected=url.searchParams.get('lang');
+ const saved=(req.headers.cookie||'').match(/(?:^|;\s*)lang=(fr|en|es)(?:;|$)/)?.[1];
+ const preferred=(req.headers['accept-language']||'').split(',').map(x=>x.split(';')[0].trim()).find(x=>locales.includes(x.toLowerCase().split('-')[0]));
+ const lang=resolveLocale(locales.includes(selected)?selected:saved||preferred);
+ res.setHeader('Cache-Control','no-store');
+ res.setHeader('X-Content-Type-Options','nosniff');
+ res.setHeader('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'");
+ if(req.method!=='GET'||url.pathname!=='/'){res.writeHead(404);return res.end();}
+ if(locales.includes(selected))res.setHeader('Set-Cookie','lang='+lang+'; Path=/; SameSite=Lax; HttpOnly; Secure; Max-Age=31536000');
+ res.setHeader('Content-Type','text/html; charset=utf-8');
+ res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang));
+}
+export function start(port=3000){return createServer(handler).listen(port);}
