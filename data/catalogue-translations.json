@@ -118,5 +118,205 @@
       "name": "Trío #4 — 2 hamburguesas de pollo + papas fritas + bebida",
       "description": "Dos hamburguesas de pollo, papas fritas y una bebida."
     }
+  },
+  "13": {
+    "en": {
+      "name": "Trio #5 — chicken burger + 6 wings + beverage",
+      "description": "Trio #5 — chicken burger + 6 wings + beverage"
+    },
+    "es": {
+      "name": "Trío #5 — hamburguesa de pollo + 6 alitas + bebida",
+      "description": "Trío #5 — hamburguesa de pollo + 6 alitas + bebida"
+    }
+  },
+  "14": {
+    "en": {
+      "name": "Trio #6 — double chicken mozzarella burger + onion rings + beverage",
+      "description": "Trio #6 — double chicken mozzarella burger + onion rings + beverage"
+    },
+    "es": {
+      "name": "Trío #6 — hamburguesa doble de pollo con mozzarella + aros de cebolla + bebida",
+      "description": "Trío #6 — hamburguesa doble de pollo con mozzarella + aros de cebolla + bebida"
+    }
+  },
+  "15": {
+    "en": {
+      "name": "Trio #7 — 2 steamed hot dogs + fries + beverage",
+      "description": "Trio #7 — 2 steamed hot dogs + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #7 — 2 perritos calientes al vapor + papas fritas + bebida",
+      "description": "Trío #7 — 2 perritos calientes al vapor + papas fritas + bebida"
+    }
+  },
+  "16": {
+    "en": {
+      "name": "Trio #8 — 2 Michigan hot dogs + fries + beverage",
+      "description": "Trio #8 — 2 Michigan hot dogs + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #8 — 2 perritos calientes Michigan + papas fritas + bebida",
+      "description": "Trío #8 — 2 perritos calientes Michigan + papas fritas + bebida"
+    }
+  },
+  "17": {
+    "en": {
+      "name": "Trio #9 — 2 supreme hot dogs with cheese and bacon + fries + beverage",
+      "description": "Trio #9 — 2 supreme hot dogs with cheese and bacon + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #9 — 2 perritos calientes supremos con queso y tocino + papas fritas + bebida",
+      "description": "Trío #9 — 2 perritos calientes supremos con queso y tocino + papas fritas + bebida"
+    }
+  },
+  "18": {
+    "en": {
+      "name": "Trio #10 — 2 pitas (shish taouk, shawarma or gyros) + 2 mini poutines + 2 beverages",
+      "description": "Trio #10 — 2 pitas (shish taouk, shawarma or gyros) + 2 mini poutines + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #10 — 2 pitas (shish taouk, shawarma o gyros) + 2 mini poutines + 2 bebidas",
+      "description": "Trío #10 — 2 pitas (shish taouk, shawarma o gyros) + 2 mini poutines + 2 bebidas"
+    }
+  },
+  "19": {
+    "en": {
+      "name": "Trio #11 — 2 plates (shish taouk, shawarma or gyros) + 2 beverages",
+      "description": "Trio #11 — 2 plates (shish taouk, shawarma or gyros) + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #11 — 2 platos (shish taouk, shawarma o gyros) + 2 bebidas",
+      "description": "Trío #11 — 2 platos (shish taouk, shawarma o gyros) + 2 bebidas"
+    }
+  },
+  "20": {
+    "en": {
+      "name": "Trio #12 — 2 plates with two chicken or pork skewers each + 2 beverages",
+      "description": "Trio #12 — 2 plates with two chicken or pork skewers each + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #12 — 2 platos con dos brochetas de pollo o cerdo cada uno + 2 bebidas",
+      "description": "Trío #12 — 2 platos con dos brochetas de pollo o cerdo cada uno + 2 bebidas"
+    }
+  },
+  "21": {
+    "en": {
+      "name": "Trio #13 — Pizza and spaghetti",
+      "description": "Trio #13 — Pizza and spaghetti"
+    },
+    "es": {
+      "name": "Trío #13 — Pizza y espaguetis",
+      "description": "Trío #13 — Pizza y espaguetis"
+    }
+  },
+  "22": {
+    "en": {
+      "name": "Trio #14 — Pizza and Caesar salad",
+      "description": "Pizza and Caesar salad with lettuce, Parmesan and dressing."
+    },
+    "es": {
+      "name": "Trío #14 — Pizza y ensalada César",
+      "description": "Pizza y ensalada César con lechuga, parmesano y aderezo."
+    }
+  },
+  "23": {
+    "en": {
+      "name": "Trio #15 — Pizza and lasagna",
+      "description": "Pizza and cheese-topped baked lasagna."
+    },
+    "es": {
+      "name": "Trío #15 — Pizza y lasaña",
+      "description": "Pizza y lasaña gratinada con queso."
+    }
+  },
+  "24": {
+    "en": {
+      "name": "Trio #16 — Lasagna + chef's salad + beverage",
+      "description": "Trio #16 — Lasagna + chef's salad + beverage"
+    },
+    "es": {
+      "name": "Trío #16 — Lasaña + ensalada del chef + bebida",
+      "description": "Trío #16 — Lasaña + ensalada del chef + bebida"
+    }
+  },
+  "25": {
+    "en": {
+      "name": "Trio #17 — Spaghetti + chef's salad + beverage",
+      "description": "Trio #17 — Spaghetti + chef's salad + beverage"
+    },
+    "es": {
+      "name": "Trío #17 — Espaguetis + ensalada del chef + bebida",
+      "description": "Trío #17 — Espaguetis + ensalada del chef + bebida"
+    }
+  },
+  "26": {
+    "en": {
+      "name": "Trio #18 — Two protein salads + 2 beverages",
+      "description": "Trio #18 — Two protein salads + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #18 — Dos ensaladas con proteína + 2 bebidas",
+      "description": "Trío #18 — Dos ensaladas con proteína + 2 bebidas"
+    }
+  },
+  "27": {
+    "en": {
+      "name": "Family taco trio",
+      "description": "Family-size Mexican taco meal."
+    },
+    "es": {
+      "name": "Trío familiar de tacos",
+      "description": "Combo familiar de tacos mexicanos."
+    }
+  },
+  "28": {
+    "en": {
+      "name": "4 Lebanese plates of your choice",
+      "description": "Four Lebanese plates of your choice with rice and sides."
+    },
+    "es": {
+      "name": "4 platos libaneses a elegir",
+      "description": "Cuatro platos libaneses a elegir, con arroz y acompañamientos."
+    }
+  },
+  "29": {
+    "en": {
+      "name": "4 Lebanese pita trios of your choice",
+      "description": "Four pita trios: shish taouk, shawarma or gyros."
+    },
+    "es": {
+      "name": "4 tríos de pita libanesa a elegir",
+      "description": "Cuatro tríos de pita: shish taouk, shawarma o gyros."
+    }
+  },
+  "30": {
+    "en": {
+      "name": "Neapolitan pizza",
+      "description": "Pizza dough, tomato sauce and melted cheese."
+    },
+    "es": {
+      "name": "Pizza napolitana",
+      "description": "Masa de pizza, salsa de tomate y queso fundido."
+    }
+  },
+  "31": {
+    "en": {
+      "name": "Vegetarian pizza",
+      "description": "Pizza topped with vegetables and melted cheese."
+    },
+    "es": {
+      "name": "Pizza vegetariana",
+      "description": "Pizza con verduras y queso fundido."
+    }
+  },
+  "32": {
+    "en": {
+      "name": "All-dressed pizza",
+      "description": "Pizza topped with pepperoni, vegetables and melted cheese."
+    },
+    "es": {
+      "name": "Pizza con todos los ingredientes",
+      "description": "Pizza con pepperoni, verduras y queso fundido."
+    }
   }
 }
