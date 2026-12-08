@@ -618,5 +618,105 @@
       "name": "Combo deluxe de 2 pizzas — 2 pizzas pequeñas",
       "description": "Dos pizzas pequeñas con ingredientes a elegir."
     }
+  },
+  "63": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 medium pizzas",
+      "description": "Two medium pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas medianas",
+      "description": "Dos pizzas medianas con ingredientes a elegir."
+    }
+  },
+  "64": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 large pizzas",
+      "description": "Two large pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas grandes",
+      "description": "Dos pizzas grandes con ingredientes a elegir."
+    }
+  },
+  "65": {
+    "en": {
+      "name": "Special — One large 14\" pizza (pickup only)",
+      "description": "Large 14-inch pizza: cheese, pepperoni or mushroom. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — una pizza grande de 14 pulgadas (solo para llevar)",
+      "description": "Pizza grande de 14 pulgadas a elegir: queso, pepperoni o champiñones. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "66": {
+    "en": {
+      "name": "Special — Family meal (pickup only)",
+      "description": "Large 14-inch pizza (cheese, pepperoni, all-dressed or vegetarian), 6 pieces of fried chicken, 1 serving of fries, 1 coleslaw and 1 sauce of your choice. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — comida familiar (solo para llevar)",
+      "description": "Pizza grande de 14 pulgadas (queso, pepperoni, con todos los ingredientes o vegetariana), 6 piezas de pollo frito, 1 porción de papas fritas, 1 ensalada de col y 1 salsa a elegir. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "67": {
+    "en": {
+      "name": "Special — Super family meal (pickup only)",
+      "description": "2 large 14-inch pizzas (cheese, pepperoni, all-dressed or vegetarian), 6 pieces of fried chicken, 1 serving of fries, 1 coleslaw, 1 sauce of your choice and 4 beverages. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — supercombo familiar (solo para llevar)",
+      "description": "2 pizzas grandes de 14 pulgadas (queso, pepperoni, con todos los ingredientes o vegetarianas), 6 piezas de pollo frito, 1 porción de papas fritas, 1 ensalada de col, 1 salsa a elegir y 4 bebidas. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "68": {
+    "en": {
+      "name": "Pepperoni submarine sandwich — 7\"",
+      "description": "Pepperoni and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pepperoni — 7 pulgadas",
+      "description": "Pepperoni y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "69": {
+    "en": {
+      "name": "Pepperoni submarine sandwich — 14\"",
+      "description": "Pepperoni and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pepperoni — 14 pulgadas",
+      "description": "Pepperoni y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "70": {
+    "en": {
+      "name": "Shawarma submarine sandwich — 7\"",
+      "description": "Shawarma meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shawarma — 7 pulgadas",
+      "description": "Carne de shawarma, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "71": {
+    "en": {
+      "name": "Shawarma submarine sandwich — 14\"",
+      "description": "Shawarma meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shawarma — 14 pulgadas",
+      "description": "Carne de shawarma, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "72": {
+    "en": {
+      "name": "Shish taouk submarine sandwich — 7\"",
+      "description": "Marinated grilled shish taouk chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shish taouk — 7 pulgadas",
+      "description": "Pollo shish taouk marinado y a la parrilla, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
   }
 }
