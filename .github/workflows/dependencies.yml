@@ -1,0 +1,22 @@
+name: Dependency lock proof
+on:
+  push:
+    paths: ['package.json', 'package-lock.json', '.github/workflows/dependencies.yml']
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --package-lock-only --ignore-scripts
+      - run: npm ci --ignore-scripts
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-lockfile
+          path: package-lock.json
