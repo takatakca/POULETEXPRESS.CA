@@ -1318,5 +1318,105 @@
       "name": "Ensalada de bistec",
       "description": "Ensalada verde con trozos de bistec de res a la parrilla."
     }
+  },
+  "133": {
+    "en": {
+      "name": "Shish taouk salad",
+      "description": "Green salad with marinated grilled shish taouk chicken."
+    },
+    "es": {
+      "name": "Ensalada de shish taouk",
+      "description": "Ensalada verde con pollo shish taouk marinado y a la parrilla."
+    }
+  },
+  "134": {
+    "en": {
+      "name": "Shawarma salad",
+      "description": "Grilled shawarma chicken, lettuce, tomatoes, cucumber, red onion and garlic sauce."
+    },
+    "es": {
+      "name": "Ensalada de shawarma",
+      "description": "Pollo shawarma a la parrilla, lechuga, tomates, pepino, cebolla morada y salsa de ajo."
+    }
+  },
+  "135": {
+    "en": {
+      "name": "Chicken salad",
+      "description": "Green salad with grilled chicken."
+    },
+    "es": {
+      "name": "Ensalada de pollo",
+      "description": "Ensalada verde con pollo a la parrilla."
+    }
+  },
+  "136": {
+    "en": {
+      "name": "Gyros salad",
+      "description": "Green salad with gyros meat."
+    },
+    "es": {
+      "name": "Ensalada de gyros",
+      "description": "Ensalada verde con carne de gyros."
+    }
+  },
+  "137": {
+    "en": {
+      "name": "Caesar salad",
+      "description": "Lettuce, Parmesan and creamy dressing."
+    },
+    "es": {
+      "name": "Ensalada César",
+      "description": "Lechuga, parmesano y aderezo cremoso."
+    }
+  },
+  "138": {
+    "en": {
+      "name": "House salad",
+      "description": "Green salad with fresh vegetables."
+    },
+    "es": {
+      "name": "Ensalada de la casa",
+      "description": "Ensalada verde con verduras frescas."
+    }
+  },
+  "139": {
+    "en": {
+      "name": "Steak nachos",
+      "description": "Corn chips, pieces of steak, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de bistec",
+      "description": "Totopos de maíz, trozos de bistec, queso fundido e ingredientes."
+    }
+  },
+  "140": {
+    "en": {
+      "name": "Steak quesadillas",
+      "description": "Grilled tortilla with steak and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de bistec",
+      "description": "Tortilla a la parrilla con bistec y queso fundido."
+    }
+  },
+  "141": {
+    "en": {
+      "name": "Ground beef tacos",
+      "description": "Tortilla filled with seasoned ground beef."
+    },
+    "es": {
+      "name": "Tacos de carne molida de res",
+      "description": "Tortilla rellena de carne molida de res sazonada."
+    }
+  },
+  "142": {
+    "en": {
+      "name": "Beef quesadillas",
+      "description": "Grilled tortilla with beef and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de res",
+      "description": "Tortilla a la parrilla con carne de res y queso fundido."
+    }
   }
 }
