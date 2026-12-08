@@ -1,0 +1,122 @@
+{
+  "1": {
+    "en": {
+      "name": "6 pieces + fries + sauce + Pepsi (nuggets or wings)",
+      "description": "6 pieces of crispy fried chicken or chicken wings, with fries, sauce and Pepsi."
+    },
+    "es": {
+      "name": "6 piezas + papas fritas + salsa + Pepsi (nuggets o alitas)",
+      "description": "6 piezas de pollo frito crujiente o alitas, con papas fritas, salsa y Pepsi."
+    }
+  },
+  "2": {
+    "en": {
+      "name": "10 pieces + fries + sauce + Pepsi (nuggets or wings)",
+      "description": "10 pieces of crispy fried chicken or wings, with fries, sauce and Pepsi."
+    },
+    "es": {
+      "name": "10 piezas + papas fritas + salsa + Pepsi (nuggets o alitas)",
+      "description": "10 piezas de pollo frito crujiente o alitas, con papas fritas, salsa y Pepsi."
+    }
+  },
+  "3": {
+    "en": {
+      "name": "15 pieces + fries + 2 sauces + Pepsi (nuggets or wings)",
+      "description": "15 pieces of crispy fried chicken or wings, with fries, two sauces and Pepsi."
+    },
+    "es": {
+      "name": "15 piezas + papas fritas + 2 salsas + Pepsi (nuggets o alitas)",
+      "description": "15 piezas de pollo frito crujiente o alitas, con papas fritas, dos salsas y Pepsi."
+    }
+  },
+  "4": {
+    "en": {
+      "name": "25 pieces + fries + 3 sauces + 2 Pepsi (nuggets or wings)",
+      "description": "25 pieces of crispy fried chicken or wings, with fries, three sauces and two Pepsi."
+    },
+    "es": {
+      "name": "25 piezas + papas fritas + 3 salsas + 2 Pepsi (nuggets o alitas)",
+      "description": "25 piezas de pollo frito crujiente o alitas, con papas fritas, tres salsas y dos Pepsi."
+    }
+  },
+  "5": {
+    "en": {
+      "name": "3 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "3 pieces of crispy fried chicken, 1 serving(s) of fries, 1 sauce(s), 1 coleslaw(s) and 1 Pepsi."
+    },
+    "es": {
+      "name": "3 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "3 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 1 salsa(s), 1 ensalada(s) de col y 1 Pepsi."
+    }
+  },
+  "6": {
+    "en": {
+      "name": "4 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "4 pieces of crispy fried chicken, 1 serving(s) of fries, 1 sauce(s), 1 coleslaw(s) and 1 Pepsi."
+    },
+    "es": {
+      "name": "4 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "4 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 1 salsa(s), 1 ensalada(s) de col y 1 Pepsi."
+    }
+  },
+  "7": {
+    "en": {
+      "name": "9 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "9 pieces of crispy fried chicken, 1 serving(s) of fries, 2 sauce(s), 2 coleslaw(s) and 3 Pepsi."
+    },
+    "es": {
+      "name": "9 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "9 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 2 salsa(s), 2 ensalada(s) de col y 3 Pepsi."
+    }
+  },
+  "8": {
+    "en": {
+      "name": "15 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "15 pieces of crispy fried chicken, 2 serving(s) of fries, 3 sauce(s), 2 coleslaw(s) and 4 Pepsi."
+    },
+    "es": {
+      "name": "15 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "15 piezas de pollo frito crujiente, 2 porción(es) de papas fritas, 3 salsa(s), 2 ensalada(s) de col y 4 Pepsi."
+    }
+  },
+  "9": {
+    "en": {
+      "name": "Trio #1 — 2 hamburgers + fries + beverage",
+      "description": "Two hamburgers, fries and a beverage."
+    },
+    "es": {
+      "name": "Trío #1 — 2 hamburguesas + papas fritas + bebida",
+      "description": "Dos hamburguesas, papas fritas y una bebida."
+    }
+  },
+  "10": {
+    "en": {
+      "name": "Trio #2 — cheeseburger + 6 wings + beverage",
+      "description": "One cheeseburger, six chicken wings and a beverage."
+    },
+    "es": {
+      "name": "Trío #2 — hamburguesa con queso + 6 alitas + bebida",
+      "description": "Una hamburguesa con queso, seis alitas y una bebida."
+    }
+  },
+  "11": {
+    "en": {
+      "name": "Trio #3 — double cheeseburger + onion rings + beverage",
+      "description": "Double cheeseburger, onion rings and a beverage."
+    },
+    "es": {
+      "name": "Trío #3 — hamburguesa doble con queso + aros de cebolla + bebida",
+      "description": "Hamburguesa doble con queso, aros de cebolla y una bebida."
+    }
+  },
+  "12": {
+    "en": {
+      "name": "Trio #4 — 2 chicken burgers + fries + beverage",
+      "description": "Two chicken burgers, fries and a beverage."
+    },
+    "es": {
+      "name": "Trío #4 — 2 hamburguesas de pollo + papas fritas + bebida",
+      "description": "Dos hamburguesas de pollo, papas fritas y una bebida."
+    }
+  }
+}
