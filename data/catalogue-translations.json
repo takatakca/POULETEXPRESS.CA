@@ -518,5 +518,105 @@
       "name": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi",
       "description": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi"
     }
+  },
+  "53": {
+    "en": {
+      "name": "Combo #5 — Bambino pizza + 10 wings or 12 nuggets + 1 Pepsi",
+      "description": "Bambino pizza, 10 chicken wings or 12 chicken nuggets, and one Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 5 — pizza bambino + 10 alitas o 12 nuggets + 1 Pepsi",
+      "description": "Pizza bambino, 10 alitas de pollo o 12 nuggets de pollo y una Pepsi."
+    }
+  },
+  "54": {
+    "en": {
+      "name": "Combo #6 — Small pizza + 12 wings or 15 nuggets + 2 Pepsi",
+      "description": "Small pizza, 12 chicken wings or 15 chicken nuggets, and two Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 6 — pizza pequeña + 12 alitas o 15 nuggets + 2 Pepsi",
+      "description": "Pizza pequeña, 12 alitas de pollo o 15 nuggets de pollo y dos Pepsi."
+    }
+  },
+  "55": {
+    "en": {
+      "name": "Combo #7 — Medium pizza + 15 wings or 18 nuggets + 4 cans of Pepsi",
+      "description": "Medium pizza, 15 chicken wings or 18 chicken nuggets, and four cans of Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 7 — pizza mediana + 15 alitas o 18 nuggets + 4 latas de Pepsi",
+      "description": "Pizza mediana, 15 alitas de pollo o 18 nuggets de pollo y cuatro latas de Pepsi."
+    }
+  },
+  "56": {
+    "en": {
+      "name": "Combo #8 — Large pizza + 20 wings or 25 nuggets + 4 cans of Pepsi",
+      "description": "Large pizza, 20 chicken wings or 25 chicken nuggets, and four cans of Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 8 — pizza grande + 20 alitas o 25 nuggets + 4 latas de Pepsi",
+      "description": "Pizza grande, 20 alitas de pollo o 25 nuggets de pollo y cuatro latas de Pepsi."
+    }
+  },
+  "57": {
+    "en": {
+      "name": "Combo #9 — Bambino pizza + submarine sandwich + Pepsi",
+      "description": "Bambino pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 9 — pizza bambino + sándwich submarino + Pepsi",
+      "description": "Pizza bambino, un sándwich submarino y Pepsi."
+    }
+  },
+  "58": {
+    "en": {
+      "name": "Combo #10 — Small pizza + submarine sandwich + Pepsi",
+      "description": "Small pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 10 — pizza pequeña + sándwich submarino + Pepsi",
+      "description": "Pizza pequeña, un sándwich submarino y Pepsi."
+    }
+  },
+  "59": {
+    "en": {
+      "name": "Combo #11 — Medium pizza + submarine sandwich + Pepsi",
+      "description": "Medium pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 11 — pizza mediana + sándwich submarino + Pepsi",
+      "description": "Pizza mediana, un sándwich submarino y Pepsi."
+    }
+  },
+  "60": {
+    "en": {
+      "name": "Combo #12 — Large pizza + submarine sandwich + Pepsi",
+      "description": "Large pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 12 — pizza grande + sándwich submarino + Pepsi",
+      "description": "Pizza grande, un sándwich submarino y Pepsi."
+    }
+  },
+  "61": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 Bambino pizzas",
+      "description": "Two Bambino pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas bambino",
+      "description": "Dos pizzas bambino con ingredientes a elegir."
+    }
+  },
+  "62": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 small pizzas",
+      "description": "Two small pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas pequeñas",
+      "description": "Dos pizzas pequeñas con ingredientes a elegir."
+    }
   }
 }
