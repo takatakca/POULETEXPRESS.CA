@@ -318,5 +318,205 @@
       "name": "Pizza con todos los ingredientes",
       "description": "Pizza con pepperoni, verduras y queso fundido."
     }
+  },
+  "33": {
+    "en": {
+      "name": "Pepperoni pizza",
+      "description": "Pizza dough, pepperoni and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de pepperoni",
+      "description": "Masa de pizza, pepperoni y queso fundido."
+    }
+  },
+  "34": {
+    "en": {
+      "name": "Chicken pizza",
+      "description": "Chicken pieces and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de pollo",
+      "description": "Trozos de pollo y queso fundido sobre masa de pizza."
+    }
+  },
+  "35": {
+    "en": {
+      "name": "Bacon pizza",
+      "description": "Bacon and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de tocino",
+      "description": "Tocino y queso fundido sobre masa de pizza."
+    }
+  },
+  "36": {
+    "en": {
+      "name": "Shawarma pizza",
+      "description": "Shawarma meat and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de shawarma",
+      "description": "Carne de shawarma y queso fundido sobre masa de pizza."
+    }
+  },
+  "37": {
+    "en": {
+      "name": "Shish taouk pizza",
+      "description": "Marinated grilled shish taouk chicken and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla con queso fundido."
+    }
+  },
+  "38": {
+    "en": {
+      "name": "Taco pizza",
+      "description": "Taco-style toppings, Mexican spices and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de tacos",
+      "description": "Ingredientes estilo taco, especias mexicanas y queso fundido."
+    }
+  },
+  "39": {
+    "en": {
+      "name": "Gyros pizza",
+      "description": "Gyros meat and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de gyros",
+      "description": "Carne de gyros y queso fundido sobre masa de pizza."
+    }
+  },
+  "40": {
+    "en": {
+      "name": "Philly steak pizza",
+      "description": "Philadelphia-style steak and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de bistec estilo Filadelfia",
+      "description": "Bistec estilo Filadelfia y queso fundido."
+    }
+  },
+  "41": {
+    "en": {
+      "name": "Magic bread",
+      "description": "House specialty oven-browned bread."
+    },
+    "es": {
+      "name": "Pan mágico",
+      "description": "Pan de la casa dorado al horno."
+    }
+  },
+  "42": {
+    "en": {
+      "name": "Magic cheese bread",
+      "description": "Oven-browned house bread topped with melted cheese."
+    },
+    "es": {
+      "name": "Pan mágico con queso",
+      "description": "Pan de la casa dorado con queso fundido."
+    }
+  },
+  "43": {
+    "en": {
+      "name": "2 small 10-inch pizzas",
+      "description": "Two 10-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas pequeñas de 10 pulgadas",
+      "description": "Dos pizzas de 10 pulgadas con ingredientes a elegir."
+    }
+  },
+  "44": {
+    "en": {
+      "name": "2 medium 12-inch pizzas",
+      "description": "Two 12-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas medianas de 12 pulgadas",
+      "description": "Dos pizzas de 12 pulgadas con ingredientes a elegir."
+    }
+  },
+  "45": {
+    "en": {
+      "name": "2 large 14-inch pizzas",
+      "description": "Two 14-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas grandes de 14 pulgadas",
+      "description": "Dos pizzas de 14 pulgadas con ingredientes a elegir."
+    }
+  },
+  "46": {
+    "en": {
+      "name": "Combo A — small 10-inch pizza + small poutine",
+      "description": "10-inch pizza and small poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo A — pizza pequeña de 10 pulgadas + poutine pequeña",
+      "description": "Pizza de 10 pulgadas y poutine pequeña con papas fritas, queso en grano y salsa."
+    }
+  },
+  "47": {
+    "en": {
+      "name": "Combo B — medium 12-inch pizza + medium poutine",
+      "description": "12-inch pizza and medium poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo B — pizza mediana de 12 pulgadas + poutine mediana",
+      "description": "Pizza de 12 pulgadas y poutine mediana con papas fritas, queso en grano y salsa."
+    }
+  },
+  "48": {
+    "en": {
+      "name": "Combo C — large 14-inch pizza + large poutine",
+      "description": "14-inch pizza and large poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo C — pizza grande de 14 pulgadas + poutine grande",
+      "description": "Pizza de 14 pulgadas y poutine grande con papas fritas, queso en grano y salsa."
+    }
+  },
+  "49": {
+    "en": {
+      "name": "Combo #1 — bambino pizza + 2 fried drumsticks + salad, sauce, fries and 1 Pepsi",
+      "description": "Combo #1 — bambino pizza + 2 fried drumsticks + salad, sauce, fries and 1 Pepsi"
+    },
+    "es": {
+      "name": "Combo #1 — pizza bambino + 2 muslos fritos + ensalada, salsa, papas fritas y 1 Pepsi",
+      "description": "Combo #1 — pizza bambino + 2 muslos fritos + ensalada, salsa, papas fritas y 1 Pepsi"
+    }
+  },
+  "50": {
+    "en": {
+      "name": "Combo #2 — small pizza + 3 fried drumsticks + salad, sauce, fries and 2 Pepsi",
+      "description": "Combo #2 — small pizza + 3 fried drumsticks + salad, sauce, fries and 2 Pepsi"
+    },
+    "es": {
+      "name": "Combo #2 — pizza pequeña + 3 muslos fritos + ensalada, salsa, papas fritas y 2 Pepsi",
+      "description": "Combo #2 — pizza pequeña + 3 muslos fritos + ensalada, salsa, papas fritas y 2 Pepsi"
+    }
+  },
+  "51": {
+    "en": {
+      "name": "Combo #3 — medium pizza + 4 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi",
+      "description": "Combo #3 — medium pizza + 4 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi"
+    },
+    "es": {
+      "name": "Combo #3 — pizza mediana + 4 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi",
+      "description": "Combo #3 — pizza mediana + 4 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi"
+    }
+  },
+  "52": {
+    "en": {
+      "name": "Combo #4 — large pizza + 5 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi",
+      "description": "Combo #4 — large pizza + 5 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi"
+    },
+    "es": {
+      "name": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi",
+      "description": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi"
+    }
   }
 }
