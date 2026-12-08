@@ -1218,5 +1218,105 @@
       "name": "Plato de carne para tacos",
       "description": "Carne para tacos sazonada, arroz y acompañamientos."
     }
+  },
+  "123": {
+    "en": {
+      "name": "Gyros plate",
+      "description": "Gyros meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de gyros",
+      "description": "Carne de gyros, arroz y acompañamientos."
+    }
+  },
+  "124": {
+    "en": {
+      "name": "Pork souvlaki plate",
+      "description": "Grilled pork skewer, rice and sides."
+    },
+    "es": {
+      "name": "Plato de souvlaki de cerdo",
+      "description": "Brocheta de cerdo a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "125": {
+    "en": {
+      "name": "Chicken souvlaki plate",
+      "description": "Grilled chicken skewer, rice and sides."
+    },
+    "es": {
+      "name": "Plato de souvlaki de pollo",
+      "description": "Brocheta de pollo a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "126": {
+    "en": {
+      "name": "Vegetarian plate",
+      "description": "Vegetables, rice and vegetarian sides."
+    },
+    "es": {
+      "name": "Plato vegetariano",
+      "description": "Verduras, arroz y acompañamientos vegetarianos."
+    }
+  },
+  "127": {
+    "en": {
+      "name": "Mixed plate — shish taouk & shawarma",
+      "description": "Marinated shish taouk chicken and shawarma meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato mixto — shish taouk y shawarma",
+      "description": "Pollo shish taouk marinado y carne de shawarma, arroz y acompañamientos."
+    }
+  },
+  "128": {
+    "en": {
+      "name": "Mixed pita / wrap — shish taouk & shawarma",
+      "description": "Shish taouk chicken and shawarma meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap mixto — shish taouk y shawarma",
+      "description": "Pollo shish taouk y carne de shawarma con ingredientes, enrollados en pan pita."
+    }
+  },
+  "129": {
+    "en": {
+      "name": "Chicken skewer",
+      "description": "One grilled chicken skewer for a pita, plate or duo; served with lettuce, tomato, onions, mayonnaise, garlic sauce or tzatziki depending on the meal option."
+    },
+    "es": {
+      "name": "Brocheta de pollo",
+      "description": "Una brocheta de pollo a la parrilla para pita, plato o dúo; servida con lechuga, tomate, cebolla, mayonesa, salsa de ajo o tzatziki según la opción."
+    }
+  },
+  "130": {
+    "en": {
+      "name": "Pork skewer",
+      "description": "One grilled pork skewer for a pita, plate or duo; served with lettuce, tomato, onions, mayonnaise, garlic sauce or tzatziki depending on the meal option."
+    },
+    "es": {
+      "name": "Brocheta de cerdo",
+      "description": "Una brocheta de cerdo a la parrilla para pita, plato o dúo; servida con lechuga, tomate, cebolla, mayonesa, salsa de ajo o tzatziki según la opción."
+    }
+  },
+  "131": {
+    "en": {
+      "name": "Greek salad",
+      "description": "Lettuce, tomatoes, cucumber, olives and feta cheese."
+    },
+    "es": {
+      "name": "Ensalada griega",
+      "description": "Lechuga, tomates, pepino, aceitunas y queso feta."
+    }
+  },
+  "132": {
+    "en": {
+      "name": "Steak salad",
+      "description": "Green salad with pieces of grilled beef steak."
+    },
+    "es": {
+      "name": "Ensalada de bistec",
+      "description": "Ensalada verde con trozos de bistec de res a la parrilla."
+    }
   }
 }
