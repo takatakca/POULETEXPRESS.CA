@@ -1018,5 +1018,105 @@
       "name": "Hamburguesa vegetariana",
       "description": "Hamburguesa vegetariana con ingredientes en pan de hamburguesa."
     }
+  },
+  "103": {
+    "en": {
+      "name": "Chicken burger",
+      "description": "Golden chicken fillet with toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa de pollo",
+      "description": "Filete de pollo dorado con ingredientes en pan de hamburguesa."
+    }
+  },
+  "104": {
+    "en": {
+      "name": "Fish burger",
+      "description": "Golden, crispy fish fillet with toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa de pescado",
+      "description": "Filete de pescado dorado y crujiente con ingredientes en pan de hamburguesa."
+    }
+  },
+  "105": {
+    "en": {
+      "name": "Philly burger",
+      "description": "Philadelphia-style beef, melted cheese and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa Philly",
+      "description": "Carne de res al estilo Filadelfia, queso fundido e ingredientes en pan de hamburguesa."
+    }
+  },
+  "106": {
+    "en": {
+      "name": "Sloppy Joe",
+      "description": "American-style ground beef in sauce on a burger bun."
+    },
+    "es": {
+      "name": "Sloppy Joe",
+      "description": "Carne de res molida en salsa al estilo estadounidense, en pan de hamburguesa."
+    }
+  },
+  "107": {
+    "en": {
+      "name": "Steamed hot dog",
+      "description": "Sausage in a steamed hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog al vapor",
+      "description": "Salchicha en pan de hot dog cocido al vapor."
+    }
+  },
+  "108": {
+    "en": {
+      "name": "Michigan hot dog",
+      "description": "Sausage with Michigan-style meat sauce in a hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog Michigan",
+      "description": "Salchicha con salsa de carne al estilo Michigan en pan de hot dog."
+    }
+  },
+  "109": {
+    "en": {
+      "name": "Supreme hot dog",
+      "description": "Sausage with assorted toppings, cheese and bacon in a hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog supremo",
+      "description": "Salchicha con diversos ingredientes, queso y tocino en pan de hot dog."
+    }
+  },
+  "110": {
+    "en": {
+      "name": "Jamaican patty",
+      "description": "Golden pastry with a spicy filling, served as a Caribbean appetizer."
+    },
+    "es": {
+      "name": "Empanada jamaicana",
+      "description": "Empanada dorada con relleno picante, servida como entrada caribeña."
+    }
+  },
+  "111": {
+    "en": {
+      "name": "Hamburger",
+      "description": "Beef patty and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa",
+      "description": "Hamburguesa de res con ingredientes en pan de hamburguesa."
+    }
+  },
+  "112": {
+    "en": {
+      "name": "Cheeseburger",
+      "description": "Beef patty with melted cheese and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa con queso",
+      "description": "Hamburguesa de res con queso fundido e ingredientes en pan de hamburguesa."
+    }
   }
 }
