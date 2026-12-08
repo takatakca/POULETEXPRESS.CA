@@ -918,5 +918,105 @@
       "name": "Poutine de salchicha",
       "description": "Papas fritas, queso en grano, salsa y trozos de salchicha."
     }
+  },
+  "93": {
+    "en": {
+      "name": "Bacon poutine",
+      "description": "Fries, cheese curds, gravy and bacon."
+    },
+    "es": {
+      "name": "Poutine de tocino",
+      "description": "Papas fritas, queso en grano, salsa y tocino."
+    }
+  },
+  "94": {
+    "en": {
+      "name": "Fries with gravy",
+      "description": "Fried potatoes topped with gravy."
+    },
+    "es": {
+      "name": "Papas fritas con salsa",
+      "description": "Papas fritas cubiertas de salsa."
+    }
+  },
+  "95": {
+    "en": {
+      "name": "Michigan fries",
+      "description": "Fries with Michigan-style toppings and sauce."
+    },
+    "es": {
+      "name": "Papas fritas Michigan",
+      "description": "Papas fritas con ingredientes y salsa al estilo Michigan."
+    }
+  },
+  "96": {
+    "en": {
+      "name": "Shawarma poutine",
+      "description": "Fries, cheese curds, gravy and shawarma meat."
+    },
+    "es": {
+      "name": "Poutine de shawarma",
+      "description": "Papas fritas, queso en grano, salsa y carne de shawarma."
+    }
+  },
+  "97": {
+    "en": {
+      "name": "Big Matt",
+      "description": "Beef patty with assorted toppings on a burger bun."
+    },
+    "es": {
+      "name": "Big Matt",
+      "description": "Hamburguesa de res con diversos ingredientes en pan de hamburguesa."
+    }
+  },
+  "98": {
+    "en": {
+      "name": "Onion rings",
+      "description": "Breaded and fried onion rings."
+    },
+    "es": {
+      "name": "Aros de cebolla",
+      "description": "Aros de cebolla empanizados y fritos."
+    }
+  },
+  "99": {
+    "en": {
+      "name": "Toasted hot dog",
+      "description": "Sausage in a toasted hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog tostado",
+      "description": "Salchicha en pan de hot dog tostado."
+    }
+  },
+  "100": {
+    "en": {
+      "name": "Samosas (2 pieces)",
+      "description": "Fried pastry with a spiced filling."
+    },
+    "es": {
+      "name": "Samosas (2 piezas)",
+      "description": "Masa frita con relleno sazonado con especias."
+    }
+  },
+  "101": {
+    "en": {
+      "name": "Empanadas",
+      "description": "Golden filled pastries, served as an appetizer or snack."
+    },
+    "es": {
+      "name": "Empanadas",
+      "description": "Empanadas doradas con relleno, como entrada o refrigerio."
+    }
+  },
+  "102": {
+    "en": {
+      "name": "Veggie burger",
+      "description": "Vegetarian patty and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa vegetariana",
+      "description": "Hamburguesa vegetariana con ingredientes en pan de hamburguesa."
+    }
   }
 }
