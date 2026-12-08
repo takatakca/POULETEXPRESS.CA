@@ -30,3 +30,4 @@ jobs:
           PGUSER: test
           PGPASSWORD: test-only
           PGDATABASE: test
+      - run: node --test tests/auth-postgres.integration.mjs
