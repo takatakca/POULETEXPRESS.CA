@@ -48,3 +48,16 @@ export function quoteMeal(id, mode, variant, meal = 'single') {
   const base = Number(item.base.replace(/\D/g,'')) + (meal === 'trio' ? 500 : 700);
   return priceCents(Math.floor(base/100)+','+String(base%100).padStart(2,'0')+' $',mode);
 }
+
+// Le calendrier du 25 octobre confirme -50 % en ligne, sans préciser l'assiette du rabais.
+// Aucun prix promotionnel ni achat ne doit être activé avant validation de cette assiette.
+export function bowlRegularQuote(id, channel) {
+ const item = items.find(p=>p.id===id && p.category==='Bol Choix du Chef');
+ if (!item) throw new Error('Bol inconnu');
+ if (channel==='pickup'||channel==='delivery') return priceCents(item.base,channel);
+ const cents=Number(item.base.replace(/\D/g,''));
+ if(channel==='counter') return cents;
+ if(channel==='doordash'||channel==='uber') return Math.floor((cents*140+50)/100);
+ throw new Error('Canal inconnu');
+}
+export const bowlPromotion = Object.freeze({percent:50, channels:Object.freeze(['pickup','delivery']), active:false, reason:'Assiette du rabais et conditions de publication non confirmées'});
