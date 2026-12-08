@@ -1,8 +1,9 @@
+import {signupInvitation} from './customer-ui.mjs';
 import {items,variantsFor,quote} from './catalogue.mjs';
 import {messages,resolveLocale} from './storefront-i18n.mjs';
 const escape = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money = (n,locale) => new Intl.NumberFormat(locale+'-CA',{style:'currency',currency:'CAD'}).format(n/100);
-export function renderStorefront(mode='pickup',language='fr'){
+export function renderStorefront(mode='pickup',language='fr',customerRecognized=false){
  const locale=resolveLocale(language), m=messages[locale];
  if(!['pickup','delivery'].includes(mode)) throw new Error('Canal invalide');
  const cards=items.map(item=>{
@@ -13,5 +14,5 @@ export function renderStorefront(mode='pickup',language='fr'){
   }).join('');
   return '<article><h2>'+escape(item.name)+'</h2><p>'+escape(item.description)+'</p><ul>'+prices+'</ul></article>';
  }).join('');
- return '<!doctype html><html lang="'+locale+'"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Poulet Express</title><style>body{font:1rem system-ui;margin:1rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}aside{position:fixed;bottom:1rem;right:1rem;background:white;color:black;padding:.75rem;border:1px solid #555;border-radius:1rem}body{padding-bottom:5rem}article{border:1px solid #ccc;padding:1rem;border-radius:.5rem}</style><header><h1>Poulet Express</h1><p>'+escape(m.pending)+'</p><nav aria-label="'+escape(m.language)+'"><a href="?lang=fr">FR</a> · <a href="?lang=en">EN</a> · <a href="?lang=es">ES</a></nav><p>'+escape(m.signup)+'</p><p>NDG · Saint-Léonard</p><a href="tel:+14509994999">450-999-4999</a></header><main>'+cards+'</main><aside><a href="tel:+14509994999">'+escape(m.help)+'</a></aside></html>';
+ return '<!doctype html><html lang="'+locale+'"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Poulet Express</title><style>body{font:1rem system-ui;margin:1rem}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}aside{position:fixed;bottom:1rem;right:1rem;background:white;color:black;padding:.75rem;border:1px solid #555;border-radius:1rem}body{padding-bottom:5rem}main{padding-bottom:4rem}.signup{max-width:30rem;padding:.75rem;border:1px solid #aaa;border-radius:.5rem}article{border:1px solid #ccc;padding:1rem;border-radius:.5rem}</style><header><h1>Poulet Express</h1><p>'+escape(m.pending)+'</p><nav aria-label="'+escape(m.language)+'"><a href="?lang=fr">FR</a> · <a href="?lang=en">EN</a> · <a href="?lang=es">ES</a></nav>'+signupInvitation({language:locale,recognized:customerRecognized})+'<p>NDG · Saint-Léonard</p><a href="tel:+14509994999">450-999-4999</a></header><main>'+cards+'</main><aside><a href="tel:+14509994999">'+escape(m.help)+'</a></aside></html>';
 }
