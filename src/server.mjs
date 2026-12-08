@@ -1,9 +1,10 @@
+import {recognizeCustomer} from './customer-session.mjs';
 import {createRateLimiter} from './auth-rate.mjs';
 import {authHandler} from './auth-http.mjs';
 import {createServer} from 'node:http';
 import {renderStorefront} from './storefront.mjs';
 import {resolveLocale,locales} from './storefront-i18n.mjs';
-export function handler(req,res){
+export function handler(req,res,recognized=false){
  const url=new URL(req.url,'http://localhost');
  const selected=url.searchParams.get('lang');
  const saved=(req.headers.cookie||'').match(/(?:^|;\s*)lang=(fr|en|es)(?:;|$)/)?.[1];
@@ -15,6 +16,6 @@ export function handler(req,res){
  if(req.method!=='GET'||url.pathname!=='/'){res.writeHead(404);return res.end();}
  if(locales.includes(selected))res.setHeader('Set-Cookie','lang='+lang+'; Path=/; SameSite=Lax; HttpOnly; Secure; Max-Age=31536000');
  res.setHeader('Content-Type','text/html; charset=utf-8');
- res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang));
+ res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang,recognized));
 }
-export function start(port=3000,authConfig={}){const config={...authConfig};if(config.enabled)config.limit=createRateLimiter(config.pool,config.rateSecret);const auth=authHandler(config);return createServer((req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);return handler(req,res);}).listen(port);}
+export function start(port=3000,authConfig={}){const config={...authConfig};if(config.enabled)config.limit=createRateLimiter(config.pool,config.rateSecret);const auth=authHandler(config);return createServer(async(req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);try{return handler(req,res,config.enabled?Boolean(await recognizeCustomer(config.pool,req.headers.cookie)):false);}catch{res.writeHead(503);res.end('Unavailable');}}).listen(port);}
