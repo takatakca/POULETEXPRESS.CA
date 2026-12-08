@@ -7,6 +7,6 @@ const copy={
 export function signupInvitation({language='fr',recognized=false}={}){
  if(recognized)return '';
  const m=copy[resolveLocale(language)];
- return '<details class="signup"><summary>'+m.title+'</summary><p>'+m.body+'</p></details>';
+ return '<dialog open class="signup" aria-labelledby="signup-title"><h2 id="signup-title">'+m.title+'</h2><p>'+m.body+'</p><form method="dialog"><button>'+m.close+'</button></form></dialog>';
 }
 export const newCustomerOffer=Object.freeze({amount:null,active:false});
