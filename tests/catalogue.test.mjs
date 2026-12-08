@@ -28,3 +28,17 @@ test('options repas',()=>{
  assert.throws(()=>quoteMeal(113,'delivery','Duo (2)','trio'));
  assert.throws(()=>quoteMeal(30,'pickup','8"','combo'));
 });
+
+import {bowlRegularQuote,bowlPromotion} from '../src/catalogue.mjs';
+test('Bols: prix réguliers distincts et promotion inactive',()=>{
+ for(const [id,base,pickup,delivery,platform] of [[196,699,804,839,979],[197,899,1034,1079,1259],[198,1099,1264,1319,1539]]){
+  assert.equal(bowlRegularQuote(id,'counter'),base);
+  assert.equal(bowlRegularQuote(id,'pickup'),pickup);
+  assert.equal(bowlRegularQuote(id,'delivery'),delivery);
+  assert.equal(bowlRegularQuote(id,'doordash'),platform);
+  assert.equal(bowlRegularQuote(id,'uber'),platform);
+  assert.throws(()=>quote(id,'pickup'));
+ }
+ assert.equal(bowlPromotion.active,false);
+ assert.equal(bowlPromotion.percent,50);
+});
