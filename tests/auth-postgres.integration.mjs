@@ -1,4 +1,4 @@
-import {createPrivacyRequest} from '../src/privacy-service.mjs';
+import {createPrivacyRequest,exportPersonalData} from '../src/privacy-service.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {Pool} from 'pg';
@@ -28,6 +28,22 @@ test('isolated PostgreSQL lifecycle',async()=>{
  for(const kind of ['access','correction','deletion','withdrawal'])assert.ok(await createPrivacyRequest(pool,cookie,kind));
  assert.equal((await pool.query('SELECT count(*)::int AS n FROM privacy_requests')).rows[0].n,4);
  await assert.rejects(createPrivacyRequest(pool,cookie,'invalid'));
+ assert.equal(await exportPersonalData(pool,''),null);
+ const exported=await exportPersonalData(pool,cookie);
+ assert.equal(exported.customer.email,email);
+ assert.deepEqual(Object.keys(exported.customer).sort(),['created_at','email','verified_at']);
+ assert.equal(exported.privacyRequests.length,4);
+ assert.deepEqual(exported.privacyRequests.map(r=>r.kind).sort(),['access','correction','deletion','withdrawal']);
+ for(const request of exported.privacyRequests)assert.deepEqual(Object.keys(request).sort(),['created_at','kind','resolved_at']);
+ const otherEmail='other-integration@example.invalid';
+ await register(pool,mailer,otherEmail,password);
+ assert.equal(await verifyAccount(pool,messages.at(-1).text.split(' ').at(-1)),true);
+ const otherSession=await login(pool,otherEmail,password);
+ assert.ok(otherSession);
+ const otherExport=await exportPersonalData(pool,'__Host-session='+otherSession);
+ assert.equal(otherExport.customer.email,otherEmail);
+ assert.equal(otherExport.privacyRequests.length,0);
+ assert.equal((await exportPersonalData(pool,cookie)).privacyRequests.length,4);
  const limit=createRateLimiter(pool,'test-secret-only-'.repeat(3),{max:2});
  const req={socket:{remoteAddress:'127.0.0.1'}};
  assert.equal(await limit(req),true);assert.equal(await limit(req),true);assert.equal(await limit(req),false);
