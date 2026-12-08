@@ -1,3 +1,4 @@
+import {createRateLimiter} from './auth-rate.mjs';
 import {authHandler} from './auth-http.mjs';
 import {createServer} from 'node:http';
 import {renderStorefront} from './storefront.mjs';
@@ -16,4 +17,4 @@ export function handler(req,res){
  res.setHeader('Content-Type','text/html; charset=utf-8');
  res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang));
 }
-export function start(port=3000,authConfig={}){const auth=authHandler(authConfig);return createServer((req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);return handler(req,res);}).listen(port);}
+export function start(port=3000,authConfig={}){const config={...authConfig};if(config.enabled)config.limit=createRateLimiter(config.pool,config.rateSecret);const auth=authHandler(config);return createServer((req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);return handler(req,res);}).listen(port);}
