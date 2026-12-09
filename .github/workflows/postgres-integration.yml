@@ -31,3 +31,4 @@ jobs:
           PGPASSWORD: test-only
           PGDATABASE: test
       - run: node --test tests/auth-postgres.integration.mjs
+      - run: node --test tests/privacy-notifications.test.mjs
