@@ -96,7 +96,7 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.ok(await login(pool,target,next));
  }finally{await new Promise(resolve=>http.close(resolve));}
  const noticeEnv={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
- await enqueueOldAddressNotice(pool,{customerId:(await pool.query('SELECT id FROM customers WHERE email=$1,['http-rectified@example.invalid'])).rows[0].id,previousEmail:newEmail},noticeEnv);
+ await enqueueOldAddressNotice(pool,{customerId:(await pool.query('SELECT id FROM customers WHERE email=$1',[ 'http-rectified@example.invalid' ])).rows[0].id,previousEmail:newEmail},noticeEnv);
  const sent=[];const delivered=await deliverPendingNotices(pool,{send:async m=>sent.push(m)},{env:noticeEnv});
  assert.deepEqual(delivered,{delivered:1,failed:0});
  assert.equal(sent[0].to,newEmail);
