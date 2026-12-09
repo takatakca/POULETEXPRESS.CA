@@ -1,3 +1,5 @@
+import {authHandler} from '../src/auth-http.mjs';
+import {createServer} from 'node:http';
 import {beginEmailRectification,confirmEmailRectification,withdrawConsent} from '../src/privacy-rights.mjs';
 import {createPrivacyRequest,exportPersonalData} from '../src/privacy-service.mjs';
 import {test} from 'node:test';
@@ -67,6 +69,31 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.deepEqual(await Promise.all([withdrawConsent(pool,fresh,next,'test-only'),withdrawConsent(pool,fresh,next,'test-only')]),[true,true]);
  assert.equal((await pool.query("SELECT count(*)::int AS n FROM customer_consent_events WHERE purpose='test-only'")).rows[0].n,1);
  assert.equal((await pool.query("SELECT granted FROM customer_consents WHERE purpose='test-only'")).rows[0].granted,false);
+ const origin='https://example.invalid';
+ const handler=authHandler({pool,mailer,origin,enabled:true,limit:async()=>true});
+ const http=createServer(handler);
+ await new Promise(resolve=>http.listen(0,'127.0.0.1',resolve));
+ try{
+ const base='http://127.0.0.1:'+http.address().port;
+ const post=(path,data,session=fresh,requestOrigin=origin)=>fetch(base+path,{method:'POST',headers:{origin:requestOrigin,'content-type':'application/json',cookie:session},body:JSON.stringify(data)});
+ const start='/auth/privacy/rectification/start',confirm='/auth/privacy/rectification/confirm',withdraw='/auth/privacy/consent/withdraw';
+ const target='http-rectified@example.invalid';
+ assert.equal((await post(start,{email:target,password:next},fresh,'https://wrong.invalid')).status,403);
+ assert.equal((await post(confirm,{token:code,password:next},'')).status,400);
+ assert.equal((await post(withdraw,{purpose:'test-only',password:next},'')).status,400);
+ assert.equal((await post(withdraw,{purpose:'test-only',password:next})).status,200);
+ assert.equal((await post(start,{email:target,password:next})).status,202);
+ const httpCode=messages.at(-1).text.split(' ').at(-1);
+ const response=await post(confirm,{token:httpCode,password:next});
+ assert.equal(response.status,200);
+ assert.deepEqual(await response.json(),{ok:true,notificationSent:true});
+ assert.match(response.headers.get('set-cookie'),/Max-Age=0/);
+ assert.equal(messages.at(-1).to,newEmail);
+ assert.ok(!messages.at(-1).text.includes(httpCode));
+ assert.ok(!messages.at(-1).text.includes(target));
+ assert.equal((await post(confirm,{token:httpCode,password:next})).status,400);
+ assert.ok(await login(pool,target,next));
+ }finally{await new Promise(resolve=>http.close(resolve));}
  const limit=createRateLimiter(pool,'test-secret-only-'.repeat(3),{max:2});
  const req={socket:{remoteAddress:'127.0.0.1'}};
  assert.equal(await limit(req),true);assert.equal(await limit(req),true);assert.equal(await limit(req),false);
