@@ -1418,5 +1418,565 @@
       "name": "Quesadillas de res",
       "description": "Tortilla a la parrilla con carne de res y queso fundido."
     }
+  },
+  "143": {
+    "en": {
+      "name": "Chicken quesadillas",
+      "description": "Grilled tortilla with chicken and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de pollo",
+      "description": "Tortilla a la parrilla con pollo y queso fundido."
+    }
+  },
+  "144": {
+    "en": {
+      "name": "Beef nachos",
+      "description": "Corn chips with seasoned beef, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de res",
+      "description": "Totopos con carne de res sazonada, queso fundido y guarniciones."
+    }
+  },
+  "145": {
+    "en": {
+      "name": "Chicken nachos",
+      "description": "Corn chips with chicken, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de pollo",
+      "description": "Totopos con pollo, queso fundido y guarniciones."
+    }
+  },
+  "146": {
+    "en": {
+      "name": "Black bean tacos",
+      "description": "Tortilla filled with seasoned black beans."
+    },
+    "es": {
+      "name": "Tacos de frijoles negros",
+      "description": "Tortilla rellena de frijoles negros sazonados."
+    }
+  },
+  "147": {
+    "en": {
+      "name": "Chicken tacos",
+      "description": "Tortilla filled with seasoned chicken."
+    },
+    "es": {
+      "name": "Tacos de pollo",
+      "description": "Tortilla rellena de pollo sazonado."
+    }
+  },
+  "148": {
+    "en": {
+      "name": "Steak tacos",
+      "description": "Tortilla filled with seasoned steak pieces."
+    },
+    "es": {
+      "name": "Tacos de bistec",
+      "description": "Tortilla rellena de trozos de bistec sazonados."
+    }
+  },
+  "149": {
+    "en": {
+      "name": "Black bean quesadillas",
+      "description": "Grilled tortilla with black beans and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de frijoles negros",
+      "description": "Tortilla a la parrilla con frijoles negros y queso fundido."
+    }
+  },
+  "150": {
+    "en": {
+      "name": "Black bean burritos",
+      "description": "Rolled tortilla with black beans and toppings."
+    },
+    "es": {
+      "name": "Burritos de frijoles negros",
+      "description": "Tortilla enrollada con frijoles negros y guarniciones."
+    }
+  },
+  "151": {
+    "en": {
+      "name": "Beef burritos",
+      "description": "Rolled tortilla with seasoned beef and toppings."
+    },
+    "es": {
+      "name": "Burritos de res",
+      "description": "Tortilla enrollada con carne de res sazonada y guarniciones."
+    }
+  },
+  "152": {
+    "en": {
+      "name": "Chicken burritos",
+      "description": "Rolled tortilla with chicken and toppings."
+    },
+    "es": {
+      "name": "Burritos de pollo",
+      "description": "Tortilla enrollada con pollo y guarniciones."
+    }
+  },
+  "153": {
+    "en": {
+      "name": "Steak burritos",
+      "description": "Rolled tortilla with steak pieces and toppings."
+    },
+    "es": {
+      "name": "Burritos de bistec",
+      "description": "Tortilla enrollada con trozos de bistec y guarniciones."
+    }
+  },
+  "154": {
+    "en": {
+      "name": "Black bean nachos",
+      "description": "Corn chips with black beans, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de frijoles negros",
+      "description": "Totopos con frijoles negros, queso fundido y guarniciones."
+    }
+  },
+  "155": {
+    "en": {
+      "name": "Cheese sauce nachos",
+      "description": "Corn chips topped with cheese sauce."
+    },
+    "es": {
+      "name": "Nachos con salsa de queso",
+      "description": "Totopos cubiertos con salsa de queso."
+    }
+  },
+  "156": {
+    "en": {
+      "name": "Lasagna",
+      "description": "Layers of pasta, sauce and oven-browned cheese."
+    },
+    "es": {
+      "name": "Lasaña",
+      "description": "Capas de pasta, salsa y queso gratinado al horno."
+    }
+  },
+  "157": {
+    "en": {
+      "name": "Baked spaghetti",
+      "description": "Spaghetti with sauce and oven-browned cheese."
+    },
+    "es": {
+      "name": "Espaguetis gratinados",
+      "description": "Espaguetis con salsa y queso gratinado al horno."
+    }
+  },
+  "158": {
+    "en": {
+      "name": "Regular spaghetti",
+      "description": "Spaghetti served with sauce."
+    },
+    "es": {
+      "name": "Espaguetis clásicos",
+      "description": "Espaguetis servidos con salsa."
+    }
+  },
+  "159": {
+    "en": {
+      "name": "Nutella cake",
+      "description": "Chocolate cake with Nutella hazelnut spread."
+    },
+    "es": {
+      "name": "Pastel de Nutella",
+      "description": "Pastel de chocolate con crema de avellanas Nutella."
+    }
+  },
+  "160": {
+    "en": {
+      "name": "Oreo cheesecake",
+      "description": "Cheesecake with Oreo cookies and a chocolate cookie crust."
+    },
+    "es": {
+      "name": "Pastel de queso Oreo",
+      "description": "Pastel de queso con galletas Oreo y base de galletas de chocolate."
+    }
+  },
+  "161": {
+    "en": {
+      "name": "Skor cake",
+      "description": "Caramel and Skor chocolate cake."
+    },
+    "es": {
+      "name": "Pastel de Skor",
+      "description": "Pastel de caramelo y chocolate Skor."
+    }
+  },
+  "162": {
+    "en": {
+      "name": "Oreo cake",
+      "description": "Chocolate cake with Oreo cookies and cream."
+    },
+    "es": {
+      "name": "Pastel de Oreo",
+      "description": "Pastel de chocolate con galletas Oreo y crema."
+    }
+  },
+  "163": {
+    "en": {
+      "name": "Lemon cake",
+      "description": "Lemon-flavoured cake."
+    },
+    "es": {
+      "name": "Pastel de limón",
+      "description": "Pastel con sabor a limón."
+    }
+  },
+  "164": {
+    "en": {
+      "name": "Carrot cake",
+      "description": "Spiced carrot cake."
+    },
+    "es": {
+      "name": "Pastel de zanahoria",
+      "description": "Pastel de zanahoria con especias."
+    }
+  },
+  "165": {
+    "en": {
+      "name": "Amaretto cake",
+      "description": "Cake flavoured with almond and amaretto."
+    },
+    "es": {
+      "name": "Pastel de amaretto",
+      "description": "Pastel con sabor a almendra y amaretto."
+    }
+  },
+  "166": {
+    "en": {
+      "name": "Ferrero Rocher cake",
+      "description": "Chocolate and Ferrero Rocher hazelnut cake."
+    },
+    "es": {
+      "name": "Pastel de Ferrero Rocher",
+      "description": "Pastel de chocolate y avellanas Ferrero Rocher."
+    }
+  },
+  "167": {
+    "en": {
+      "name": "Red velvet cake",
+      "description": "Cocoa cake with creamy frosting."
+    },
+    "es": {
+      "name": "Pastel red velvet",
+      "description": "Pastel de cacao con cobertura cremosa."
+    }
+  },
+  "168": {
+    "en": {
+      "name": "Strawberry cheesecake",
+      "description": "Cheesecake with strawberries."
+    },
+    "es": {
+      "name": "Pastel de queso con fresas",
+      "description": "Pastel de queso con fresas."
+    }
+  },
+  "169": {
+    "en": {
+      "name": "Amaretto cheesecake",
+      "description": "Cheesecake flavoured with almond and amaretto."
+    },
+    "es": {
+      "name": "Pastel de queso con amaretto",
+      "description": "Pastel de queso con sabor a almendra y amaretto."
+    }
+  },
+  "170": {
+    "en": {
+      "name": "Pistachio cheesecake",
+      "description": "Pistachio cheesecake."
+    },
+    "es": {
+      "name": "Pastel de queso con pistacho",
+      "description": "Pastel de queso con pistacho."
+    }
+  },
+  "171": {
+    "en": {
+      "name": "Crepe",
+      "description": "Golden crepe made to order."
+    },
+    "es": {
+      "name": "Crepa",
+      "description": "Crepa dorada preparada al momento."
+    }
+  },
+  "172": {
+    "en": {
+      "name": "Waffle",
+      "description": "Golden, crispy waffle."
+    },
+    "es": {
+      "name": "Gofre",
+      "description": "Gofre dorado y crujiente."
+    }
+  },
+  "173": {
+    "en": {
+      "name": "Whole cake — your choice",
+      "description": "Whole cake to go: Skor, Oreo, lemon, carrot, Nutella, amaretto, Ferrero Rocher or red velvet."
+    },
+    "es": {
+      "name": "Pastel entero — a elegir",
+      "description": "Pastel entero para llevar: Skor, Oreo, limón, zanahoria, Nutella, amaretto, Ferrero Rocher o red velvet."
+    }
+  },
+  "174": {
+    "en": {
+      "name": "Whole cheesecake — your choice",
+      "description": "Whole cheesecake to go: strawberry, Oreo, amaretto or pistachio."
+    },
+    "es": {
+      "name": "Pastel de queso entero — a elegir",
+      "description": "Pastel de queso entero para llevar: fresa, Oreo, amaretto o pistacho."
+    }
+  },
+  "175": {
+    "en": {
+      "name": "Slush",
+      "description": "Fruit-flavoured crushed ice beverage, served cold."
+    },
+    "es": {
+      "name": "Granizado",
+      "description": "Bebida de hielo triturado con sabor a fruta, servida fría."
+    }
+  },
+  "176": {
+    "en": {
+      "name": "Root Beer",
+      "description": "Root beer served cold."
+    },
+    "es": {
+      "name": "Root Beer",
+      "description": "Refresco de raíz servido frío."
+    }
+  },
+  "177": {
+    "en": {
+      "name": "7UP",
+      "description": "Lemon-lime beverage served cold."
+    },
+    "es": {
+      "name": "7UP",
+      "description": "Refresco de limón y lima servido frío."
+    }
+  },
+  "178": {
+    "en": {
+      "name": "Orange Crush",
+      "description": "Orange beverage served cold."
+    },
+    "es": {
+      "name": "Orange Crush",
+      "description": "Refresco de naranja servido frío."
+    }
+  },
+  "179": {
+    "en": {
+      "name": "Cream Soda",
+      "description": "Vanilla-flavoured beverage served cold."
+    },
+    "es": {
+      "name": "Cream Soda",
+      "description": "Refresco con sabor a vainilla servido frío."
+    }
+  },
+  "180": {
+    "en": {
+      "name": "Ginger Ale",
+      "description": "Ginger beverage served cold."
+    },
+    "es": {
+      "name": "Ginger Ale",
+      "description": "Refresco de jengibre servido frío."
+    }
+  },
+  "181": {
+    "en": {
+      "name": "Coca-Cola / Coke",
+      "description": "Cola beverage served cold."
+    },
+    "es": {
+      "name": "Coca-Cola / Coke",
+      "description": "Refresco de cola servido frío."
+    }
+  },
+  "182": {
+    "en": {
+      "name": "Bottled water",
+      "description": "Bottled water served cold."
+    },
+    "es": {
+      "name": "Botella de agua",
+      "description": "Agua embotellada servida fría."
+    }
+  },
+  "183": {
+    "en": {
+      "name": "Pepsi",
+      "description": "Cola beverage served cold."
+    },
+    "es": {
+      "name": "Pepsi",
+      "description": "Refresco de cola servido frío."
+    }
+  },
+  "184": {
+    "en": {
+      "name": "Diet Pepsi",
+      "description": "Diet cola beverage served cold."
+    },
+    "es": {
+      "name": "Diet Pepsi",
+      "description": "Refresco de cola dietético servido frío."
+    }
+  },
+  "185": {
+    "en": {
+      "name": "Chicken drumstick (1)",
+      "description": "One golden, crispy fried chicken drumstick as an extra."
+    },
+    "es": {
+      "name": "Muslo inferior de pollo (1)",
+      "description": "Un muslo inferior de pollo frito, dorado y crujiente, como extra."
+    }
+  },
+  "186": {
+    "en": {
+      "name": "Chicken wing (1)",
+      "description": "One golden, crispy fried chicken wing as an extra."
+    },
+    "es": {
+      "name": "Alita de pollo (1)",
+      "description": "Una alita de pollo frita, dorada y crujiente, como extra."
+    }
+  },
+  "187": {
+    "en": {
+      "name": "Coleslaw",
+      "description": "Shredded cabbage with creamy dressing, served as a side for fried chicken."
+    },
+    "es": {
+      "name": "Ensalada de col",
+      "description": "Col rallada con aderezo cremoso, como acompañamiento del pollo frito."
+    }
+  },
+  "188": {
+    "en": {
+      "name": "Feta cheese (2 portions)",
+      "description": "Crumbled feta cheese as an extra for salads and plates."
+    },
+    "es": {
+      "name": "Queso feta (2 porciones)",
+      "description": "Queso feta desmenuzado como extra para ensaladas y platos."
+    }
+  },
+  "189": {
+    "en": {
+      "name": "Extra sauce",
+      "description": "One extra portion of sauce of your choice for fried chicken, wings or nuggets."
+    },
+    "es": {
+      "name": "Salsa extra",
+      "description": "Una porción adicional de salsa a elegir para pollo frito, alitas o nuggets."
+    }
+  },
+  "190": {
+    "en": {
+      "name": "Extra salad topping",
+      "description": "Extra protein for a salad: steak, chicken, shawarma, shish taouk or gyros."
+    },
+    "es": {
+      "name": "Ingrediente extra para ensaladas",
+      "description": "Proteína adicional para ensalada: bistec, pollo, shawarma, shish taouk o gyros."
+    }
+  },
+  "191": {
+    "en": {
+      "name": "Extra sauce — burgers",
+      "description": "Extra sauce for burgers and hot dogs: BBQ, hot, sweet and sour, honey mustard or garlic and honey."
+    },
+    "es": {
+      "name": "Salsa extra — hamburguesas",
+      "description": "Salsa adicional para hamburguesas y perritos calientes: BBQ, picante, agridulce, mostaza con miel o ajo con miel."
+    }
+  },
+  "192": {
+    "en": {
+      "name": "Extra pizza cheese",
+      "description": "Extra cheese according to pizza size: 8, 10, 12 or 14 inches."
+    },
+    "es": {
+      "name": "Queso extra para pizza",
+      "description": "Queso adicional según el tamaño de la pizza: 8, 10, 12 o 14 pulgadas."
+    }
+  },
+  "193": {
+    "en": {
+      "name": "Extra pizza topping",
+      "description": "Extra topping according to pizza size: tomatoes, green peppers, green olives, black olives, red peppers, onions or mushrooms."
+    },
+    "es": {
+      "name": "Ingrediente extra para pizza",
+      "description": "Ingrediente adicional según el tamaño de la pizza: tomates, pimientos verdes, aceitunas verdes, aceitunas negras, pimientos rojos, cebollas o champiñones."
+    }
+  },
+  "194": {
+    "en": {
+      "name": "Extra pizza meat",
+      "description": "Extra meat according to pizza size: taco meat, gyros, bacon, Philly steak, chicken, pepperoni, shawarma or shish taouk."
+    },
+    "es": {
+      "name": "Carne extra para pizza",
+      "description": "Carne adicional según el tamaño de la pizza: carne para tacos, gyros, tocino, bistec estilo Filadelfia, pollo, pepperoni, shawarma o shish taouk."
+    }
+  },
+  "195": {
+    "en": {
+      "name": "Substitution — small poutine",
+      "description": "Replace a meal side with a small poutine."
+    },
+    "es": {
+      "name": "Sustitución — poutine pequeña",
+      "description": "Sustituye el acompañamiento de una comida por una poutine pequeña."
+    }
+  },
+  "196": {
+    "en": {
+      "name": "Chef's Choice Bowl — regular salad",
+      "description": "Fries, rice, regular salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada clásica",
+      "description": "Papas fritas, arroz, ensalada clásica, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
+  },
+  "197": {
+    "en": {
+      "name": "Chef's Choice Bowl — Caesar salad",
+      "description": "Fries, rice, Caesar salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada César",
+      "description": "Papas fritas, arroz, ensalada César, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
+  },
+  "198": {
+    "en": {
+      "name": "Chef's Choice Bowl — Greek salad",
+      "description": "Fries, rice, Greek salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada griega",
+      "description": "Papas fritas, arroz, ensalada griega, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
   }
 }
