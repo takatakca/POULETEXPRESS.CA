@@ -96,13 +96,13 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.ok(await login(pool,target,next));
  }finally{await new Promise(resolve=>http.close(resolve));}
  const noticeEnv={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
- await enqueueOldAddressNotice(pool,{customerId:(await pool.query('SELECT id FROM customers WHERE email=$1',[newEmail])).rows[0].id,previousEmail:email},noticeEnv);
+ await enqueueOldAddressNotice(pool,{customerId:(await pool.query('SELECT id FROM customers WHERE email=$1',[target])).rows[0].id,previousEmail:newEmail},noticeEnv);
  const sent=[];const delivered=await deliverPendingNotices(pool,{send:async m=>sent.push(m)},{env:noticeEnv});
  assert.deepEqual(delivered,{delivered:1,failed:0});
- assert.equal(sent[0].to,email);
+ assert.equal(sent[0].to,newEmail);
  const outbox=await pool.query('SELECT delivered_at,recipient_ciphertext FROM privacy_notification_outbox');
  assert.ok(outbox.rows[0].delivered_at);
- assert.ok(!outbox.rows[0].recipient_ciphertext.toString().includes(email));
+ assert.ok(!outbox.rows[0].recipient_ciphertext.toString().includes(newEmail));
  const limit=createRateLimiter(pool,'test-secret-only-'.repeat(3),{max:2});
  const req={socket:{remoteAddress:'127.0.0.1'}};
  assert.equal(await limit(req),true);assert.equal(await limit(req),true);assert.equal(await limit(req),false);
