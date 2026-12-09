@@ -1,3 +1,4 @@
+import {enqueueOldAddressNotice} from './privacy-notifications.mjs';
 import {beginEmailRectification,confirmEmailRectification,withdrawConsent} from './privacy-rights.mjs';
 import {createPrivacyRequest,exportPersonalData} from './privacy-service.mjs';
 import {register,login,requestReset} from './auth-service.mjs';
@@ -19,7 +20,7 @@ export function authHandler({pool,mailer,origin,enabled=false,limit}){
  if(!result)return reply(400,{error:'Request failed'});
  res.setHeader('Set-Cookie','__Host-session=; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age=0');
  let notificationSent=false;
- try{await mailer.send({to:result.previousEmail,subject:'Poulet Express — account security',text:'Your account email was changed. / Votre adresse de compte a été modifiée. / Se cambió el correo de su cuenta.'});notificationSent=true;}catch{}
+ try{await mailer.send({to:result.previousEmail,subject:'Poulet Express — account security',text:'Your account email was changed. / Votre adresse de compte a été modifiée. / Se cambió el correo de su cuenta.'});notificationSent=true;}catch{try{await enqueueOldAddressNotice(pool,result,process.env);}catch{return reply(503,{error:'Account changed; notification queued unsuccessfully, operator attention required'});}}
  return reply(200,{ok:true,notificationSent});
  }
  if(path==='/auth/privacy/consent/withdraw'){const ok=await withdrawConsent(pool,req.headers.cookie||'',data.password,data.purpose);return ok?reply(200,{ok:true}):reply(400,{error:'Request failed'});}
