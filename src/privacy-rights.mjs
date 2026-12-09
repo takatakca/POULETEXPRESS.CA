@@ -33,7 +33,7 @@ export async function confirmEmailRectification(pool,cookie,password,token){
   if(!pending.rowCount)return null;
   await db.query('UPDATE customers SET email=$2,verified_at=now() WHERE id=$1',[user.id,pending.rows[0].new_email]);
   for(const table of ['customer_sessions','customer_verifications','customer_password_resets'])await db.query('DELETE FROM '+table+' WHERE customer_id=$1',[user.id]);
-  return {previousEmail:user.email};
+  return {customerId:user.id,previousEmail:user.email};
  });}catch(error){if(error.code==='23505')return null;throw error;}
 }
 export async function withdrawConsent(pool,cookie,password,purpose){
