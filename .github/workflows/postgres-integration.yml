@@ -43,3 +43,5 @@ jobs:
       - run: node --test tests/privacy-notifications.test.mjs
 
       - run: node --test tests/order-draft-postgres.integration.mjs
+
+      - run: node --test tests/stripe-webhook-postgres.integration.mjs
