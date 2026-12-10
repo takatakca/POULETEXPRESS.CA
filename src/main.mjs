@@ -1,2 +1,3 @@
 import {bootstrap} from './bootstrap.mjs';
-try{await bootstrap();}catch{console.error('Application startup failed');process.exitCode=1;}
+import {assertStandaloneIdentityInactive} from './identity-release-guard.mjs';
+try{assertStandaloneIdentityInactive();await bootstrap();}catch{console.error('Application startup failed');process.exitCode=1;}
