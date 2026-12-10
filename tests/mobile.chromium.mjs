@@ -44,6 +44,26 @@ try{
  await cart.locator('li button').click();
  assert.equal(await cart.locator('li').count(),0);
  assert.equal(await status.textContent(),{fr:'Panier vide',en:'Cart is empty',es:'Carrito vacío'}[lang]);
+ await page.locator('a[href="?lang='+lang+'&mode=delivery"]').click();
+ await cart.waitFor({state:'visible'});
+ assert.equal(await cart.getAttribute('data-mode'),'delivery');
+ assert.equal(await cart.locator('li').count(),0);
+ const quoteResponse=page.waitForResponse(response=>response.url().endsWith('/api/cart/quote')&&response.request().method()==='POST');
+ await page.locator('[data-cart-add]').first().click();
+ const deliveryQuote=await quoteResponse;
+ assert.equal(deliveryQuote.status(),200);
+ assert.equal(deliveryQuote.request().postDataJSON().mode,'delivery');
+ const priced=await deliveryQuote.json();
+ assert.equal(priced.subtotalCents,1679);
+ assert.equal(priced.checkoutAvailable,false);
+ const deliveryTotal=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(16.79);
+ await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),deliveryTotal);
+ await cart.locator('input').fill('2');await cart.locator('input').press('Tab');
+ const deliveryDouble=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(33.58);
+ await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),deliveryDouble);
+ await cart.locator('#cart-clear').click();
+ assert.equal(await cart.locator('li').count(),0);
+ assert.equal(await status.textContent(),{fr:'Panier vide',en:'Cart is empty',es:'Carrito vacío'}[lang]);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  }
  await page.close();
