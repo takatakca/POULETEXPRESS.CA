@@ -71,7 +71,8 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.equal((await pool.query("SELECT count(*)::int AS n FROM customer_consent_events WHERE purpose='test-only'")).rows[0].n,1);
  assert.equal((await pool.query("SELECT granted FROM customer_consents WHERE purpose='test-only'")).rows[0].granted,false);
  const origin='https://example.invalid';
- const handler=authHandler({pool,mailer,origin,enabled:true,limit:async()=>true});
+ const noticeEnv={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
+ const handler=authHandler({pool,mailer,origin,enabled:true,limit:async()=>true,env:noticeEnv});
  const http=createServer(handler);
  await new Promise(resolve=>http.listen(0,'127.0.0.1',resolve));
  try{
@@ -87,19 +88,18 @@ test('isolated PostgreSQL lifecycle',async()=>{
  const httpCode=messages.at(-1).text.split(' ').at(-1);
  const response=await post(confirm,{token:httpCode,password:next});
  assert.equal(response.status,200);
- assert.deepEqual(await response.json(),{ok:true,notificationSent:true});
+ assert.deepEqual(await response.json(),{ok:true,notificationSent:false,notificationQueued:true});
  assert.match(response.headers.get('set-cookie'),/Max-Age=0/);
- assert.equal(messages.at(-1).to,newEmail);
- assert.ok(!messages.at(-1).text.includes(httpCode));
- assert.ok(!messages.at(-1).text.includes(target));
+ assert.equal(messages.at(-1).to,target);
+ assert.equal((await pool.query('SELECT count(*)::int AS n FROM privacy_notification_outbox')).rows[0].n,1);
  assert.equal((await post(confirm,{token:httpCode,password:next})).status,400);
  assert.ok(await login(pool,target,next));
  }finally{await new Promise(resolve=>http.close(resolve));}
- const noticeEnv={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
- await enqueueOldAddressNotice(pool,{customerId:(await pool.query('SELECT id FROM customers WHERE email=$1',[ 'http-rectified@example.invalid' ])).rows[0].id,previousEmail:newEmail},noticeEnv);
  const sent=[];const delivered=await deliverPendingNotices(pool,{send:async m=>sent.push(m)},{env:noticeEnv});
  assert.deepEqual(delivered,{delivered:1,failed:0});
  assert.equal(sent[0].to,newEmail);
+ assert.ok(!sent[0].text.includes('http-rectified@example.invalid'));
+ assert.deepEqual(await deliverPendingNotices(pool,{send:async()=>{throw Error('duplicate');}},{env:noticeEnv}),{delivered:0,failed:0});
  const outbox=await pool.query('SELECT delivered_at,recipient_ciphertext FROM privacy_notification_outbox');
  assert.ok(outbox.rows[0].delivered_at);
  assert.ok(!outbox.rows[0].recipient_ciphertext.toString().includes(newEmail));
