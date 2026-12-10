@@ -45,3 +45,10 @@ jobs:
       - run: node --test tests/order-draft-postgres.integration.mjs
 
       - run: node --test tests/stripe-webhook-postgres.integration.mjs
+
+      - name: Offline Stripe SDK signature proof
+        run: |
+          mkdir -p "$RUNNER_TEMP/stripe-sdk-proof"
+          npm install --prefix "$RUNNER_TEMP/stripe-sdk-proof" --save-exact --ignore-scripts --no-audit --no-fund stripe@23.3.0
+          npm audit --prefix "$RUNNER_TEMP/stripe-sdk-proof" --audit-level=high
+          STRIPE_PROOF_SDK_PREFIX="$RUNNER_TEMP/stripe-sdk-proof" node --test tests/stripe-sdk.integration.mjs
