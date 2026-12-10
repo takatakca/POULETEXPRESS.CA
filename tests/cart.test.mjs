@@ -34,3 +34,16 @@ test('extra cheese must belong to a single pizza of the same size',()=>{
  assert.equal(cart([{id:30,variant:'10"',quantity:1,extras:[192]}]).subtotalCents,2183);
  for(const line of [{id:1,quantity:1,extras:[192]},{id:30,quantity:1,extras:[192]},{id:30,variant:'10"',quantity:1,extras:[192,192]},{id:30,variant:'10"',quantity:1,extras:[193]},{id:30,variant:'10"',quantity:1,extras:[195]},{id:30,variant:'10"',quantity:1,extras:[{id:192,price:1}]},{id:192,variant:'10"',quantity:1}])assert.throws(()=>cart([line]));
 });
+
+test('one explicit catalogue topping or meat is priced by parent pizza size',()=>{
+ const line={id:30,variant:'10"',quantity:1};
+ const tomato={id:193,choice:'tomato'},bacon={id:194,choice:'bacon'};
+ assert.equal(cart([{...line,extras:[tomato]}],'pickup').subtotalCents,1954);
+ assert.equal(cart([{...line,extras:[tomato]}],'delivery').subtotalCents,2039);
+ assert.equal(cart([{...line,extras:[bacon]}],'delivery').subtotalCents,2278);
+ const result=cart([{...line,extras:[tomato]},{...line,extras:[{choice:'tomato',id:193}]},{...line,extras:[{id:193,choice:'onion'}]},{...line,extras:[bacon]}]);
+ assert.equal(result.lines.length,3);assert.equal(result.lines[0].quantity,2);
+ for(const extras of [[193],[{id:193,choice:'bacon'}],[{id:194,choice:'tomato'}],[{id:193,choice:'tomato',price:1}],[tomato,bacon],[{id:193,choice:'unknown'}]])assert.throws(()=>cart([{...line,extras}]));
+ assert.throws(()=>cart([{id:1,quantity:1,extras:[tomato]}]));
+ assert.throws(()=>cart([{id:193,variant:'10"',quantity:1}]));
+});
