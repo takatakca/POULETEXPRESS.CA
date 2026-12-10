@@ -55,6 +55,10 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.equal((await pool.query('SELECT count(*)::int AS n FROM customer_email_rectifications')).rows[0].n,0);
  assert.equal((await exportPersonalData(pool,cookie)).customer.email,email);
  assert.equal(await beginEmailRectification(pool,mailer,cookie,next,newEmail),true);
+ const pendingExport=await exportPersonalData(pool,cookie);
+ assert.equal(pendingExport.pendingRectifications.length,1);
+ assert.deepEqual(Object.keys(pendingExport.pendingRectifications[0]),['expires_at']);
+ assert.deepEqual((await exportPersonalData(pool,'__Host-session='+otherSession)).pendingRectifications,[]);
  const code=messages.at(-1).text.split(' ').at(-1);
  assert.equal(await confirmEmailRectification(pool,'__Host-session='+otherSession,password,code),null);
  const outcomes=await Promise.all([confirmEmailRectification(pool,cookie,next,code),confirmEmailRectification(pool,cookie,next,code)]);
@@ -138,6 +142,13 @@ test('isolated PostgreSQL lifecycle',async()=>{
  const outbox=await pool.query('SELECT delivered_at,recipient_ciphertext FROM privacy_notification_outbox');
  assert.ok(outbox.rows[0].delivered_at);
  assert.ok(!outbox.rows[0].recipient_ciphertext.toString().includes(newEmail));
+ const finalExport=await exportPersonalData(pool,'__Host-session='+await login(pool,'http-rectified@example.invalid',next));
+ assert.deepEqual(finalExport.pendingRectifications,[]);
+ assert.equal(finalExport.securityNotifications.length,1);
+ assert.deepEqual(Object.keys(finalExport.securityNotifications[0]).sort(),['attempts','created_at','delivered_at','notification_type']);
+ assert.equal(finalExport.securityNotifications[0].attempts,2);
+ assert.ok(finalExport.securityNotifications[0].delivered_at);
+ assert.deepEqual((await exportPersonalData(pool,'__Host-session='+otherSession)).securityNotifications,[]);
  const limit=createRateLimiter(pool,'test-secret-only-'.repeat(3),{max:2});
  const req={socket:{remoteAddress:'127.0.0.1'}};
  assert.equal(await limit(req),true);assert.equal(await limit(req),true);assert.equal(await limit(req),false);
