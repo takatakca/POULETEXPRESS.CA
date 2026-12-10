@@ -45,3 +45,17 @@ Le Drive connecté est maintenant le compte promohavana.ca : le dossier Poulet E
 ## Mise à jour 2026-12-10 6 h (Taktak)
 - Analyse du concurrent complétée à partir de la page Uber Eats (prix, 16 catégories, offres) : docs/ANALYSE-CONCURRENT-2026-12-10.md. Son site propre reste introuvable.
 - État LIVE revérifié : pouletexpress.ca répond toujours 502; PR #2 ouverte, fusionnable, CI verte. Blocages inchangés (2FA Clover, clés, DATABASE_URL, domaine, logo/photos, décisions de Matt).
+
+---
+
+## Audit du site construit — 2026-12-10 (Taktak)
+
+**Fait et vérifié (build de production servi localement, 21 pages internes, toutes en 200, aucun lien interne brisé) :**
+- Aucun reste de « PPP », pizzeria, « boisson », 24/7, Hochelaga, Montréal-Nord, anciens téléphones dans le texte rendu.
+- Corrigé : la page /locations/saint-leonard affichait « Heures non confirmées » ; elle affiche maintenant « Ouvert tous les jours, de 11 h à 23 h. ».
+- Corrigé : le « Bol Choix du Chef » n'est plus mentionné dans la description/mots-clés de la marque (décision de Matt : bols = promotions, hors menu en ligne ; aucun des 3 ids Clover des bols n'est relié à un article du site, donc non commandables en ligne).
+- Contrôles locaux : tsc propre, vitest 280 réussis / 14 ignorés (tests PostgreSQL), eslint 0 erreur, build Nitro réussi.
+
+**Toujours bloqué / à décider par Matt (non résolu volontairement) :** Poutine Steak (9,00 $ site vs 7,56 $ succursale / 10,80 $ plateforme) ; ramassage ×1,15 ou prix d'affiche ; création des 19 articles Clover (code 2FA) ; logo officiel et vraies photos (images actuelles = « PHOTO À VENIR ») ; clés Clover LIVE, DATABASE_URL, jetons admin, domaine pouletexpress.ca (502, rien de déployé), liens officiels ; statut DoorDash 32501399 (« Active (closed) ») ; portée du menu affiché (le site expose tout le menu v3, pizza et sous-marins compris) ; 3 promos téléphone seulement (pizza 14" 16,99 $, familial 40,99 $, super familial 59,99 $) : elles figurent encore dans la catégorie « Promos » avec un bouton Ajouter — décision de présentation à confirmer ; Revenu Québec, synchro 6280/6284 ; courriels de factures dans le dépôt public pppmtl (non copiés ici).
+
+— Taktak
