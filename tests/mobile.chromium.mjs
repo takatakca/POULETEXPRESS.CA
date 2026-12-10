@@ -74,6 +74,16 @@ try{
  await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),cheeseTotal);
  assert.match(await cart.locator('li').textContent(),new RegExp(cheeseLabel));
  await cart.locator('#cart-clear').click();
+ for(const [id,choice,amount,label] of [[193,'tomato',20.39,{fr:'Tomates',en:'Tomatoes',es:'Tomates'}[lang]],[194,'bacon',22.78,{fr:'Bacon',en:'Bacon',es:'Tocino'}[lang]]]){
+  const selected=await pizza.locator('option').evaluateAll((options,expected)=>options.find(o=>{const v=JSON.parse(o.value);return v.id===30&&v.variant==='10"'&&v.extras?.[0]?.id===expected.id&&v.extras[0].choice===expected.choice;})?.value,{id,choice});
+  assert.ok(selected);
+  await pizza.locator('select').selectOption(selected);
+  await pizza.locator('[data-cart-add]').click();
+  const total=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(amount);
+  await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),total);
+  assert.ok((await cart.locator('li').textContent()).includes(label));
+  await cart.locator('#cart-clear').click();
+ }
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  }
  await page.close();
