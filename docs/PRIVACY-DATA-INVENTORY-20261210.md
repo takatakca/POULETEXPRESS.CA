@@ -1,0 +1,27 @@
+# Inventaire technique des données — 10 décembre 2026
+
+Périmètre : migrations 001–005 et service export de la branche PR #3 au commit ff0294be. Inventaire du code, pas de la production. Aucune durée de conservation ni finalité commerciale approuvée n'est présumée.
+
+| Table | Données | Usage observé | Point à valider |
+|---|---|---|---|
+| customers | identifiant, email, dates, hash mot de passe | compte | conservation après fermeture |
+| customer_verifications | hash jeton, compte, expiration, utilisation | vérification | purge après expiration |
+| customer_sessions | hash jeton, compte, expiration | session | purge et révocation |
+| customer_password_resets | hash jeton, compte, expiration, utilisation | récupération | purge |
+| auth_rate_limits | bucket haché, fenêtre, compteur | limitation | durée et lien indirect |
+| privacy_requests | identifiant, compte, type, dates | suivi droits | conservation preuve indépendante de suppression |
+| customer_email_rectifications | compte, hash jeton, nouvelle adresse, expiration | rectification | purge des demandes expirées |
+| consent_purposes | finalité, activation | configuration | aucune finalité réelle confirmée |
+| customer_consents | compte, finalité, état, date | état du consentement | arrêt effectif des traitements |
+| customer_consent_events | compte, finalité, état, date | historique | conservation et accès |
+| privacy_notification_outbox | compte, destinataire chiffré, IV/tag, tentatives, dates, erreur | avis sécurité | purge après livraison, traitement des échecs |
+
+## Écarts constatés
+- exportPersonalData ne renvoie que email/dates et demandes de confidentialité. Historique et état de consentement, métadonnées de rectification et notification non couverts. Définir export approprié sans divulguer hashes, jetons, clés ou données de tiers; ne pas présenter cet export comme exhaustif.
+- Les FK ON DELETE CASCADE peuvent effacer preuves de demandes et notifications; aucune suppression réelle avant décision de conservation.
+- SMTP transmet les adresses au prestataire; identité du prestataire, sous-traitants, localisation et durée de conservation à vérifier en production.
+- Les commandes, paiements, Clover, plateformes de livraison, journaux hébergeur et outils analytiques ne sont pas inventoriés par ces migrations. Vérifier séparément, sans présumer leur activation.
+- Le retrait est enregistré mais aucun traitement facultatif réel n'est confirmé. Ne pas activer de finalité fictive.
+
+## Suite
+Valider les finalités et durées avec le responsable, inventorier les intégrations réelles, compléter les exports autorisés, définir purge et preuve de traitement, tester isolation et arrêt effectif. Aucune migration, suppression ou activation production dans cette relève.
