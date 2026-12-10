@@ -28,3 +28,6 @@ Valider les finalités et durées avec le responsable, inventorier les intégrat
 
 ## Mise à jour du 10 décembre — preuve CI
 Les onze tables restent inventoriées. Les écarts de conservation, suppression, finalités réelles, sous-traitants et intégrations externes restent ouverts; aucune durée inventée, aucune suppression autorisée. La certification CI ne prouve ni conformité juridique complète ni fonctionnement production.
+
+## Préparation migration 006 — non déployée
+Table supplémentaire `order_draft_idempotency`: UUID compte, hash clé, empreinte devis, snapshot des lignes/tarifs, date. Total inventaire code 12 tables, dont 1 préparation non activée. Pas d'adresse, paiement ou données marchand dans snapshot. Aucun accès HTTP ni stockage client LIVE. Avant activation: valider durée et finalité, traiter FK RESTRICT et droits d'accès/effacement, inclure métadonnées de devis dans export approprié. Ne pas conserver indéfiniment ni supprimer sans politique validée.
