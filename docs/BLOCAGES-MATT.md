@@ -41,3 +41,7 @@ Le Drive connecté est maintenant le compte promohavana.ca : le dossier Poulet E
 - CI de la PR #2 : l'échec « Typecheck, lint… » venait d'eslint/prettier sur les .mjs de main (`eslint .`); corrigé et poussé; `tsc`, vitest et node:test passent en local. À reconfirmer sur GitHub après le push.
 - Déploiement : pouletexpress.ca répond 502 (aucun hébergement); toujours bloqué — domaine, Coolify, PostgreSQL LIVE, clés Clover (création des 19 articles bloquée par le code 2FA).
 - Concurrent : voir docs/ANALYSE-CONCURRENT-2026-12-10.md (comparaison prix/menu/expérience incomplète : site de Freakin' Poulet introuvable).
+
+## Mise à jour 2026-12-10 6 h (Taktak)
+- Analyse du concurrent complétée à partir de la page Uber Eats (prix, 16 catégories, offres) : docs/ANALYSE-CONCURRENT-2026-12-10.md. Son site propre reste introuvable.
+- État LIVE revérifié : pouletexpress.ca répond toujours 502; PR #2 ouverte, fusionnable, CI verte. Blocages inchangés (2FA Clover, clés, DATABASE_URL, domaine, logo/photos, décisions de Matt).
