@@ -34,3 +34,6 @@ Table supplémentaire `order_draft_idempotency`: UUID compte, hash clé, emprein
 
 ## Préparation migration 007 — non déployée
 Table `stripe_webhook_replay_guard`: identifiants compte marchand, événement, PaymentIntent, montant/devise, référence de commande, mode non-live et horodatage. Pas de corps brut, signature, secret, donnée bancaire ni adresse; les références pourraient devenir indirectement personnelles si reliées aux commandes. Inventaire code: 13 tables dont deux préparations non activées. Conservation, accès, export et effacement à définir avant activation; aucun registre LIVE ni suppression de données.
+
+## Préparation migration 008 — non déployée
+Table stripe_webhook_event_receipts: compte, mode non-live, event, intent, type, horodatage; FK restrictive au registre canonique. Inventaire technique 14 tables dont 3 préparations non activées. Pas de corps brut ni secret. Conservation et droits à valider avant activation.
