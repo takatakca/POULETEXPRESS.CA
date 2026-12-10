@@ -17,7 +17,7 @@ Périmètre : migrations 001–005 et service export de la branche PR #3 au comm
 | privacy_notification_outbox | compte, destinataire chiffré, IV/tag, tentatives, dates, erreur | avis sécurité | purge après livraison, traitement des échecs |
 
 ## Écarts constatés
-- exportPersonalData ne renvoie que email/dates et demandes de confidentialité. Historique et état de consentement, métadonnées de rectification et notification non couverts. Définir export approprié sans divulguer hashes, jetons, clés ou données de tiers; ne pas présenter cet export comme exhaustif.
+- exportPersonalData renvoie email/dates, demandes de confidentialité, état et historique des consentements, expiration des rectifications en attente et métadonnées des avis sécurité (type, création, livraison, tentatives). Tests PostgreSQL isolés du commit 43de94a3, jobs 149291423867 et 149291466284 étape 10 SUCCESS. Aucun hash, jeton, ciphertext, adresse non vérifiée ou erreur brute exporté. Les données des intégrations externes, journaux et autres métadonnées restent à inventorier; export non exhaustif.
 - Les FK ON DELETE CASCADE peuvent effacer preuves de demandes et notifications; aucune suppression réelle avant décision de conservation.
 - SMTP transmet les adresses au prestataire; identité du prestataire, sous-traitants, localisation et durée de conservation à vérifier en production.
 - Les commandes, paiements, Clover, plateformes de livraison, journaux hébergeur et outils analytiques ne sont pas inventoriés par ces migrations. Vérifier séparément, sans présumer leur activation.
@@ -25,3 +25,6 @@ Périmètre : migrations 001–005 et service export de la branche PR #3 au comm
 
 ## Suite
 Valider les finalités et durées avec le responsable, inventorier les intégrations réelles, compléter les exports autorisés, définir purge et preuve de traitement, tester isolation et arrêt effectif. Aucune migration, suppression ou activation production dans cette relève.
+
+## Mise à jour du 10 décembre — preuve CI
+Les onze tables restent inventoriées. Les écarts de conservation, suppression, finalités réelles, sous-traitants et intégrations externes restent ouverts; aucune durée inventée, aucune suppression autorisée. La certification CI ne prouve ni conformité juridique complète ni fonctionnement production.
