@@ -86,6 +86,9 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.equal((await post(withdraw,{purpose:'test-only',password:next})).status,200);
  assert.equal((await post(start,{email:target,password:next})).status,202);
  const httpCode=messages.at(-1).text.split(' ').at(-1);
+ const rejected=await confirmEmailRectification(pool,fresh,next,httpCode,{enqueueNotice:async()=>{throw Error('queue unavailable');}}).then(()=>false,()=>true);
+ assert.equal(rejected,true);
+ assert.equal((await exportPersonalData(pool,fresh)).customer.email,newEmail);
  const response=await post(confirm,{token:httpCode,password:next});
  assert.equal(response.status,200);
  assert.deepEqual(await response.json(),{ok:true,notificationSent:false,notificationQueued:true});
