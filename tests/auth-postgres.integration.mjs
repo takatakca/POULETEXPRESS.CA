@@ -1,3 +1,4 @@
+import {startPrivacyWorker} from '../src/privacy-worker.mjs';
 import {enqueueOldAddressNotice,deliverPendingNotices} from '../src/privacy-notifications.mjs';
 import {authHandler} from '../src/auth-http.mjs';
 import {createServer} from 'node:http';
@@ -98,8 +99,29 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.equal((await post(confirm,{token:httpCode,password:next})).status,400);
  assert.ok(await login(pool,target,next));
  }finally{await new Promise(resolve=>http.close(resolve));}
- const sent=[];const delivered=await deliverPendingNotices(pool,{send:async m=>sent.push(m)},{env:noticeEnv});
- assert.deepEqual(delivered,{delivered:1,failed:0});
+ const sent=[],events=[];let attempts=0;
+ const worker=startPrivacyWorker({pool,env:noticeEnv,intervalMs:1000,report:e=>events.push(e),mailer:{send:async m=>{
+  attempts++;assert.equal(m.to,newEmail);
+  if(attempts===1){const error=new Error('simulated SMTP outage');error.code='ECONN';throw error;}
+  sent.push(m);
+ }}});
+ try{
+  await worker.tick();
+  const failed=(await pool.query('SELECT attempts,delivered_at,next_attempt_at>now() AS deferred,last_error_code FROM privacy_notification_outbox')).rows[0];
+  assert.equal(failed.attempts,1);assert.equal(failed.delivered_at,null);assert.equal(failed.deferred,true);assert.equal(failed.last_error_code,'ECONN');
+  assert.equal(events.some(e=>e.type==='privacy_worker_retry'),true);
+  // Advance only the isolated database's due time, not the production backoff.
+  await pool.query("UPDATE privacy_notification_outbox SET next_attempt_at=now() WHERE delivered_at IS NULL");
+  const deadline=Date.now()+10000;
+  while(Date.now()<deadline){
+   if((await pool.query('SELECT delivered_at FROM privacy_notification_outbox')).rows[0].delivered_at)break;
+   await new Promise(r=>setTimeout(r,50));
+  }
+  assert.ok((await pool.query('SELECT delivered_at FROM privacy_notification_outbox')).rows[0].delivered_at,'periodic retry did not deliver');
+  assert.equal(attempts,2);assert.equal(sent.length,1);
+  await new Promise(r=>setTimeout(r,1200));
+  assert.equal(attempts,2,'periodic worker resent delivered notice');
+ }finally{await worker.stop();}
  assert.equal(sent[0].to,newEmail);
  assert.ok(!sent[0].text.includes('http-rectified@example.invalid'));
  assert.deepEqual(await deliverPendingNotices(pool,{send:async()=>{throw Error('duplicate');}},{env:noticeEnv}),{delivered:0,failed:0});
