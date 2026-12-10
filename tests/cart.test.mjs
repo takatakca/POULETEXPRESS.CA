@@ -71,3 +71,11 @@ test('documented nonpizza extras only attach to compatible single meals',()=>{
   ...[186,189,195].map(id=>({id:5,quantity:1,extras:[id]}))
  ])assert.throws(()=>cart([line]));
 });
+
+test('extra wing is restricted to explicit wing meals, not ambiguous chicken choices',()=>{
+ for(const id of [10,13]){
+  assert.equal(cart([{id,quantity:1,extras:[186]}]).lines[0].extraCents,173);
+  assert.equal(cart([{id,quantity:1,extras:[186]}],'delivery').lines[0].extraCents,180);
+ }
+ for(const id of [1,2,3,4,5,53,54,55,56,186])assert.throws(()=>cart([{id,quantity:1,extras:[186]}]));
+});
