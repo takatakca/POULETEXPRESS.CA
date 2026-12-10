@@ -20,8 +20,8 @@ try{
  assert.equal(await page.locator('html').getAttribute('lang'),alternate);
  await page.locator('a[href="?lang='+alternate+'&mode=pickup"]').click();
  assert.equal(new URL(page.url()).searchParams.get('mode'),'pickup');
- assert.equal(await page.locator('section[id^="category-"]').count(),19);
- assert.equal(await page.locator('article').count(),198);
+ assert.equal(await page.locator('section[id^="category-"]').count(),18);
+ assert.equal(await page.locator('article').count(),195);
  await page.locator('a[href="#category-9"]').click();
  assert.equal(new URL(page.url()).hash,'#category-9');
  await page.goto('http://localhost:'+server.address().port+'/?lang='+lang);
