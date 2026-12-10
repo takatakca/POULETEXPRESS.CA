@@ -79,3 +79,12 @@ test('extra wing is restricted to explicit wing meals, not ambiguous chicken cho
  }
  for(const id of [1,2,3,4,5,53,54,55,56,186])assert.throws(()=>cart([{id,quantity:1,extras:[186]}]));
 });
+
+test('chicken sauce options match the v3 import and use master catalogue prices',()=>{
+ for(const id of [1,2,3,4,5,6,7,8])for(const choice of ['bbq','hot','sweet-sour','honey-mustard','garlic-honey']){
+  const line={id,quantity:1,extras:[{id:189,choice}]};
+  assert.equal(cart([line]).lines[0].extraCents,173);
+  assert.equal(cart([line],'delivery').lines[0].extraCents,180);
+ }
+ for(const line of [{id:97,quantity:1,extras:[{id:189,choice:'bbq'}]},{id:1,quantity:1,extras:[{id:189,choice:'unknown'}]},{id:1,quantity:1,extras:[189]},{id:189,quantity:1},{id:1,quantity:1,extras:[{id:189,choice:'bbq',price:1}]},{id:1,quantity:1,extras:[{id:189,choice:'bbq'},{id:189,choice:'hot'}]}])assert.throws(()=>cart([line]));
+});
