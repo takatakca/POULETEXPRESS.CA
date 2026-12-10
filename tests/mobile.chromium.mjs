@@ -64,6 +64,16 @@ try{
  await cart.locator('#cart-clear').click();
  assert.equal(await cart.locator('li').count(),0);
  assert.equal(await status.textContent(),{fr:'Panier vide',en:'Cart is empty',es:'Carrito vacío'}[lang]);
+ const cheeseLabel={fr:'Extra fromage',en:'Extra cheese',es:'Queso extra'}[lang];
+ const pizza=page.locator('.cart-control').filter({has:page.locator('option').filter({hasText:cheeseLabel})}).first();
+ const cheeseOption=await pizza.locator('option').evaluateAll(options=>options.find(o=>{const v=JSON.parse(o.value);return v.id===30&&v.variant==='10"'&&v.extras?.includes(192);})?.value);
+ assert.ok(cheeseOption);
+ await pizza.locator('select').selectOption(cheeseOption);
+ await pizza.locator('[data-cart-add]').click();
+ const cheeseTotal=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(22.78);
+ await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),cheeseTotal);
+ assert.match(await cart.locator('li').textContent(),new RegExp(cheeseLabel));
+ await cart.locator('#cart-clear').click();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  }
  await page.close();
