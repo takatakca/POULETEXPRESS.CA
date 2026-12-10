@@ -46,7 +46,7 @@ test('malformed upstream response, mismatched identity and wrong tenant never re
  assert.deepEqual(await adapter.me(token),{ok:false,status:502});
 });
 test('no implicit tenant, transport or Spanish fallback; safe errors only',async()=>{
- for(const t of [undefined,'pppmtl','on2go','INVALID'])assert.throws(()=>createIdentityContractFixture({tenant:t,transport:()=>{}}));
+ for(const t of [undefined,'pppmtl','on2go','pouletexpress','fixture-','INVALID'])assert.throws(()=>createIdentityContractFixture({tenant:t,transport:()=>{}}));
  assert.throws(()=>createIdentityContractFixture({tenant}));
  const {adapter,calls}=harness({status:429,body:{ok:false,error:'private detail'}});
  assert.deepEqual(await adapter.start({phone,lang:'es'}),{ok:false,status:422});
