@@ -71,6 +71,16 @@ test('isolated PostgreSQL lifecycle',async()=>{
  assert.deepEqual(await Promise.all([withdrawConsent(pool,fresh,next,'test-only'),withdrawConsent(pool,fresh,next,'test-only')]),[true,true]);
  assert.equal((await pool.query("SELECT count(*)::int AS n FROM customer_consent_events WHERE purpose='test-only'")).rows[0].n,1);
  assert.equal((await pool.query("SELECT granted FROM customer_consents WHERE purpose='test-only'")).rows[0].granted,false);
+ const consentExport=await exportPersonalData(pool,fresh);
+ assert.equal(consentExport.consents.length,1);
+ assert.equal(consentExport.consentEvents.length,1);
+ assert.deepEqual(Object.keys(consentExport.consents[0]).sort(),['changed_at','granted','purpose']);
+ assert.deepEqual(Object.keys(consentExport.consentEvents[0]).sort(),['created_at','granted','purpose']);
+ assert.equal(consentExport.consents[0].granted,false);
+ assert.equal(consentExport.consentEvents[0].purpose,'test-only');
+ const isolatedConsentExport=await exportPersonalData(pool,'__Host-session='+otherSession);
+ assert.deepEqual(isolatedConsentExport.consents,[]);
+ assert.deepEqual(isolatedConsentExport.consentEvents,[]);
  const origin='https://example.invalid';
  const noticeEnv={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
  const handler=authHandler({pool,mailer,origin,enabled:true,limit:async()=>true,env:noticeEnv});
