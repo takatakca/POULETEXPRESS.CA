@@ -24,7 +24,7 @@ export async function beginEmailRectification(pool,mailer,cookie,password,value)
  catch(error){await pool.query('DELETE FROM customer_email_rectifications WHERE customer_id=$1 AND token_hash=$2',[id,hash]);throw error;}
  return true;
 }
-export async function confirmEmailRectification(pool,cookie,password,token){
+export async function confirmEmailRectification(pool,cookie,password,token,{enqueueNotice}={}){
  if(typeof token!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(token))return null;
  try{return await transaction(pool,async db=>{
   const user=await reauthenticate(db,cookie,password);
@@ -33,7 +33,9 @@ export async function confirmEmailRectification(pool,cookie,password,token){
   if(!pending.rowCount)return null;
   await db.query('UPDATE customers SET email=$2,verified_at=now() WHERE id=$1',[user.id,pending.rows[0].new_email]);
   for(const table of ['customer_sessions','customer_verifications','customer_password_resets'])await db.query('DELETE FROM '+table+' WHERE customer_id=$1',[user.id]);
-  return {customerId:user.id,previousEmail:user.email};
+  const result={customerId:user.id,previousEmail:user.email};
+  if(enqueueNotice)await enqueueNotice(db,result);
+  return result;
  });}catch(error){if(error.code==='23505')return null;throw error;}
 }
 export async function withdrawConsent(pool,cookie,password,purpose){
