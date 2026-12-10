@@ -3,7 +3,7 @@ import {beginEmailRectification,confirmEmailRectification,withdrawConsent} from 
 import {createPrivacyRequest,exportPersonalData} from './privacy-service.mjs';
 import {register,login,requestReset} from './auth-service.mjs';
 import {verifyAccount,resetPassword} from './auth-db.mjs';
-export function authHandler({pool,mailer,origin,enabled=false,limit}){
+export function authHandler({pool,mailer,origin,enabled=false,limit,env=process.env}){
  if(enabled&&(!pool||!mailer||!origin||!origin.startsWith('https://')||typeof limit!=='function'))throw new Error('Missing auth safeguards');
  return async(req,res)=>{
  const reply=(status,body)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify(body));};
@@ -16,12 +16,10 @@ export function authHandler({pool,mailer,origin,enabled=false,limit}){
  const validToken=typeof data.token==='string'&&/^[A-Za-z0-9_-]{43}$/.test(data.token);
  if(path==='/auth/privacy/rectification/start'){await beginEmailRectification(pool,mailer,req.headers.cookie||'',data.password,data.email);return reply(202,{ok:true});}
  if(path==='/auth/privacy/rectification/confirm'){
- const result=await confirmEmailRectification(pool,req.headers.cookie||'',data.password,data.token);
+ const result=await confirmEmailRectification(pool,req.headers.cookie||'',data.password,data.token,{enqueueNotice:(db,notice)=>enqueueOldAddressNotice(db,notice,env)});
  if(!result)return reply(400,{error:'Request failed'});
  res.setHeader('Set-Cookie','__Host-session=; Path=/; Secure; HttpOnly; SameSite=Strict; Max-Age=0');
- let notificationSent=false;
- try{await mailer.send({to:result.previousEmail,subject:'Poulet Express — account security',text:'Your account email was changed. / Votre adresse de compte a été modifiée. / Se cambió el correo de su cuenta.'});notificationSent=true;}catch{try{await enqueueOldAddressNotice(pool,result,process.env);}catch{return reply(503,{error:'Account changed; notification queued unsuccessfully, operator attention required'});}}
- return reply(200,{ok:true,notificationSent});
+ return reply(200,{ok:true,notificationSent:false,notificationQueued:true});
  }
  if(path==='/auth/privacy/consent/withdraw'){const ok=await withdrawConsent(pool,req.headers.cookie||'',data.password,data.purpose);return ok?reply(200,{ok:true}):reply(400,{error:'Request failed'});}
  if(path==='/auth/privacy/export'){const data=await exportPersonalData(pool,req.headers.cookie||'');return data?reply(200,data):reply(401,{error:'Unauthorized'});}
