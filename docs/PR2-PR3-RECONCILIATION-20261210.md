@@ -1,0 +1,16 @@
+# Réconciliation technique PR #2 / PR #3 — 10 décembre 14h49
+Périmètre lu: PR2 6d038dbf79577857d3cd059848a493742bc8e69c, PR3 c2c6bd847efe0f6530de9ef0914d080abf015fca. Lecture seule PR2; aucun choix de branche canonique, fusion ni déploiement.
+| Sujet | PR2 | PR3 | Condition de réconciliation |
+|---|---|---|---|
+| Catalogue | data/catalogue-v3.json 198 | même fichier octet texte identique 198 | préserver source commune, exclusions 3 bols et 3 promos téléphone |
+| Calcul prix | src/catalogue.mjs possède les coefficients 115/120, mais src/lib/cart.ts formatPrice ignore mode et prix panier dérivé overlay Clover; docs/BLOCAGES-MATT.md signale écart | quoteCart applique 115/120 sur source | vérifier prix réellement autoritatifs par canal, éviter double majoration, aucune modification commerciale |
+| Runtime | TanStack Start/React/Nitro, Bun lock, pg 8.13.1 | Node HTTP ESM, npm lock, pg 8.16.3, nodemailer | migration ciblée de contrats et tests; pas de remplacement aveugle package/lock |
+| Identité | src/lib/customer/repositories.ts désigne TAKATAK MasterCustomer seul responsable; adaptateurs indisponibles | tables customers/sessions et services locaux désactivés par défaut | conflit d'architecture et Loi25; ne pas activer stockage local ni dupliquer profils; définir contrat central et autorité |
+| Paiement | Clover Hosted Checkout, garde de signature et rapprochement dans src/lib/integration/providers/clover/webhook.ts | Stripe SDK synthétique et registres non-live, checkout=false | confirmer fournisseur retenu, éviter deux sources d'état; ne pas activer Stripe ni Clover |
+| SQL | db/migrations/0001–0004, schéma ppp, idempotence tenant et outbox/leases | db/001–008, tables compte et brouillons/receipts non-live | adapter contrats, migrations, isolation, contraintes et outbox; aucune migration prod |
+| Livraison | src/config/delivery.ts: NDG seul, forfait 500 cents, 12 FSA approximatives et rayon indicatif 6 km, commentaire propriétaire 2026-10-31 mais zones à confirmer | politique non chargée, codes postaux complets et deux succursales possibles dans évaluateur | 5 $/12 FSA/NDG = candidats documentés seulement; aucune extension Saint-Léonard, couverture ni frais activés sans preuve d'approbation |
+| Photos | fichiers hérités et monogramme provisoire, plan mentionne Canva | règle récente Library ChatGPT seule, 0/198 | ne pas copier les anciens médias; preuve de provenance |
+| Fiscalité | panier laisse taxes à Clover; snapshot ne contient pas de champs fiscaux par article | calcul RQ interne, matrice review_only | rapprocher caisse, taux TPS/TVQ indépendants, statut restaurant, portions/emballage, frais, facturation obligatoire; aucun total final non vérifié |
+| Extra 195 | snapshot du 29 oct. 178 items/226 groupes: 0 ID 0R7QXJAEN3YBE, 0 nom substitution, 0 modificateur poutine à 400 cents; map ne contient pas cet ID | extra bloqué | preuve PPP plus récente indirecte; actualiser inventaire marchand en lecture seule autorisée, vérifier ID et parents avant rattachement; pas de doublon |
+## Suite
+Comparer contrats d'API/tenant/identité, choisir source de prix et paiement par décision documentée, établir tests de compatibilité et migration isolée; préserver garde fail-closed, provenance média et refus de transaction. CI PR2 3/3 retournées, PR3 6/6 sur têtes lues ne prouvent pas interopérabilité ni LIVE.
