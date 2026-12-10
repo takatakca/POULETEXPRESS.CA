@@ -1,5 +1,5 @@
 import {normalizePizzaExtra,pizzaExtraChoices} from './pizza-extras.mjs';
-const plainLabels={185:['Pilon extra','Extra drumstick','Muslo extra'],187:['Salade de choux extra','Extra coleslaw','Ensalada de col extra'],188:['Feta extra','Extra feta','Feta extra']};
+const plainLabels={185:['Pilon extra','Extra drumstick','Muslo extra'],186:['Aile extra','Extra chicken wing','Alita extra'],187:['Salade de choux extra','Extra coleslaw','Ensalada de col extra'],188:['Feta extra','Extra feta','Feta extra']};
 const groups={
  190:[['steak','Steak','Steak','Bistec'],['chicken','Poulet','Chicken','Pollo'],['shawarma','Shawarma','Shawarma','Shawarma'],['shish-taouk','Shish taouk','Shish taouk','Shish taouk'],['gyros','Gyros','Gyros','Gyros']],
  191:[['bbq','BBQ','BBQ','BBQ'],['hot','Piquante','Hot','Picante'],['sweet-sour','Aigre-douce','Sweet and sour','Agridulce'],['honey-mustard','Moutarde miel','Honey mustard','Mostaza con miel'],['garlic-honey','Ail et miel','Garlic and honey','Ajo y miel']]
@@ -20,6 +20,7 @@ export function extraVariantFor(extra,item,meal,variant){
   if(item.category!=='Pizza'||!['8"','10"','12"','14"'].includes(variant))throw Error('Extra incompatible with pizza');
   return variant;
  }
+ if(id===186&&[10,13].includes(item.id))return undefined;
  if([185,187].includes(id)&&item.category==='Poulet frit')return undefined;
  if([188,190].includes(id)&&item.category==='Salades')return undefined;
  if(id===191&&burgerIds.has(item.id))return undefined;
