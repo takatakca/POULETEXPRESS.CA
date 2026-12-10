@@ -47,3 +47,27 @@ test('one explicit catalogue topping or meat is priced by parent pizza size',()=
  assert.throws(()=>cart([{id:1,quantity:1,extras:[tomato]}]));
  assert.throws(()=>cart([{id:193,variant:'10"',quantity:1}]));
 });
+
+test('documented nonpizza extras only attach to compatible single meals',()=>{
+ const cases=[
+  [{id:5,quantity:1,extras:[185]},403,420],
+  [{id:5,quantity:1,extras:[187]},173,180],
+  [{id:131,variant:'Petite',quantity:1,extras:[188]},321,335],
+  [{id:131,variant:'Large',quantity:1,extras:[{id:190,choice:'chicken'}]},403,420],
+  [{id:97,quantity:1,extras:[{id:191,choice:'bbq'}]},115,120]
+ ];
+ for(const [line,pickup,delivery] of cases){
+  assert.equal(cart([line]).lines[0].extraCents,pickup);
+  assert.equal(cart([line],'delivery').lines[0].extraCents,delivery);
+ }
+ for(const line of [
+  {id:1,quantity:1,extras:[185]},
+  {id:5,quantity:1,extras:[188]},
+  {id:97,quantity:1,meal:'combo',extras:[{id:191,choice:'bbq'}]},
+  {id:97,quantity:1,extras:[{id:190,choice:'chicken'}]},
+  {id:131,variant:'Petite',quantity:1,extras:[{id:190,choice:'unknown'}]},
+  {id:97,quantity:1,extras:[191]},
+  {id:5,quantity:1,extras:[185,187]},
+  ...[186,189,195].map(id=>({id:5,quantity:1,extras:[id]}))
+ ])assert.throws(()=>cart([line]));
+});
