@@ -9,7 +9,7 @@
   list.replaceChildren();
   for(const [key,entry] of entries){
    const li=document.createElement('li'),label=document.createElement('span'),quantity=document.createElement('input'),remove=document.createElement('button');
-   label.textContent=[entry.name,entry.line.variant,copy[entry.line.meal],entry.line.extras?.[0]===192?copy.extraCheese:copy.extraLabels?.[entry.line.extras?.[0]?.choice]].filter(Boolean).join(' · ')+' ';
+   label.textContent=[entry.name,entry.line.variant,copy[entry.line.meal],entry.line.extras?.[0]===192?copy.extraCheese:copy.extraLabels?.[typeof entry.line.extras?.[0]==='number'?String(entry.line.extras[0]):entry.line.extras?.[0]?.id+':'+entry.line.extras?.[0]?.choice]].filter(Boolean).join(' · ')+' ';
    quantity.type='number';quantity.min='1';quantity.max='20';quantity.step='1';quantity.value=entry.line.quantity;
    quantity.setAttribute('aria-label',copy.quantity+' — '+label.textContent);
    quantity.addEventListener('change',()=>{const n=Number(quantity.value);if(!Number.isInteger(n)||n<1||n>20){quantity.value=entry.line.quantity;return;}entry.line.quantity=n;refresh();});
