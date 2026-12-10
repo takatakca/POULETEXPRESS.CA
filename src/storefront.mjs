@@ -10,13 +10,16 @@ export function renderStorefront(mode='pickup',language='fr',customerRecognized=
  if(!['pickup','delivery'].includes(mode)) throw new Error('Canal invalide');
  const channelCopy={fr:['Mode de commande','À emporter','Livraison'],en:['Order method','Pickup','Delivery'],es:['Modalidad de pedido','Para llevar','Entrega']}[locale];
  const channelNav='<nav aria-label="'+escape(channelCopy[0])+'">'+['pickup','delivery'].map((channel,i)=>'<a href="?lang='+locale+'&amp;mode='+channel+'"'+(channel===mode?' aria-current="true"':'')+'>'+escape(channelCopy[i+1])+'</a>').join(' · ')+'</nav>';
- const categories=[...new Set(items.map(item=>item.category))];
+ const visibleItems=items.filter(item=>item.category!=='Bol Choix du Chef');
+ const categories=[...new Set(visibleItems.map(item=>item.category))];
  const categoryLabels={en:['Chicken wings or nuggets','Fried chicken','Trios #1–18','Family combos','Pizza','Double pizza','Pizza specials','Promotional menu','Submarine sandwiches','Fries / poutine','Snack bar','Pita / wrap / plate','Salads','Mexican','Spaghetti / lasagna','Desserts','Beverages','Extras','Chef’s choice bowl'],es:['Alitas o nuggets de pollo','Pollo frito','Tríos #1–18','Combos familiares','Pizza','Pizza doble','Promociones de pizza','Menú promocional','Sándwiches submarinos','Papas fritas / poutine','Comida rápida','Pita / wrap / plato','Ensaladas','Mexicano','Espaguetis / lasaña','Postres','Bebidas','Extras','Bol a elección del chef']};
  const categoryTitle={fr:'Catégories du menu',en:'Menu categories',es:'Categorías del menú'}[locale];
  const categoryNav='<nav aria-label="'+escape(categoryTitle)+'"><ul>'+categories.map((category,i)=>'<li><a href="#category-'+i+'">'+escape(categoryLabels[locale]?.[i]??category)+'</a></li>').join('')+'</ul></nav>';
- const cards=categories.map((category,i)=>'<section id="category-'+i+'" aria-labelledby="category-title-'+i+'"><h2 id="category-title-'+i+'">'+escape(categoryLabels[locale]?.[i]??category)+'</h2><div class="category-grid">'+items.filter(item=>item.category===category).map(item=>{
+ const cards=categories.map((category,i)=>'<section id="category-'+i+'" aria-labelledby="category-title-'+i+'"><h2 id="category-title-'+i+'">'+escape(categoryLabels[locale]?.[i]??category)+'</h2><div class="category-grid">'+visibleItems.filter(item=>item.category===category).map(item=>{
+  const phoneOnly=[65,66,67].includes(item.id);
+  const phoneCopy={fr:'À emporter, par téléphone seulement',en:'Pickup by phone only',es:'Solo para llevar por teléfono'}[locale];
   const variants=variantsFor(item);
-  const prices=(variants.length?variants:[{label:'',base:item.base}]).map(v=>{
+  const prices=phoneOnly?'<li>'+escape(item.base)+' — <a href="tel:+14509994999">'+escape(phoneCopy)+'</a></li>':(variants.length?variants:[{label:'',base:item.base}]).map(v=>{
    try{return '<li>'+escape(v.label)+' '+escape(money(quote(item.id,mode,v.label||undefined),locale))+'</li>';}
    catch{return '<li>'+escape(m.price)+'</li>';}
   }).join('');
