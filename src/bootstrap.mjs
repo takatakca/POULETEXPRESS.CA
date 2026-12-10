@@ -23,7 +23,11 @@ export async function bootstrap(env=process.env,{poolFactory=createPool,mailerFa
   const mailer=await mailerFactory(env);
   await mailer.verify();
   const server=listen(port,{enabled,privacyWorkerEnabled,pool,mailer,origin:env.AUTH_ORIGIN,rateSecret:env.AUTH_RATE_SECRET,env});
-  server.once('close',()=>{void pool.end();});
+  let closing;
+  server.closeDependencies=()=>closing??=(async()=>{await server.stopPrivacyWorker?.();await pool.end();})();
+  const cleanup=()=>{void server.closeDependencies().catch(()=>console.error('Dependency shutdown failed'));};
+  server.once('close',cleanup);
+  server.once('error',cleanup);
   return server;
  }catch(error){await pool.end();throw error;}
 }
