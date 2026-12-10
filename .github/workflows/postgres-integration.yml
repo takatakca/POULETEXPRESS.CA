@@ -30,6 +30,14 @@ jobs:
           PGUSER: test
           PGPASSWORD: test-only
           PGDATABASE: test
+      - run: |
+          psql -v ON_ERROR_STOP=1 -c "CREATE DATABASE bootstrap_test"
+          for file in db/*.sql; do psql -d bootstrap_test -v ON_ERROR_STOP=1 -f "$file"; done
+        env:
+          PGHOST: 127.0.0.1
+          PGUSER: test
+          PGPASSWORD: test-only
+          PGDATABASE: test
       - run: node --test tests/bootstrap-postgres.integration.mjs
       - run: node --test tests/auth-postgres.integration.mjs
       - run: node --test tests/privacy-notifications.test.mjs
