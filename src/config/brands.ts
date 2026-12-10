@@ -202,12 +202,11 @@ export const BRANDS: Brand[] = [
       "chicken wings delivery",
       "chicken wings near me",
       "fried chicken ndg",
-      "bol choix du chef",
     ],
     hook: { en: ["Craving", "Poulet Express?"], fr: ["Envie de", "Poulet Express ?"] },
     description: {
-      fr: `Poulet Express, ce sont les ailes de poulet et les croquettes avec frites, sauce et Pepsi, de 6 à 25 morceaux, le poulet frit, les trios burger et le Bol Choix du Chef, ${KITCHENS_FR}.`,
-      en: `Poulet Express is chicken wings and nuggets with fries, sauce and Pepsi, from 6 to 25 pieces, fried chicken, burger combos and the Chef's Choice Bowl, ${KITCHENS_EN}.`,
+      fr: `Poulet Express, ce sont les ailes de poulet et les croquettes avec frites, sauce et Pepsi, de 6 à 25 morceaux, le poulet frit et les trios burger, ${KITCHENS_FR}.`,
+      en: `Poulet Express is chicken wings and nuggets with fries, sauce and Pepsi, from 6 to 25 pieces, fried chicken and burger combos, ${KITCHENS_EN}.`,
     },
     about: {
       fr: [

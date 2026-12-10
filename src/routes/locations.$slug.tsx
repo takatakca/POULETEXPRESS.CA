@@ -168,10 +168,15 @@ function LocationDetailPage() {
 
             <p className="mt-4 text-sm text-muted-foreground">
               {loc.statusNote ??
-                t(
-                  "Hours not confirmed for this location yet.",
-                  "Heures non confirmées pour cet emplacement.",
-                )}
+                (loc.openingHours
+                  ? t(
+                      "Open every day, 11 a.m. to 11 p.m.",
+                      "Ouvert tous les jours, de 11 h à 23 h.",
+                    )
+                  : t(
+                      "Hours not confirmed for this location yet.",
+                      "Heures non confirmées pour cet emplacement.",
+                    ))}
             </p>
 
             <div className="mt-5 grid gap-2 sm:grid-cols-2">
