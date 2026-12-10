@@ -5,10 +5,10 @@ import {createServer} from 'node:net';
 import {Pool} from 'pg';
 import {bootstrap} from '../src/bootstrap.mjs';
 import {enqueueOldAddressNotice} from '../src/privacy-notifications.mjs';
-const db={host:'127.0.0.1',user:'test',password:'test-only',database:'test'};
+const db={host:'127.0.0.1',user:'test',password:'test-only',database:'bootstrap_test'};
 async function freePort(){const s=createServer();s.listen(0,'127.0.0.1');await once(s,'listening');const p=s.address().port;await new Promise(r=>s.close(r));return p;}
 test('fresh migrated database startup and active worker drain',{timeout:15000},async()=>{
- const env={PORT:String(await freePort()),AUTH_ENABLED:'true',PRIVACY_WORKER_ENABLED:'true',AUTH_ORIGIN:'https://example.invalid',AUTH_RATE_SECRET:'x'.repeat(32),PRIVACY_OUTBOX_KEY:Buffer.alloc(32,7).toString('base64'),DATABASE_URL:'postgres://test@localhost/test',SMTP_PORT:'587',SMTP_HOST:'example.invalid',SMTP_USER:'test',SMTP_PASSWORD:'test',SMTP_FROM:'test@example.invalid'};
+ const env={PORT:String(await freePort()),AUTH_ENABLED:'true',PRIVACY_WORKER_ENABLED:'true',AUTH_ORIGIN:'https://example.invalid',AUTH_RATE_SECRET:'x'.repeat(32),PRIVACY_OUTBOX_KEY:Buffer.alloc(32,7).toString('base64'),DATABASE_URL:'postgres://test@localhost/bootstrap_test',SMTP_PORT:'587',SMTP_HOST:'example.invalid',SMTP_USER:'test',SMTP_PASSWORD:'test',SMTP_FROM:'test@example.invalid'};
  const pool=new Pool(db);let ended=0;const end=pool.end.bind(pool);pool.end=async()=>{ended++;return end();};
  let release,entered;const gate=new Promise(r=>{release=r;});const sending=new Promise(r=>{entered=r;});let server;
  try{
