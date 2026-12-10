@@ -36,3 +36,8 @@ Le Drive connecté est maintenant le compte promohavana.ca : le dossier Poulet E
 - **Exécution** : tâche navigateur Clover lancée le 2026-12-10 (compte takatak.ca@gmail.com) — vérifier l’inventaire en direct d’abord (anti-doublon), créer les 19. Le marchand et le catalogue sont partagés : les 19 créés une fois servent Po Poulet, Poulet Express et BMBD. IDs Clover à consigner à son retour.
 - **Déploiement (bloqué, noté une fois)** : domaine pouletexpress.ca = achat réservé à Matt ; cible Coolify Poulet Express + PostgreSQL LIVE + clés Clover LIVE + DATABASE_URL = développeur de Matt / propriétaire. Aucune clé lue ni copiée ici.
 - **Clover — BLOQUÉ 2026-12-10 ~02:08 EST** : connexion au tableau de bord Clover (takatak.ca@gmail.com) bloquée par le code à 6 chiffres de l’application d’authentification — mot de passe accepté, étape du code non complétée (2 tentatives). RIEN créé ni modifié (aucun des 19, aucune promo, Oréo intact à 7,99 $). Il faut le code actuel de Matt (ou qu’il le tape dans l’onglet ouvert) ; la tâche reprend ensuite : vérifier l’inventaire en direct, créer les 19 (nº 4–22), sans doublon.
+
+## Mise à jour 2026-12-10 (fin d'avant-midi, Taktak)
+- CI de la PR #2 : l'échec « Typecheck, lint… » venait d'eslint/prettier sur les .mjs de main (`eslint .`); corrigé et poussé; `tsc`, vitest et node:test passent en local. À reconfirmer sur GitHub après le push.
+- Déploiement : pouletexpress.ca répond 502 (aucun hébergement); toujours bloqué — domaine, Coolify, PostgreSQL LIVE, clés Clover (création des 19 articles bloquée par le code 2FA).
+- Concurrent : voir docs/ANALYSE-CONCURRENT-2026-12-10.md (comparaison prix/menu/expérience incomplète : site de Freakin' Poulet introuvable).
