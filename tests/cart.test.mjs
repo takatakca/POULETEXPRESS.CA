@@ -22,3 +22,15 @@ test('rejects client prices, invalid formats, ineligible items and unapproved ex
  assert.throws(()=>cart([{id:1,quantity:1}],'unknown'));
  assert.throws(()=>quoteCart({mode:'pickup',lines:[{id:1,quantity:1}],subtotalCents:1}));
 });
+
+test('extra cheese must belong to a single pizza of the same size',()=>{
+ const result=cart([{id:30,variant:'10"',quantity:2,extras:[192]},{id:30,variant:'10"',quantity:1}],'delivery');
+ assert.equal(result.lines.length,2);
+ assert.equal(result.lines[0].extraCents,599);
+ assert.equal(result.lines[0].unitCents,2278);
+ assert.equal(result.lines[0].lineCents,4556);
+ assert.equal(result.subtotalCents,6235);
+ assert.deepEqual(result.lines[0].extras,[192]);
+ assert.equal(cart([{id:30,variant:'10"',quantity:1,extras:[192]}]).subtotalCents,2183);
+ for(const line of [{id:1,quantity:1,extras:[192]},{id:30,quantity:1,extras:[192]},{id:30,variant:'10"',quantity:1,extras:[192,192]},{id:30,variant:'10"',quantity:1,extras:[193]},{id:30,variant:'10"',quantity:1,extras:[195]},{id:30,variant:'10"',quantity:1,extras:[{id:192,price:1}]},{id:192,variant:'10"',quantity:1}])assert.throws(()=>cart([line]));
+});
