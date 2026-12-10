@@ -13,5 +13,7 @@ export async function exportPersonalData(pool,cookie){
  const customer=await pool.query('SELECT email,created_at,verified_at FROM customers WHERE id=$1',[id]);
  if(!customer.rowCount)return null;
  const requests=await pool.query('SELECT kind,created_at,resolved_at FROM privacy_requests WHERE customer_id=$1 ORDER BY created_at',[id]);
- return {customer:customer.rows[0],privacyRequests:requests.rows};
+ const consents=await pool.query('SELECT purpose,granted,changed_at FROM customer_consents WHERE customer_id=$1 ORDER BY purpose',[id]);
+ const events=await pool.query('SELECT purpose,granted,created_at FROM customer_consent_events WHERE customer_id=$1 ORDER BY created_at,id',[id]);
+ return {customer:customer.rows[0],privacyRequests:requests.rows,consents:consents.rows,consentEvents:events.rows};
 }
