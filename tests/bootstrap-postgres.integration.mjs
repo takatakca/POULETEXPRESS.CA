@@ -29,3 +29,29 @@ test('fresh migrated database startup and active worker drain',{timeout:15000},a
  await assert.rejects(bootstrap(env,{poolFactory:async()=>rejectedPool,mailerFactory:async()=>({verify:async()=>{throw Error('SMTP unavailable');}}),listen:()=>assert.fail('must not listen')}));
  assert.equal(closed,true);
 });
+
+test('exhausted notification monitoring uses real isolated PostgreSQL',async()=>{
+ const pool=new Pool(db);
+ const {startPrivacyWorker,countExhaustedNotices}=await import('../src/privacy-worker.mjs');
+ const env={PRIVACY_OUTBOX_KEY:Buffer.alloc(32,9).toString('base64')};
+ const events=[];let worker;
+ try{
+  const customer=await pool.query("INSERT INTO customers(email) VALUES('exhausted-monitor@example.invalid') RETURNING id");
+  const customerId=customer.rows[0].id;
+  await enqueueOldAddressNotice(pool,{customerId,previousEmail:'old-monitor@example.invalid'},env);
+  await enqueueOldAddressNotice(pool,{customerId,previousEmail:'old-monitor@example.invalid'},env);
+  const rows=await pool.query('SELECT id FROM privacy_notification_outbox WHERE customer_id=$1 ORDER BY id',[customerId]);
+  const [a,b]=rows.rows.map(r=>r.id);
+  await pool.query('UPDATE privacy_notification_outbox SET attempts=8 WHERE id=$1',[a]);
+  await pool.query('UPDATE privacy_notification_outbox SET attempts=7 WHERE id=$1',[b]);
+  assert.equal(await countExhaustedNotices(pool),1);
+  worker=startPrivacyWorker({pool,mailer:{},env,report:e=>events.push(e),deliver:async()=>({failed:0})});
+  await worker.tick();await worker.tick();
+  await pool.query('UPDATE privacy_notification_outbox SET attempts=8 WHERE id=$1',[b]);
+  await worker.tick();
+  await pool.query('UPDATE privacy_notification_outbox SET delivered_at=now() WHERE customer_id=$1',[customerId]);
+  await worker.tick();
+  assert.deepEqual(events,[{type:'privacy_notifications_exhausted',count:1},{type:'privacy_notifications_exhausted',count:2},{type:'privacy_notifications_exhausted_cleared'}]);
+  assert.equal(await countExhaustedNotices(pool),0);
+ }finally{await worker?.stop();await pool.end();}
+});
