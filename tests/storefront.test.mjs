@@ -18,16 +18,7 @@ test('langue navigateur, sélection et préférence',async()=>{
   const page=await (await fetch(url+'/?lang='+lang+'&mode='+mode)).text();
   assert.equal((page.match(/<article>/g)||[]).length,195);
   assert.equal((page.match(/<section id="category-/g)||[]).length,18);
-  for(const price of ['16,99 
- }finally{await new Promise(r=>server.close(r));}
-});
-,'40,99 
- }finally{await new Promise(r=>server.close(r));}
-});
-,'59,99 
- }finally{await new Promise(r=>server.close(r));}
-});
-])assert.ok(page.includes(price+' — <a href="tel:+14509994999">'));
+  for(const price of ['16,99 $','40,99 $','59,99 $'])assert.ok(page.includes(price+' — <a href="tel:+14509994999">'));
   const label={fr:'À emporter, par téléphone seulement',en:'Pickup by phone only',es:'Solo para llevar por teléfono'}[lang];
   assert.equal(page.split(label).length-1,3);
  }
