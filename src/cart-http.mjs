@@ -11,9 +11,9 @@ export async function cartPreview(req,res){
  if(Number(req.headers['content-length'])>maxBytes){req.resume();return reply(413,{error:'Request too large'});}
  try{
   let size=0;const chunks=[];
-  for await(const chunk of req){
+  for await(const chunk of req.iterator({destroyOnReturn:false})){
    size+=chunk.length;
-   if(size>maxBytes){reply(413,{error:'Request too large'});return;}
+   if(size>maxBytes){req.resume();return reply(413,{error:'Request too large'});}
    chunks.push(chunk);
   }
   const input=JSON.parse(Buffer.concat(chunks).toString('utf8'));
