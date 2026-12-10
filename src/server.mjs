@@ -1,3 +1,4 @@
+import {startPrivacyWorker} from './privacy-worker.mjs';
 import {recognizeCustomer} from './customer-session.mjs';
 import {createRateLimiter} from './auth-rate.mjs';
 import {authHandler} from './auth-http.mjs';
@@ -18,4 +19,4 @@ export function handler(req,res,recognized=false){
  res.setHeader('Content-Type','text/html; charset=utf-8');
  res.end(renderStorefront(url.searchParams.get('mode')==='delivery'?'delivery':'pickup',lang,recognized));
 }
-export function start(port=3000,authConfig={}){const config={...authConfig};if(config.enabled)config.limit=createRateLimiter(config.pool,config.rateSecret);const auth=authHandler(config);return createServer(async(req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);try{return handler(req,res,config.enabled?Boolean(await recognizeCustomer(config.pool,req.headers.cookie)):false);}catch{res.writeHead(503);res.end('Unavailable');}}).listen(port);}
+export function start(port=3000,authConfig={}){const config={...authConfig};if(config.enabled)config.limit=createRateLimiter(config.pool,config.rateSecret);const auth=authHandler(config);const worker=config.enabled&&config.privacyWorkerEnabled===true?startPrivacyWorker({pool:config.pool,mailer:config.mailer,env:config.env??process.env}):null;const server=createServer(async(req,res)=>{if(new URL(req.url,'http://localhost').pathname.startsWith('/auth/'))return auth(req,res);try{return handler(req,res,config.enabled?Boolean(await recognizeCustomer(config.pool,req.headers.cookie)):false);}catch{res.writeHead(503);res.end('Unavailable');}});server.once('close',()=>{void worker?.stop();});server.once('error',()=>{void worker?.stop();});return server.listen(port);}
