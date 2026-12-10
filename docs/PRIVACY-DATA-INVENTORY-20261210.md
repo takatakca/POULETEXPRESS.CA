@@ -31,3 +31,6 @@ Les onze tables restent inventoriées. Les écarts de conservation, suppression,
 
 ## Préparation migration 006 — non déployée
 Table supplémentaire `order_draft_idempotency`: UUID compte, hash clé, empreinte devis, snapshot des lignes/tarifs, date. Total inventaire code 12 tables, dont 1 préparation non activée. Pas d'adresse, paiement ou données marchand dans snapshot. Aucun accès HTTP ni stockage client LIVE. Avant activation: valider durée et finalité, traiter FK RESTRICT et droits d'accès/effacement, inclure métadonnées de devis dans export approprié. Ne pas conserver indéfiniment ni supprimer sans politique validée.
+
+## Préparation migration 007 — non déployée
+Table `stripe_webhook_replay_guard`: identifiants compte marchand, événement, PaymentIntent, montant/devise, référence de commande, mode non-live et horodatage. Pas de corps brut, signature, secret, donnée bancaire ni adresse; les références pourraient devenir indirectement personnelles si reliées aux commandes. Inventaire code: 13 tables dont deux préparations non activées. Conservation, accès, export et effacement à définir avant activation; aucun registre LIVE ni suppression de données.
