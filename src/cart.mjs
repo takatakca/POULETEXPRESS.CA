@@ -1,4 +1,4 @@
-import {normalizePizzaExtra} from './pizza-extras.mjs';
+import {normalizeCartExtra,extraVariantFor} from './cart-extras.mjs';
 import {items,quoteMeal,quote} from './catalogue.mjs';
 
 const catalogueById=new Map(items.map(item=>[item.id,item]));
@@ -17,9 +17,8 @@ export function quoteCart(input){
   const item=catalogueById.get(id);
   if(!item||phoneOnly.has(id)||item.category==='Bol Choix du Chef'||item.category==='EXTRA')throw Error('Item not eligible for standalone online quote');
   if(!Array.isArray(extras)||extras.length>1)throw Error('Unapproved extras');
-  const normalizedExtras=extras.map(normalizePizzaExtra);
-  if(extras.length&&(item.category!=='Pizza'||meal!=='single'||!['8"','10"','12"','14"'].includes(variant)))throw Error('Extra incompatible with product');
-  const extraCents=normalizedExtras.length?quote(typeof normalizedExtras[0]==='number'?normalizedExtras[0]:normalizedExtras[0].id,mode,variant):0;
+  const normalizedExtras=extras.map(normalizeCartExtra);
+  const extraCents=normalizedExtras.length?quote(typeof normalizedExtras[0]==='number'?normalizedExtras[0]:normalizedExtras[0].id,mode,extraVariantFor(normalizedExtras[0],item,meal,variant)):0;
   const unitCents=quoteMeal(id,mode,variant,meal)+extraCents;
   const key=JSON.stringify([id,variant??null,meal,normalizedExtras]);
   const count=(merged.get(key)?.quantity??0)+quantity;
