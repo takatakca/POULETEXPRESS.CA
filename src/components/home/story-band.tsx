@@ -16,8 +16,7 @@ const dotClass: Record<StoryStatus, string> = {
 };
 
 /**
- * "From Montréal-Nord to the next chapter" — homepage brand story with an
- * honest, non-operational expansion timeline. No fabricated dates.
+ * Homepage brand band: the two real kitchens, no invented history or dates.
  */
 export function StoryBand() {
   const { t } = usePPP();
@@ -37,14 +36,14 @@ export function StoryBand() {
             {t("The Poulet Express story", "L'histoire de Poulet Express")}
           </p>
           <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-            {t("Montréal-Nord to", "De Montréal-Nord")}
+            {t("Two kitchens,", "Deux cuisines,")}
             <br />
-            <span className="text-flame">{t("the next chapter", "au prochain chapitre")}</span>
+            <span className="text-flame">{t("one chicken menu", "un seul menu poulet")}</span>
           </h2>
           <p className="mt-3 max-w-xl text-sm text-muted-foreground">
             {t(
-              "Poulet Express started as one kitchen in Montréal-Nord. That original store is closed today, but the recipes moved with us — first to NDG, then Sainte-Catherine E, and now toward a handful of new neighbourhoods.",
-              "Poulet Express est né d'une seule cuisine à Montréal-Nord. Ce premier commerce est fermé aujourd'hui, mais les recettes nous ont suivis — d'abord à NDG, puis Sainte-Catherine E, et maintenant vers de nouveaux quartiers.",
+              "Poulet Express serves Montréal from two kitchens: NDG and Saint-Léonard. Open every day, 11 a.m. to 11 p.m.",
+              "Poulet Express sert Montréal depuis deux cuisines : NDG et Saint-Léonard. Ouvert tous les jours, de 11 h à 23 h.",
             )}
           </p>
           <Link

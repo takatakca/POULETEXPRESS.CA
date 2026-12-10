@@ -220,17 +220,6 @@ export const faqEntries: FaqEntry[] = [
     tags: ["coming soon", "new location", "opening"],
   },
   {
-    id: "montreal-nord-closed",
-    category: "locations",
-    questionEn: "Is the Montréal-Nord location still open?",
-    questionFr: "L'emplacement de Montréal-Nord est-il toujours ouvert?",
-    answerEn:
-      "No, the original Montréal-Nord location is closed. Please order from an open Poulet Express kitchen instead — see the Locations page for current addresses and phone numbers.",
-    answerFr:
-      "Non, l'emplacement d'origine à Montréal-Nord est fermé. Veuillez commander auprès d'une cuisine Poulet Express ouverte — consultez la page Emplacements pour les adresses et numéros actuels.",
-    tags: ["montreal-nord", "montréal-nord", "closed", "old location"],
-  },
-  {
     id: "account-why",
     category: "account",
     questionEn: "Why should I create an account?",

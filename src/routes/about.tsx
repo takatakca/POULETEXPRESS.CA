@@ -28,7 +28,7 @@ import { externalPresence } from "@/config/external-presence";
 const TITLE_EN = "Our Story | Poulet Express";
 const TITLE_FR = "Notre histoire | Poulet Express";
 const DESC_EN =
-  "Poulet Express started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
+  "Poulet Express serves Montréal from two kitchens, NDG and Saint-Léonard, open every day from 11 a.m. to 11 p.m.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -171,50 +171,6 @@ function AboutPage() {
             </Reveal>
           </div>
         </section>
-
-        {/* 02 — WHERE Poulet Express STARTED */}
-        {origin && (
-          <section className="mx-auto grid max-w-[80rem] gap-6 px-3 py-12 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-12 lg:py-16">
-            <Reveal className="relative">
-              <div className="clip-rise relative overflow-hidden">
-                <img
-                  src={crew}
-                  alt=""
-                  loading="lazy"
-                  className="ken-burns h-56 w-full object-cover sm:h-96"
-                />
-                <span className="absolute left-0 top-0 bg-background px-2 py-1 font-display text-[0.55rem] uppercase tracking-[0.3em] text-muted-foreground">
-                  {t("Former location — closed", "Ancien emplacement — fermé")}
-                </span>
-              </div>
-            </Reveal>
-            <Reveal delay={90}>
-              <Eyebrow>
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="h-3.5 w-3.5" />
-                  {t("Where Poulet Express started", "Là où Poulet Express a commencé")}
-                </span>
-              </Eyebrow>
-              <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-                {origin.neighborhood}
-              </h2>
-              <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">
-                {t(
-                  "Poulet Express started in Montréal-Nord as a neighbourhood food operation built around what people actually order — pizza, chicken, poutine, subs and late-night comfort food. That original address is closed today, but it's still where the name and the menu come from.",
-                  "Poulet Express a commencé à Montréal-Nord comme un commerce de quartier bâti autour de ce que les gens commandent vraiment — pizza, poulet, poutine, sous-marins et bouffe réconfort de fin de soirée. Cette adresse d'origine est fermée aujourd'hui, mais c'est de là que viennent le nom et le menu.",
-                )}
-              </p>
-              <Link
-                to="/locations/$slug"
-                params={{ slug: origin.slug }}
-                className="cta-motion mt-5 inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
-              >
-                {t("View the Montréal-Nord story", "Voir l'histoire de Montréal-Nord")}
-                <ArrowUpRight className="cta-arrow h-4 w-4" />
-              </Link>
-            </Reveal>
-          </section>
-        )}
 
         {/* 03 — Poulet Express TODAY */}
         <section className="border-y border-border bg-card/40">

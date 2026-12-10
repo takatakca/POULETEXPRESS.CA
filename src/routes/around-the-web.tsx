@@ -171,34 +171,6 @@ function AroundTheWebPage() {
           actionLabel={t("Order here", "Commander ici")}
         />
 
-        {legacy.length > 0 && (
-          <Reveal as="section" className="mt-16 border-t border-border pt-10">
-            <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-muted-foreground">
-              {t("Where it started", "Là où tout a commencé")}
-            </p>
-            <h2 className="mt-1 font-display text-3xl uppercase leading-none text-muted-foreground sm:text-4xl">
-              {t("The Montréal-Nord chapter", "Le chapitre Montréal-Nord")}
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-              {t(
-                "Poulet Express began on Rue Léger in Montréal-Nord. Those pages still exist online, so we point at them honestly — they belong to that first kitchen, not to the Somerled restaurant serving you today.",
-                "Poulet Express a commencé rue Léger, à Montréal-Nord. Ces pages existent toujours en ligne, alors nous les indiquons honnêtement — elles appartiennent à cette première cuisine, pas au restaurant de Somerled qui vous sert aujourd'hui.",
-              )}
-            </p>
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {legacy.map((r) => (
-                <HistoricalPlatformCard
-                  key={r.id}
-                  record={r}
-                  label={t("First location", "Premier emplacement")}
-                  note={t("Montréal-Nord", "Montréal-Nord")}
-                  actionLabel={t("View archived page", "Voir la page archivée")}
-                />
-              ))}
-            </div>
-          </Reveal>
-        )}
-
         <Reveal as="section" className="mt-16">
           <h2 className="font-display text-2xl uppercase leading-none">
             {t(

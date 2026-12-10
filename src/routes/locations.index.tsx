@@ -17,7 +17,7 @@ export const Route = createFileRoute("/locations/")({
       {
         name: "description",
         content:
-          "Every Poulet Express location: open restaurants in Notre-Dame-de-Grâce and Sainte-Catherine E, stores coming soon, and our original Montréal-Nord kitchen.",
+          "Every Poulet Express location: our open kitchens in Notre-Dame-de-Grâce and Saint-Léonard, with addresses, hours and phone.",
       },
       { property: "og:title", content: "Poulet Express Locations" },
       {

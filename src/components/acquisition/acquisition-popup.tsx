@@ -101,7 +101,7 @@ export function AcquisitionPopup() {
         <div className="relative h-[180px] shrink-0 overflow-hidden sm:h-auto sm:w-[44%]">
           <img
             src={popupFood}
-            alt="Poulet Express rotisserie plate"
+            alt="Poulet Express"
             className="image-in h-full w-full object-cover object-center"
             loading="lazy"
             decoding="async"

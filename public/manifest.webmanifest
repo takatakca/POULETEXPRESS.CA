@@ -15,13 +15,13 @@
   ],
   "icons": [
     {
-      "src": "/icons/ppp-512.png",
+      "src": "/icons/poulet-express-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/ppp-512.png",
+      "src": "/icons/poulet-express-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
