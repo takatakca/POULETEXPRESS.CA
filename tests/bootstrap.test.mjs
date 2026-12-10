@@ -11,10 +11,18 @@ test('startup verifies dependencies before listening',async()=>{
  const calls=[];const server=new EventEmitter();
  await bootstrap(env,{poolFactory:async()=>({query:async()=>calls.push('db'),end:async()=>calls.push('end')}),mailerFactory:async()=>({verify:async()=>calls.push('smtp')}),listen:(port,config)=>{assert.equal(config.privacyWorkerEnabled,true);calls.push('listen');return server;}});
  assert.deepEqual(calls,['db','smtp','listen']);
- server.emit('close');assert.deepEqual(calls,['db','smtp','listen','end']);
+ server.emit('close');await server.closeDependencies();assert.deepEqual(calls,['db','smtp','listen','end']);
 });
 test('failed dependency closes pool and prevents listening',async()=>{
  let ended=false;
  await assert.rejects(bootstrap(env,{poolFactory:async()=>({query:async()=>{throw Error('unavailable');},end:async()=>{ended=true;}}),listen:()=>assert.fail('must not listen')}));
  assert.equal(ended,true);
+});
+
+test('shutdown waits for worker and closes pool once',async()=>{
+ const calls=[];const server=new EventEmitter();let release;
+ const gate=new Promise(r=>{release=r;});
+ server.stopPrivacyWorker=async()=>{calls.push('worker-start');await gate;calls.push('worker-stop');};
+ await bootstrap(env,{poolFactory:async()=>({query:async()=>{},end:async()=>calls.push('pool-end')}),mailerFactory:async()=>({verify:async()=>{}}),listen:()=>server});
+ server.emit('close');const pending=server.closeDependencies();assert.deepEqual(calls,['worker-start']);release();await pending;await server.closeDependencies();assert.deepEqual(calls,['worker-start','worker-stop','pool-end']);
 });
