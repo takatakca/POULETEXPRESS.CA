@@ -1,3 +1,4 @@
+import {readFileSync} from 'node:fs';
 import {cartPreview} from './cart-http.mjs';
 import {startPrivacyWorker} from './privacy-worker.mjs';
 import {recognizeCustomer} from './customer-session.mjs';
@@ -6,6 +7,7 @@ import {authHandler} from './auth-http.mjs';
 import {createServer} from 'node:http';
 import {renderStorefront} from './storefront.mjs';
 import {resolveLocale,locales} from './storefront-i18n.mjs';
+const cartClient=readFileSync(new URL('./cart-client.js',import.meta.url));
 export function handler(req,res,recognized=false){
  const url=new URL(req.url,'http://localhost');
  const selected=url.searchParams.get('lang');
@@ -14,7 +16,8 @@ export function handler(req,res,recognized=false){
  const lang=resolveLocale(locales.includes(selected)?selected:saved||preferred);
  res.setHeader('Cache-Control','no-store');
  res.setHeader('X-Content-Type-Options','nosniff');
- res.setHeader('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'");
+ res.setHeader('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'");
+ if(req.method==='GET'&&url.pathname==='/assets/cart-client.js'){res.setHeader('Content-Type','text/javascript; charset=utf-8');return res.end(cartClient);}
  if(req.method!=='GET'||url.pathname!=='/'){res.writeHead(404);return res.end();}
  if(locales.includes(selected))res.setHeader('Set-Cookie','lang='+lang+'; Path=/; SameSite=Lax; HttpOnly; Secure; Max-Age=31536000');
  res.setHeader('Content-Type','text/html; charset=utf-8');
