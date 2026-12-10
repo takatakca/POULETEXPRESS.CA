@@ -85,6 +85,7 @@ try{
   await cart.locator('#cart-clear').click();
  }
  for(const [productId,extraId,choice,variant,extraCents,label] of [
+ [1,189,'bbq',null,180,'BBQ'],
  [10,186,null,null,180,{fr:'Aile extra',en:'Extra chicken wing',es:'Alita extra'}[lang]],
  [5,185,null,null,420,{fr:'Pilon extra',en:'Extra drumstick',es:'Muslo extra'}[lang]],
  [5,187,null,null,180,{fr:'Salade de choux extra',en:'Extra coleslaw',es:'Ensalada de col extra'}[lang]],
