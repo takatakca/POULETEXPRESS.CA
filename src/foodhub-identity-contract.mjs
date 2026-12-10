@@ -5,7 +5,7 @@ const slug=/^[a-z0-9][a-z0-9-]{1,39}$/;
 const phonePattern=/^\+1[2-9][0-9]{9}$/;
 const safeError=status=>({ok:false,status});
 export function createIdentityContractFixture({tenant,transport,now=()=>Date.now()}={}){
- if(typeof tenant!=='string'||!slug.test(tenant)||tenant==='pppmtl'||tenant==='on2go'||typeof transport!=='function')throw Error('Explicit isolated tenant and transport required');
+ if(typeof tenant!=='string'||!slug.test(tenant)||!tenant.startsWith('fixture-')||tenant.length<=8||typeof transport!=='function')throw Error('Explicit isolated tenant and transport required');
  function tokenParts(token){
   if(typeof token!=='string'||token.length>1024)return null;
   const parts=token.split('.');
@@ -31,7 +31,7 @@ export function createIdentityContractFixture({tenant,transport,now=()=>Date.now
   return {ok:true,body:result.body};
  }
  function projection(customer,id){
-  if(!customer||customer.id!==id||!phonePattern.test(customer.phone)||!['fr','en'].includes(customer.lang)||typeof customer.marketingConsent!=='boolean')return null;
+  if(!customer||customer.id!==id||typeof customer.phone!=='string'||!phonePattern.test(customer.phone)||!['fr','en'].includes(customer.lang)||typeof customer.marketingConsent!=='boolean')return null;
   // A brand recognition view only; no addresses, phone, email, names, orders or consent details returned.
   return {id,lang:customer.lang};
  }
