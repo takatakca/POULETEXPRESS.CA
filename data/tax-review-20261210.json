@@ -1,0 +1,1991 @@
+{
+  "asOf": "2026-12-10",
+  "catalogueRef": "c2c6bd847efe0f6530de9ef0914d080abf015fca",
+  "status": "review_only",
+  "sources": [
+    "https://www.revenuquebec.ca/fr/entreprises/taxes/tpstvh-et-tvq/situations-particulieres-liees-a-la-tpstvh-et-a-la-tvq/alimentation-application-de-la-tps-et-de-la-tvq/fournisseurs-de-repas-daliments-et-de-boissons/restaurants-et-etablissements-hoteliers/",
+    "https://www.revenuquebec.ca/fr/entreprises/taxes/tpstvh-et-tvq/regles-de-base-relatives-a-lapplication-de-la-tpstvh-et-a-la-tvq/types-de-fournitures/fournitures-detaxees/"
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "6 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 2,
+      "name": "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 3,
+      "name": "15 MCX + Frites + 2 Sauces + Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 4,
+      "name": "25 MCX + Frites + 3 Sauces + 2 Pepsi (CROQ. OU AIL)",
+      "category": "Ailes de Poulet ou Croquettes",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 5,
+      "name": "3 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 6,
+      "name": "4 MCX + frites + sauce + salade de chou + Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 7,
+      "name": "9 MCX + frites + 2 sauces + 2 salades de chou + 3 Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 8,
+      "name": "15 MCX + 2 frites + 3 sauces + 2 salades de chou + 4 Pepsi (P. FRITS)",
+      "category": "Poulet frit",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 9,
+      "name": "Trio #1 — 2 hamburgers + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 10,
+      "name": "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 11,
+      "name": "Trio #3 — Cheeseburger double + rondelles d'oignon + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 12,
+      "name": "Trio #4 — 2 burgers poulet + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 13,
+      "name": "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 14,
+      "name": "Trio #6 — Burger double poulet mozza + rondelles d'oignon + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 15,
+      "name": "Trio #7 — 2 hot-dogs Vapeur + frite + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 16,
+      "name": "Trio #8 — 2 hot-dogs Michigan + frites + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 17,
+      "name": "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 18,
+      "name": "Trio #10 — 2 pitas Shish Taouk, Shawarma ou Gyros + 2 mini poutines + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 19,
+      "name": "Trio #11 — 2 assiettes Shish Taouk, Shawarma ou Gyros + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 20,
+      "name": "Trio #12 — 2 assiettes deux brochettes poulet ou porc + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 21,
+      "name": "Trio #13 — Pizza-Ghetti",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 22,
+      "name": "Trio #14 — Pizza César",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 23,
+      "name": "Trio #15 — Pizza Lasagne",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 24,
+      "name": "Trio #16 — Lasagne + salade du chef + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 25,
+      "name": "Trio #17 — Spaghetti + salade du chef + breuvage",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 26,
+      "name": "Trio #18 — Deux salades protéinées + 2 breuvages",
+      "category": "Trios #1 à #18",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 27,
+      "name": "Tacos Trio Familiale",
+      "category": "Family Combos",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 28,
+      "name": "4 Assiettes Libanais au Choix",
+      "category": "Family Combos",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 29,
+      "name": "4 Pita Libanais Trio au Choix",
+      "category": "Family Combos",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 30,
+      "name": "Pizza Napolitaine",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 31,
+      "name": "Pizza Végétarienne",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 32,
+      "name": "Pizza Toute Garnie",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 33,
+      "name": "Pizza Pepperonata",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 34,
+      "name": "Pizza Poulet",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 35,
+      "name": "Pizza Bacon",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 36,
+      "name": "Pizza Shawarma",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 37,
+      "name": "Pizza Shish Taouk",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 38,
+      "name": "Pizza Tacos",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 39,
+      "name": "Pizza Gyros",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 40,
+      "name": "Pizza Philly Steak",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 41,
+      "name": "Pain Magique",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 42,
+      "name": "Pain Magique Fromage",
+      "category": "Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 43,
+      "name": "2x Pizza Petite 10\"",
+      "category": "Double 2x Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 44,
+      "name": "2x Pizza Moyenne 12\"",
+      "category": "Double 2x Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 45,
+      "name": "2x Pizza Large 14\"",
+      "category": "Double 2x Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 46,
+      "name": "Combo A — Pizza Petite 10\" + petite poutine",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 47,
+      "name": "Combo B — Pizza Moyenne 12\" + moyenne poutine",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 48,
+      "name": "Combo C — Pizza Large 14\" + grande poutine",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 49,
+      "name": "Combo #1 — Pizza Bambino + 2 Pilons Frit + salade et sauce + frite + Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 50,
+      "name": "Combo #2 — Pizza Petite + 3 Pilons Frit + salade et sauce + frite + 2 Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 51,
+      "name": "Combo #3 — Pizza Moyenne + 4 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 52,
+      "name": "Combo #4 — Pizza Large + 5 Pilons Frit + salade et sauce + frite + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 53,
+      "name": "Combo #5 — Pizza Bambino + 10 ailes ou 12 croquettes + 1 Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 54,
+      "name": "Combo #6 — Pizza Petite + 12 ailes ou 15 croquettes + 2 Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 55,
+      "name": "Combo #7 — Pizza Moyenne + 15 ailes ou 18 croquettes + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 56,
+      "name": "Combo #8 — Pizza Large + 20 ailes ou 25 croquettes + 4 canettes de Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 57,
+      "name": "Combo #9 — Pizza Bambino + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 58,
+      "name": "Combo #10 — Pizza Petite + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 59,
+      "name": "Combo #11 — Pizza Moyenne + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 60,
+      "name": "Combo #12 — Pizza Large + sous-marin + Pepsi",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 61,
+      "name": "2 Pizzas COMBO DELUXE — 2x Bambino",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 62,
+      "name": "2 Pizzas COMBO DELUXE — 2x Petite",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 63,
+      "name": "2 Pizzas COMBO DELUXE — 2x Moyenne",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 64,
+      "name": "2 Pizzas COMBO DELUXE — 2x Large",
+      "category": "Promo Pizza",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 65,
+      "name": "Promo — Une pizza large 14\" (emporter seulement)",
+      "category": "Menu promotionnel",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 66,
+      "name": "Promo — Repas familial (emporter seulement)",
+      "category": "Menu promotionnel",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 67,
+      "name": "Promo — Super familial (emporter seulement)",
+      "category": "Menu promotionnel",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 68,
+      "name": "Sous-marin Pepperoni — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 69,
+      "name": "Sous-marin Pepperoni — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 70,
+      "name": "Sous-marin Shawarma — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 71,
+      "name": "Sous-marin Shawarma — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 72,
+      "name": "Sous-marin Shish Taouk — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 73,
+      "name": "Sous-marin Shish Taouk — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 74,
+      "name": "Sous-marin Steak — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 75,
+      "name": "Sous-marin Steak — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 76,
+      "name": "Sous-marin Poulet — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 77,
+      "name": "Sous-marin Poulet — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 78,
+      "name": "Sous-marin Gyros — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 79,
+      "name": "Sous-marin Gyros — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 80,
+      "name": "Sous-marin Tacos — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 81,
+      "name": "Sous-marin Tacos — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 82,
+      "name": "Sous-marin Végétarienne — 7\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 83,
+      "name": "Sous-marin Végétarienne — 14\"",
+      "category": "Sous-Marins",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 84,
+      "name": "Frites Maison",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 85,
+      "name": "Poutine classique",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 86,
+      "name": "Poutine Tacos",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 87,
+      "name": "Poutine Toute Garnie",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 88,
+      "name": "Poutine Gyros",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 89,
+      "name": "Poutine Italienne",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 90,
+      "name": "Poutine Steak",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 91,
+      "name": "Poutine Shish Taouk",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 92,
+      "name": "Poutine Hot-dog",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 93,
+      "name": "Poutine Bacon",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 94,
+      "name": "Frites Sauce",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 95,
+      "name": "Frites Michigan",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 96,
+      "name": "Poutine Shawarma",
+      "category": "FRITES/POUTINES",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 97,
+      "name": "Big Matt",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 98,
+      "name": "Rondelles d'oignon",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 99,
+      "name": "Hot-dog Toasté",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 100,
+      "name": "Samoussa 2(MCX)",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 101,
+      "name": "Empanadas",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 102,
+      "name": "Végé Burger",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 103,
+      "name": "Burger Poulet",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 104,
+      "name": "Burger Poisson",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 105,
+      "name": "Philly Burger",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 106,
+      "name": "Sloppy Joe",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 107,
+      "name": "Hot-dog Vapeur",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 108,
+      "name": "Hot-dog Michigan",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 109,
+      "name": "Hot-dog Suprême",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 110,
+      "name": "Pâté jamaïcain",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 111,
+      "name": "Hamburger",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 112,
+      "name": "Cheeseburger",
+      "category": "Casse-Croûte",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 113,
+      "name": "Pita / Wrap Shish Taouk",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 114,
+      "name": "Pita / Wrap Viande Tacos",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 115,
+      "name": "Pita / Wrap Souvlaki Porc",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 116,
+      "name": "Pita / Wrap Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 117,
+      "name": "Pita / Wrap Gyros",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 118,
+      "name": "Pita / Wrap Souvlaki Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 119,
+      "name": "Pita / Wrap Végétarien",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 120,
+      "name": "Assiette Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 121,
+      "name": "Assiette Shish Taouk",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 122,
+      "name": "Assiette Viande Tacos",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 123,
+      "name": "Assiette Gyros",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 124,
+      "name": "Assiette Souvlaki Porc",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 125,
+      "name": "Assiette Souvlaki Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 126,
+      "name": "Assiette Végétarien",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 127,
+      "name": "Assiette Mixte — Shish Taouk & Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 128,
+      "name": "Pita / Wrap Mixte — Shish Taouk & Shawarma",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 129,
+      "name": "Brochette de Poulet",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 130,
+      "name": "Brochette de Porc",
+      "category": "Pita / Wrap / Assiette",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 131,
+      "name": "Salade Grecque",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 132,
+      "name": "Salade Steak",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 133,
+      "name": "Salade Shish Taouk",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 134,
+      "name": "Salade Shawarma",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 135,
+      "name": "Salade Poulet",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 136,
+      "name": "Salade Gyros",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 137,
+      "name": "Salade César",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 138,
+      "name": "Salade Maison",
+      "category": "Salades",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 139,
+      "name": "Nachos Steak",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 140,
+      "name": "Quesadillas Steak",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 141,
+      "name": "Tacos Boeuf (Viande Hache)",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 142,
+      "name": "Quesadillas Bœuf",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 143,
+      "name": "Quesadillas Poulet",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 144,
+      "name": "Nachos Bœuf",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 145,
+      "name": "Nachos Poulet",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 146,
+      "name": "Tacos Haricots Noir",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 147,
+      "name": "Tacos Poulet",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 148,
+      "name": "Tacos Steak",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 149,
+      "name": "Quesadillas Haricots Noirs",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 150,
+      "name": "Burritos Haricots Noirs",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 151,
+      "name": "Burritos Bœuf",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 152,
+      "name": "Burritos Poulet",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 153,
+      "name": "Burritos Steak",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 154,
+      "name": "Nachos Haricots Noirs",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 155,
+      "name": "Nachos Fromage en Sauce",
+      "category": "Mexicain",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 156,
+      "name": "Lasagne",
+      "category": "Spaghetti / Lasagne",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 157,
+      "name": "Spaghetti gratinée",
+      "category": "Spaghetti / Lasagne",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 158,
+      "name": "Spaghetti régulière",
+      "category": "Spaghetti / Lasagne",
+      "review": "candidate_both_taxable",
+      "reason": "Repas préparé ou aliment de restauration; confirmer nature et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 159,
+      "name": "Gâteau Nutella",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 160,
+      "name": "Cheesecake Oreo",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 161,
+      "name": "Gâteau Skor",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 162,
+      "name": "Gâteau Oréo",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 163,
+      "name": "Gâteau Citron",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 164,
+      "name": "Gâteau Carotte",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 165,
+      "name": "Gâteau Amaretto",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 166,
+      "name": "Gâteau Ferrero Rocher",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 167,
+      "name": "Gâteau Red Velvet",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 168,
+      "name": "Cheesecake Fraise",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 169,
+      "name": "Cheesecake Amaretto",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 170,
+      "name": "Cheesecake Pistache",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 171,
+      "name": "Crêpe",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 172,
+      "name": "Gaufre",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 173,
+      "name": "Gâteau entier — au choix",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 174,
+      "name": "Cheesecake entier — au choix",
+      "category": "Desserts",
+      "review": "dessert_context_required",
+      "reason": "Portions, emballage, consommation et statut fiscal de l'établissement à documenter; aucune détaxation présumée.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 175,
+      "name": "Slush",
+      "category": "Breuvages",
+      "review": "beverage_format_required",
+      "reason": "Nature, format, volume et contexte de vente à vérifier.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 176,
+      "name": "Root Beer",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 177,
+      "name": "7UP",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 178,
+      "name": "Orange Crush",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 179,
+      "name": "Cream Soda",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 180,
+      "name": "Ginger Ale",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 181,
+      "name": "Coca-Cola / Coke",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 182,
+      "name": "Bouteille d'eau",
+      "category": "Breuvages",
+      "review": "beverage_format_required",
+      "reason": "Nature, format, volume et contexte de vente à vérifier.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 183,
+      "name": "Pepsi",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 184,
+      "name": "Diet Pepsi",
+      "category": "Breuvages",
+      "review": "candidate_both_taxable",
+      "reason": "Boisson gazeuse décrite au catalogue; confirmer configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 185,
+      "name": "(1) PILON DE POULET",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 186,
+      "name": "(1) AIL DE POULET",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 187,
+      "name": "SALADE DE CHOUX",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 188,
+      "name": "(2) FROMAGE FETA",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 189,
+      "name": "Sauce extra",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 190,
+      "name": "Extra garniture — salades",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 191,
+      "name": "Extra sauce — burgers",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 192,
+      "name": "Extra pizza — Fromage",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 193,
+      "name": "Extra pizza — Garniture",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 194,
+      "name": "Extra pizza — Viande",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 195,
+      "name": "Substitution — petite poutine",
+      "category": "EXTRA",
+      "review": "parent_context_required",
+      "reason": "Vérifier traitement du supplément avec produit parent et configuration caisse.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 196,
+      "name": "Bol Choix du Chef — Salade régulière",
+      "category": "Bol Choix du Chef",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 197,
+      "name": "Bol Choix du Chef — Salade César",
+      "category": "Bol Choix du Chef",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    },
+    {
+      "id": 198,
+      "name": "Bol Choix du Chef — Salade grecque",
+      "category": "Bol Choix du Chef",
+      "review": "inactive_or_phone_only",
+      "reason": "Hors panier en ligne; traitement fiscal à confirmer si vendu autrement.",
+      "gst": null,
+      "qst": null,
+      "approved": false
+    }
+  ]
+}
