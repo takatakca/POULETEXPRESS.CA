@@ -30,6 +30,20 @@ try{
  assert.ok(button&&help);
  assert.ok(button.x+button.width<=help.x||help.x+help.width<=button.x||button.y+button.height<=help.y||help.y+help.height<=button.y,'help overlaps close button');
  await dialog.locator('button').click();assert.equal(await page.locator('dialog[open]').count(),0);
+ const cart=page.locator('#cart-panel');
+ await cart.waitFor({state:'visible'});
+ const first=page.locator('[data-cart-add]').first();
+ await first.click();
+ const status=page.locator('#cart-status');
+ const expected=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(16.09);
+ await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),expected);
+ assert.equal(await cart.locator('li').count(),1);
+ await cart.locator('input').fill('2');await cart.locator('input').press('Tab');
+ const doubled=new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(32.18);
+ await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),doubled);
+ await cart.locator('li button').click();
+ assert.equal(await cart.locator('li').count(),0);
+ assert.equal(await status.textContent(),{fr:'Panier vide',en:'Cart is empty',es:'Carrito vacío'}[lang]);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  }
  await page.close();
