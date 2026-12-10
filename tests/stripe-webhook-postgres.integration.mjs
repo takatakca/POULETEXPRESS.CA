@@ -21,7 +21,11 @@ test('non-live webhook replay is atomic and account scoped, with conflicts rejec
   const otherIntent=fixture({paymentIntentId:'pi_other_fixture'});
   await assert.rejects(recordWebhookFixture(a,otherIntent),/replay conflict/);
   const otherEvent=fixture({},'evt_other_fixture');
-  await assert.rejects(recordWebhookFixture(b,otherEvent),/replay conflict/);
+  assert.deepEqual(await recordWebhookFixture(b,otherEvent),{replayed:true,activationAllowed:false});
+  assert.deepEqual(await recordWebhookFixture(a,otherEvent),{replayed:true,activationAllowed:false});
+  await assert.rejects(recordWebhookFixture(a,fixture({paymentIntentId:'pi_alias_conflict'},'evt_other_fixture')),/replay conflict/);
+  const receipts=await a.query("SELECT event_id FROM stripe_webhook_event_receipts WHERE account_id='acct_fixture_replay' ORDER BY event_id");
+  assert.deepEqual(receipts.rows.map(r=>r.event_id),['evt_fixture_replay','evt_other_fixture']);
   await assert.rejects(recordWebhookFixture(a,fixture({livemode:true})),/Live webhook processing disabled/);
   await assert.rejects(recordWebhookFixture(a,{...f,constructEvent:()=>{throw Error('bad signature');}}),/Invalid webhook signature/);
   const otherAccount=fixture({account:'acct_fixture_other'});
