@@ -9,3 +9,6 @@ Collecter stderr du service Node via le collecteur de journaux autorisé de l'h�
 4. Consigner référence d'incident, horodatage, SHA et résultat, sans secret.
 ## Limites
 stderr n'est pas une preuve de réception. Les alertes après épuisement ne sont pas une file durable d'alertes; prévoir un contrôle périodique du nombre de notifications non livrées à attempts >= 8. Ne pas réinitialiser ni supprimer les notifications clients sans procédure approuvée. Aucun destinataire ou endpoint inventé.
+
+## Surveillance agrégée certifiée en CI
+Événements à raccorder : `privacy_notifications_exhausted` (count entier, au changement ou rappel horaire), `privacy_notifications_exhausted_cleared` (rétablissement), `privacy_worker_inspection_error` (contrôle indisponible). Ne pas interpréter une erreur de contrôle comme un rétablissement. Le commit 30ac4a8a a passé les jobs 149278469350 et 149278536991, étape 9, sur PostgreSQL isolé. Réception opérateur LIVE non certifiée. Filtrer les événements par type et ne transmettre que type, count/failed si entier, service et horodatage; exclure notificationId et tout champ libre.
