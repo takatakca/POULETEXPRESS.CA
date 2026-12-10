@@ -1,8 +1,8 @@
-import {items,quoteMeal} from './catalogue.mjs';
+import {items,quoteMeal,quote} from './catalogue.mjs';
 
 const catalogueById=new Map(items.map(item=>[item.id,item]));
 const phoneOnly=new Set([65,66,67]);
-const allowedKeys=new Set(['id','quantity','variant','meal']);
+const allowedKeys=new Set(['id','quantity','variant','meal','extras']);
 const plain=value=>value!==null&&typeof value==='object'&&!Array.isArray(value)&&Object.getPrototypeOf(value)===Object.prototype;
 export function quoteCart(input){
  if(!plain(input)||Object.keys(input).some(k=>!['mode','lines'].includes(k)))throw Error('Invalid cart');
@@ -11,15 +11,18 @@ export function quoteCart(input){
  const merged=new Map();
  for(const line of lines){
   if(!plain(line)||Object.keys(line).some(k=>!allowedKeys.has(k)))throw Error('Invalid cart line');
-  const {id,quantity,variant,meal='single'}=line;
+  const {id,quantity,variant,meal='single',extras=[]}=line;
   if(!Number.isSafeInteger(id)||!Number.isSafeInteger(quantity)||quantity<1||quantity>20||!(variant===undefined||typeof variant==='string'&&variant.length<=128)||!['single','trio','combo'].includes(meal))throw Error('Invalid cart line');
   const item=catalogueById.get(id);
   if(!item||phoneOnly.has(id)||item.category==='Bol Choix du Chef'||item.category==='EXTRA')throw Error('Item not eligible for standalone online quote');
-  const unitCents=quoteMeal(id,mode,variant,meal);
-  const key=JSON.stringify([id,variant??null,meal]);
+  if(!Array.isArray(extras)||extras.length>1||extras.some(extra=>extra!==192))throw Error('Unapproved extras');
+  if(extras.length&&(item.category!=='Pizza'||meal!=='single'||!['8"','10"','12"','14"'].includes(variant)))throw Error('Extra incompatible with product');
+  const extraCents=extras.length?quote(192,mode,variant):0;
+  const unitCents=quoteMeal(id,mode,variant,meal)+extraCents;
+  const key=JSON.stringify([id,variant??null,meal,extras]);
   const count=(merged.get(key)?.quantity??0)+quantity;
   if(count>20)throw Error('Quantity limit');
-  merged.set(key,{id,quantity:count,variant:variant??null,meal,unitCents,lineCents:unitCents*count});
+  merged.set(key,{id,quantity:count,variant:variant??null,meal,unitCents,lineCents:unitCents*count,...(extras.length?{extras:[...extras],extraCents}:{})});
  }
  const priced=[...merged.values()];
  const quantity=priced.reduce((sum,line)=>sum+line.quantity,0);
