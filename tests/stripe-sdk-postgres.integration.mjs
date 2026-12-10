@@ -37,7 +37,12 @@ test('signed synthetic events are verified before durable deduplication; conflic
   await assert.rejects(recordWebhookFixture(a,signed({...expected,amountCents:1680})),/Webhook replay conflict/);
   await assert.rejects(recordWebhookFixture(a,signed({...expected,orderReference:'fixture_other'})),/Webhook replay conflict/);
   await assert.rejects(recordWebhookFixture(a,signed({...expected,paymentIntentId:'pi_fixture_other'})),/Webhook replay conflict/);
-  await assert.rejects(recordWebhookFixture(b,signed(expected,'evt_fixture_distinct')),/Webhook replay conflict/);
+  const aliases=await Promise.all([recordWebhookFixture(a,signed(expected,'evt_fixture_distinct')),recordWebhookFixture(b,signed(expected,'evt_fixture_distinct'))]);
+  assert.ok(aliases.every(x=>x.replayed&&x.activationAllowed===false));
+  await assert.rejects(recordWebhookFixture(a,signed({...expected,paymentIntentId:'pi_alias_conflict'},'evt_fixture_distinct')),/Webhook replay conflict/);
+  await assert.rejects(recordWebhookFixture(a,signed({...expected,amountCents:1680},'evt_fixture_bad_amount')),/Webhook replay conflict/);
+  const receipts=await a.query('SELECT event_id FROM stripe_webhook_event_receipts WHERE account_id=$1 ORDER BY event_id',[expected.account]);
+  assert.deepEqual(receipts.rows.map(r=>r.event_id),['evt_fixture_combined','evt_fixture_distinct']);
   await assert.rejects(recordWebhookFixture(a,signed({...expected,livemode:true})),/Live webhook processing disabled/);
   await assert.rejects(recordWebhookFixture(b,{...signed({...expected,amountCents:1680}),expected}),/Payment reconciliation mismatch/);
   assert.equal(await count(),1);
