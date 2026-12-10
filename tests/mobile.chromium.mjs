@@ -84,6 +84,29 @@ try{
   assert.ok((await cart.locator('li').textContent()).includes(label));
   await cart.locator('#cart-clear').click();
  }
+ for(const [productId,extraId,choice,variant,extraCents,label] of [
+ [5,185,null,null,420,{fr:'Pilon extra',en:'Extra drumstick',es:'Muslo extra'}[lang]],
+ [5,187,null,null,180,{fr:'Salade de choux extra',en:'Extra coleslaw',es:'Ensalada de col extra'}[lang]],
+ [131,188,null,'Petite',335,{fr:'Feta extra',en:'Extra feta',es:'Feta extra'}[lang]],
+ [131,190,'chicken','Large',420,{fr:'Poulet',en:'Chicken',es:'Pollo'}[lang]],
+ [97,191,'bbq',null,120,'BBQ']
+ ]){
+  const control=page.locator('.cart-control').filter({has:page.locator('option').filter({hasText:label})});
+  const matching=await control.locator('option').evaluateAll((options,e)=>options.find(o=>{const v=JSON.parse(o.value),x=v.extras?.[0];return v.id===e.productId&&(v.variant??null)===e.variant&&(e.choice?x?.id===e.extraId&&x.choice===e.choice:x===e.extraId);})?.value,{productId,extraId,choice,variant});
+  assert.ok(matching);
+  // Locate the exact option via its DOM value rather than matching translated product text.
+  const selectIndex=await page.locator('.cart-control select').evaluateAll((nodes,value)=>nodes.findIndex(n=>[...n.options].some(o=>o.value===value)),matching);
+  assert.ok(selectIndex>=0);
+  const selectedControl=page.locator('.cart-control').nth(selectIndex);
+  await selectedControl.locator('select').selectOption(matching);
+  const responsePromise=page.waitForResponse(r=>r.url().endsWith('/api/cart/quote')&&r.request().method()==='POST');
+  await selectedControl.locator('[data-cart-add]').click();
+  const response=await responsePromise;assert.equal(response.status(),200);
+  const result=await response.json();assert.equal(result.lines[0].extraCents,extraCents);
+  await page.waitForFunction(value=>document.getElementById('cart-status').textContent.includes(value),new Intl.NumberFormat(lang+'-CA',{style:'currency',currency:'CAD'}).format(result.subtotalCents/100));
+  assert.ok((await cart.locator('li').textContent()).includes(label));
+  await cart.locator('#cart-clear').click();
+ }
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  }
  await page.close();
