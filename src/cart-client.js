@@ -9,7 +9,7 @@
   list.replaceChildren();
   for(const [key,entry] of entries){
    const li=document.createElement('li'),label=document.createElement('span'),quantity=document.createElement('input'),remove=document.createElement('button');
-   label.textContent=[entry.name,entry.line.variant,copy[entry.line.meal]].filter(Boolean).join(' · ')+' ';
+   label.textContent=[entry.name,entry.line.variant,copy[entry.line.meal],entry.line.extras?.includes(192)?copy.extraCheese:null].filter(Boolean).join(' · ')+' ';
    quantity.type='number';quantity.min='1';quantity.max='20';quantity.step='1';quantity.value=entry.line.quantity;
    quantity.setAttribute('aria-label',copy.quantity+' — '+label.textContent);
    quantity.addEventListener('change',()=>{const n=Number(quantity.value);if(!Number.isInteger(n)||n<1||n>20){quantity.value=entry.line.quantity;return;}entry.line.quantity=n;refresh();});
@@ -35,7 +35,7 @@
   control.hidden=false;
   control.querySelector('[data-cart-add]').addEventListener('click',()=>{
    const line=JSON.parse(control.querySelector('select').value);
-   const key=JSON.stringify([line.id,line.variant??null,line.meal]);
+   const key=JSON.stringify([line.id,line.variant??null,line.meal,line.extras??[]]);
    const entry=entries.get(key);
    if(entry&&entry.line.quantity>=20||!entry&&entries.size>=50){status.textContent=copy.error;return;}
    if(entry)entry.line.quantity++;else entries.set(key,{name:control.dataset.productName,line});
