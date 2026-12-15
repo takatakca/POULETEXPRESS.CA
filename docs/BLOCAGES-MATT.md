@@ -59,3 +59,22 @@ Le Drive connecté est maintenant le compte promohavana.ca : le dossier Poulet E
 **Toujours bloqué / à décider par Matt (non résolu volontairement) :** Poutine Steak (9,00 $ site vs 7,56 $ succursale / 10,80 $ plateforme) ; ramassage ×1,15 ou prix d'affiche ; création des 19 articles Clover (code 2FA) ; logo officiel et vraies photos (images actuelles = « PHOTO À VENIR ») ; clés Clover LIVE, DATABASE_URL, jetons admin, domaine pouletexpress.ca (502, rien de déployé), liens officiels ; statut DoorDash 32501399 (« Active (closed) ») ; portée du menu affiché (le site expose tout le menu v3, pizza et sous-marins compris) ; 3 promos téléphone seulement (pizza 14" 16,99 $, familial 40,99 $, super familial 59,99 $) : elles figurent encore dans la catégorie « Promos » avec un bouton Ajouter — décision de présentation à confirmer ; Revenu Québec, synchro 6280/6284 ; courriels de factures dans le dépôt public pppmtl (non copiés ici).
 
 — Taktak
+
+---
+
+## Contrôle du 2026-12-15 (Taktak) — avant / pendant / après
+
+**Avant :** PR #2 ouverte, non fusionnée, tête 6d038db. Blocages du 2026-12-10 inchangés.
+
+**Pendant (relu en direct) :**
+- CI de la PR #2 sur 6d038db : verte (typecheck/lint/tests/build, PostgreSQL, catalogue). Branche déjà à jour avec main ; aucun commentaire ni revue sur la PR.
+- Nouveau : la PR #4 (brouillon, autre agent, branche clone-pppmtl-2026-12-14) propose un clone exact de pppmtl avec la marque « Poulet Poulet », SITE_URL https://pouletexpress.on2go.ca, livraison 5,00 $ et 72 emplacements partagés. Son texte cite Matt (2026-12-14 21:51 EST) et un « merge pré-approuvé » pour CETTE PR après CI verte. Aucun oui documenté ne vise la PR #2.
+- Lecture seule : https://pouletexpress.on2go.ca répond 200 (/healthz, /menu, /locations aussi), marque « Poulet Poulet », 193 articles, NDG et Saint-Léonard. C'est un autre déploiement que cette PR ; je ne l'ai ni créé ni modifié. pouletexpress.ca répond toujours 502.
+
+**Après :** aucune fusion, aucun déploiement, aucun code 2FA, aucun achat, aucun envoi externe. Rien inventé.
+
+**Décision requise de Matt (NOUVEAU conflit) :** nom de marque et base de code. La PR #2 (copie rebrandée « Poulet Express », menu v3 complet) et la PR #4 (clone pppmtl « Poulet Poulet ») se contredisent. Matt doit dire laquelle est la référence ; l'autre sera fermée. Je ne fusionne ni l'une ni l'autre sans son oui explicite.
+
+**Toujours bloqué :** Poutine Steak (9,00 $ vs 7,56 / 10,80 $) ; ramassage ×1,15 ou prix d'affiche ; 19 articles Clover (2FA) ; logo et vraies photos ; clés Clover LIVE, DATABASE_URL, jetons admin ; domaine pouletexpress.ca ; liens officiels ; DoorDash 32501399 ; portée du menu ; Revenu Québec ; synchro 6280/6284 ; courriels de factures du dépôt public pppmtl.
+
+— Taktak
