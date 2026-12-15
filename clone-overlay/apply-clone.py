@@ -15,7 +15,7 @@ BRAND_NAME = os.environ["CLONE_BRAND_NAME"]
 REPO = os.environ["CLONE_REPO"]
 SITE_URL = os.environ["CLONE_SITE_URL"]
 EXTRA_NOTE = os.environ.get("CLONE_EXTRA_NOTE", "")
-PPP_SHA = "3eb25f2b7e9f68342f9fd2d461a626fcfd32b02d"
+PPP_SHA = "a3fbf33ece369690876ec3c7f129208b0a2b6404"
 ROOT = os.getcwd()
 OVERLAY = os.path.join(ROOT, "clone-overlay")
 assert os.path.isdir(os.path.join(ROOT, ".git")), "must run at repo root"
