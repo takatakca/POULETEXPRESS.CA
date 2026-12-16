@@ -20,3 +20,7 @@
 
 - État vérifié, conflits et blocages : [docs/ETAT-VERIFIE-2026-12-05.md](docs/ETAT-VERIFIE-2026-12-05.md)
 - Calendrier de contenu janvier 2027 : [contenu/2027-01-calendrier.md](contenu/2027-01-calendrier.md) — validation : `python3 -I scripts/valider_calendrier.py contenu/2027-01-calendrier.md`
+- Site web (clone rebrandé de pppmtl.com, TanStack Start) : [docs/CLONE-PPP-POULET-EXPRESS.md](docs/CLONE-PPP-POULET-EXPRESS.md) · blocages à jour : [docs/BLOCAGES-MATT.md](docs/BLOCAGES-MATT.md)
+- Moteur de catalogue v3 (Node, `src/catalogue.mjs`, `data/catalogue-v3.json`) : voir les relevés `docs/RELEVE-*.md`.
+
+Commandes du site : `bun install` · `npx vitest run` · `npx tsc --noEmit` · `NITRO_PRESET=node-server npx vite build`. — Taktak
