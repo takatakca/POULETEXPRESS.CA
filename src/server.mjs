@@ -6,14 +6,13 @@ import {createRateLimiter} from './auth-rate.mjs';
 import {authHandler} from './auth-http.mjs';
 import {createServer} from 'node:http';
 import {renderStorefront} from './storefront.mjs';
-import {resolveLocale,locales} from './storefront-i18n.mjs';
+import {resolveLocale,locales,preferredLocale} from './storefront-i18n.mjs';
 const cartClient=readFileSync(new URL('./cart-client.js',import.meta.url));
 export function handler(req,res,recognized=false){
  const url=new URL(req.url,'http://localhost');
  const selected=url.searchParams.get('lang');
  const saved=(req.headers.cookie||'').match(/(?:^|;\s*)lang=(fr|en|es)(?:;|$)/)?.[1];
- const preferred=(req.headers['accept-language']||'').split(',').map(x=>x.split(';')[0].trim()).find(x=>locales.includes(x.toLowerCase().split('-')[0]));
- const lang=resolveLocale(locales.includes(selected)?selected:saved||preferred);
+ const lang=resolveLocale(locales.includes(selected)?selected:saved||preferredLocale(req.headers['accept-language']));
  res.setHeader('Cache-Control','no-store');
  res.setHeader('X-Content-Type-Options','nosniff');
  res.setHeader('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'");
