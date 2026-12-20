@@ -1,22 +1,12 @@
-# Poulet Express
+# Poulet Poulet (POULETEXPRESS.CA)
 
-**Poulet Express** — une des 18 franchises de restaurants du groupe. Voir [COMPANY-INFORMATION.md](COMPANY-INFORMATION.md) pour l'information complète de la compagnie et la liste des 18 franchises.
+Clone exact de [pppmtl](https://github.com/takatakca/pppmtl) à
+`a3fbf33ece369690876ec3c7f129208b0a2b6404` (ordre de Matt, 2026-12-14), sauf logo/textes de la marque
+(marque par défaut `pouletpoulet`) + les 72 emplacements en centres
+d'achat (67 affichés, 5 à venir). Recette prouvée BMBD : arbre app
+`src/ public/ scripts/ db/` + configs racine + `Dockerfile` Coolify.
+Détails : `docs/CLONE-72-2026-12-14.md`, `BRAND.md`.
 
-| Élément | Information |
-|---|---|
-| Marque | Poulet Express |
-| Domaine | pouletexpress.ca (à commander — pas encore acheté) |
-| Courriel de marque | pouletmtl@gmail.com |
-| Téléphone | +1 450-999-4999 |
-| Heures | 11:00 – 23:00, tous les jours |
-| NDG | 6280 av. Somerled, Montréal QC H3X 2B6 |
-| Saint-Léonard | 5839 rue Jean-Talon E, Montréal QC H1S 1M4 |
-| Hochelaga | 3583 rue Sainte-Catherine E, Montréal QC H1W 3E4 |
-| Nom public | Groupe TAKATAK |
+Canonique : (450) 999-4999, livraison 5,00 $.
 
-> Information légale : Quadro Holdings Ltée, NEQ 1176760537.
-
-## Suivi
-
-- État vérifié, conflits et blocages : [docs/ETAT-VERIFIE-2026-12-05.md](docs/ETAT-VERIFIE-2026-12-05.md)
-- Calendrier de contenu janvier 2027 : [contenu/2027-01-calendrier.md](contenu/2027-01-calendrier.md) — validation : `python3 -I scripts/valider_calendrier.py contenu/2027-01-calendrier.md`
+— Taktak
