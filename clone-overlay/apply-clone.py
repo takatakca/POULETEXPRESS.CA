@@ -34,6 +34,22 @@ head = subprocess.check_output(["git", "-C", src, "rev-parse", "HEAD"], text=Tru
 assert head == PPP_SHA, head
 print("pppmtl source", head)
 
+# The pinned source already implements and tests the single public locations section.
+location_files = (
+    "src/data/locations-72.json",
+    "src/config/locations-72.ts",
+    "src/config/locations-72.test.ts",
+    "src/config/locations-directory.test.tsx",
+    "src/components/locations/locations-72-section.tsx",
+    "src/routes/locations.index.tsx",
+)
+for path in location_files:
+    assert os.path.isfile(os.path.join(src, path)), f"missing pinned locations file {path}"
+with open(os.path.join(src, location_files[0]), "rb") as pinned_data, open(
+    os.path.join(OVERLAY, "locations-72.json"), "rb"
+) as overlay_data:
+    assert pinned_data.read() == overlay_data.read(), "pinned locations differ from overlay payload"
+
 preserve = "/tmp/clone-preserve"
 shutil.rmtree(preserve, ignore_errors=True)
 os.makedirs(preserve)
@@ -79,34 +95,12 @@ if os.path.isdir(os.path.join(preserve, "docs")):
     shutil.copytree(os.path.join(preserve, "docs"), os.path.join(ROOT, "docs"),
                     dirs_exist_ok=True)
 
-shutil.copy2(os.path.join(OVERLAY, "locations-72.json"),
-             os.path.join(ROOT, "src/data/locations-72.json"))
-shutil.copy2(os.path.join(OVERLAY, "locations-72.ts"),
-             os.path.join(ROOT, "src/config/locations-72.ts"))
-shutil.copy2(os.path.join(OVERLAY, "locations-72.test.ts"),
-             os.path.join(ROOT, "src/config/locations-72.test.ts"))
-os.makedirs(os.path.join(ROOT, "src/components/locations"), exist_ok=True)
-shutil.copy2(os.path.join(OVERLAY, "locations-72-section.tsx"),
-             os.path.join(ROOT, "src/components/locations/locations-72-section.tsx"))
-
 def patch(path, old, new, count=1):
     p = os.path.join(ROOT, path)
     s = open(p).read()
     assert s.count(old) == count, (path, old[:60], s.count(old))
     open(p, "w").write(s.replace(old, new))
     print("patched", path)
-
-p = os.path.join(ROOT, "src/routes/locations.index.tsx")
-s = open(p).read()
-assert "Locations72Section" not in s
-lines = s.split("\n")
-last = max(i for i, l in enumerate(lines[:30]) if l.startswith("import "))
-lines.insert(last + 1,
-             'import { Locations72Section } from "@/components/locations/locations-72-section";')
-s = "\n".join(lines)
-assert s.count("      </main>") == 1
-open(p, "w").write(s.replace("      </main>", "        <Locations72Section />\n      </main>"))
-print("patched locations.index.tsx")
 
 patch("src/config/brands.ts", 'export const DEFAULT_BRAND_ID: BrandId = "ppp";',
       f'export const DEFAULT_BRAND_ID: BrandId = "{BRAND_ID}";')
@@ -120,13 +114,14 @@ for old in ['expect(resolveBrandId("")).toBe("ppp");',
     patch("src/lib/brand/__tests__/brands.test.ts", old,
           old.replace('"ppp"', f'"{BRAND_ID}"'))
 
-patch("src/config/locations-directory.test.tsx",
-      'import { restaurantLocations } from "@/config/locations";',
-      'import { restaurantLocations } from "@/config/locations";\n'
-      'import { locations72 } from "@/config/locations-72";')
-patch("src/config/locations-directory.test.tsx",
-      "expect(cards).toHaveLength(restaurantLocations.length);",
-      "expect(cards).toHaveLength(restaurantLocations.length + locations72.length);")
+patch("src/lib/brand/__tests__/brands.test.ts",
+      'expect(resolveBrandId("pouletpoulet.popoulet.ca")).toBe("pouletpoulet");',
+      'expect(resolveBrandId("pouletexpress.on2go.ca")).toBe("pouletpoulet");')
+
+# The branch default is a host fallback; only PPP owns PPP's delivery links.
+patch("src/context/brand.tsx",
+      "if (brand.id === DEFAULT_BRAND_ID) return orderingChannels;",
+      'if (brand.id === "ppp") return orderingChannels;')
 
 patch("eslint.config.js", 'ignores: ["dist", ".output", ".vinxi", "mobile"]',
       'ignores: ["dist", ".output", ".vinxi", "mobile", "legacy-2026-12-14"]')

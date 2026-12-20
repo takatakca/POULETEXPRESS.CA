@@ -11,12 +11,13 @@ marque, même exact sauf logo/texte, + les 72 adresses de centres d'achat.
 - Différences marque seulement : `DEFAULT_BRAND_ID = "__BRAND_ID__"`
   (logo/textes = entrée __BRAND_NAME__ déjà dans `brands.ts`),
   `SITE_URL = "__SITE_URL__"`, `BRAND.md`, `README.md`, 3 attentes de test
-  du défaut. Tout le reste est byte-identique à pppmtl, y compris menu,
-  prix, Clover unique On2GO.CA, (450) 999-4999, livraison 5,00 $.
-- Locations-72 : `src/data/locations-72.json` (67 confirmés affichés avec
-  adresse, 5 pending « à venir » sans adresse — jamais inventée, aucune
-  référence fiscale publiée), `src/config/locations-72.ts` + test, section
-  sur `/locations`. Même overlay dans pppmtl, BMBD.CA et chaque clone.
+  du défaut et choix des liens de livraison de la marque active. Le menu,
+  les prix, Clover On2GO.CA, le (450) 999-4999 et la livraison à 5,00 $ sont
+  repris de pppmtl.
+- La source épinglée fournit les 72 emplacements, leur configuration et
+  leurs tests. Le fichier du bootstrap doit correspondre à celui de la
+  source, qui fournit une seule section `/locations`. Elle affiche 67
+  emplacements confirmés avec adresse et 5 à venir sans adresse.
 - Préservé : `COMPANY-INFORMATION.md` et `docs/` d'origine (prioritaires),
   tout le reste de l'ancien dépôt déplacé dans `legacy-2026-12-14/`
   (ancien site + anciens workflows, rien effacé).
