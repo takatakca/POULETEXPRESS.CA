@@ -60,7 +60,6 @@ describe("PPP directory and store status", () => {
       "mythos",
       "pizzaalgerie",
       "inntime",
-      "pouletpoulet",
       "placeafrique",
       "pitalibanais",
     ] as const) {
@@ -68,5 +67,9 @@ describe("PPP directory and store status", () => {
       expect(brandPageUrl(getBrand(id))).toBe(url);
       expect(hub).toContain(url);
     }
+
+    const pouletExpressUrl = "https://pouletexpress.on2go.ca";
+    expect(brandPageUrl(getBrand("pouletpoulet"))).toBe(pouletExpressUrl);
+    expect(hub).toContain(pouletExpressUrl);
   });
 });
