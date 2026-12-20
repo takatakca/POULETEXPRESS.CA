@@ -29,7 +29,7 @@ jobs:
           git config user.email "takatak.ca@gmail.com"
           git add -A
           git status --porcelain | head -20
-          git commit -m "feat(clone): clone pppmtl 3eb25f2b for __BRAND_NAME__ + locations-72
+          git commit -m "feat(clone): apply the pinned pppmtl tree for __BRAND_NAME__ + locations-72
 
           Same exact app tree as pppmtl except brand default/logo/text
           (__BRAND_ID__), SITE_URL, BRAND/README, Dockerfile, CI, plus the
