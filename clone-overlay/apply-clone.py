@@ -42,7 +42,7 @@ def archive_path(source, directory, legacy):
     shutil.move(source, destination)
 
 
-def prepare_clone(ROOT, src, preserve):
+def prepare_clone(ROOT, src, preserve, *, write_workflows=True):
     OVERLAY = os.path.join(ROOT, "clone-overlay")
     # The pinned source already implements and tests the single public locations section.
     location_files = (
@@ -75,7 +75,7 @@ def prepare_clone(ROOT, src, preserve):
             continue
         if name == ".github":
             wfdir = os.path.join(ROOT, ".github", "workflows")
-            if os.path.isdir(wfdir):
+            if write_workflows and os.path.isdir(wfdir):
                 for wf in os.listdir(wfdir):
                     if wf != "clone-pppmtl-sync.yml":
                         dst = os.path.join(legacy, ".github", "workflows")
@@ -139,6 +139,8 @@ def prepare_clone(ROOT, src, preserve):
                      ("BRAND.md.tpl", "BRAND.md"),
                      ("README.md.tpl", "README.md"),
                      ("CLONE-72-2026-12-14.md.tpl", "docs/CLONE-72-2026-12-14.md")]:
+        if not write_workflows and dst.startswith(".github/workflows/"):
+            continue
         txt = open(os.path.join(OVERLAY, tpl)).read()
         txt = (txt.replace("__BRAND_ID__", BRAND_ID)
                   .replace("__BRAND_NAME__", BRAND_NAME)
@@ -155,7 +157,7 @@ def prepare_clone(ROOT, src, preserve):
 
     shutil.rmtree(OVERLAY)
     sync = os.path.join(ROOT, ".github/workflows/clone-pppmtl-sync.yml")
-    if os.path.exists(sync):
+    if write_workflows and os.path.exists(sync):
         os.remove(sync)
 
 

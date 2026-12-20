@@ -1,0 +1,117 @@
+name: Generate the pinned Poulet Express draft
+
+on:
+  push:
+    branches: [clone-pppmtl-2026-12-14]
+    paths: [".github/workflows/clone-pppmtl-sync.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: poulet-express-draft-generation
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/clone-pppmtl-2026-12-14'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DRAFT_REF: refs/heads/clone-pppmtl-2026-12-14
+      REVIEWED_MAIN: e38a9a66ba82ccc9659c5133cc070f5d2a20abf0
+      PINNED_SOURCE: a3fbf33ece369690876ec3c7f129208b0a2b6404
+      CLONE_BRAND_ID: pouletpoulet
+      CLONE_BRAND_NAME: Poulet Poulet
+      CLONE_REPO: POULETEXPRESS.CA
+      CLONE_SITE_URL: https://pouletexpress.on2go.ca
+    steps:
+      - name: Check out the draft event
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Stage and verify the full pinned clone
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse refs/remotes/origin/main)" = "$REVIEWED_MAIN"
+          test "$(git rev-parse HEAD:.github/workflows/ci.yml)" = 0059545843da1e03fda6aaf1b9248ae2023dc061
+          test "$(git rev-parse HEAD:.github/workflows/catalogue-ci.yml)" = 7cce689cb4e76e2fda34e7d81484db7560d0ef01
+
+          scratch=$(mktemp -d)
+          trap 'rm -rf -- "$scratch"' EXIT
+          export CLONE_SCRATCH="$scratch"
+          mkdir "$scratch/draft"
+          git ls-files -z -- . ':(exclude,glob).github/**' |
+            rsync -a --from0 --files-from=- ./ "$scratch/draft/"
+
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import runpy
+          import subprocess
+
+          scratch = Path(os.environ["CLONE_SCRATCH"])
+          draft = scratch / "draft"
+          pinned = scratch / "pinned"
+          clone = runpy.run_path("clone-overlay/apply-clone.py")
+          assert clone["PPP_SHA"] == os.environ["PINNED_SOURCE"]
+          clone["fetch_source"](pinned)
+          clone["prepare_clone"](str(draft), str(pinned), str(scratch / "preserved"), write_workflows=False)
+          assert not (draft / ".github").exists()
+
+          workflows = (
+              "tests/catalogue.test.mjs",
+              "src/catalogue.mjs",
+              "data/catalogue-v3.json",
+          )
+          for relative in workflows:
+              path = draft / relative
+              assert not path.exists(), f"pinned scope already provides {relative}"
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_bytes(subprocess.check_output([
+                  "git", "show", f'{os.environ["REVIEWED_MAIN"]}:{relative}',
+              ]))
+
+          package = draft / "package.json"
+          scripts = json.loads(package.read_text())["scripts"]
+          legacy_test = "vitest run --exclude legacy-2026-12-14/**"
+          assert scripts["test"] == legacy_test
+          package.write_text(package.read_text().replace(
+              json.dumps(legacy_test),
+              json.dumps('vitest run --exclude "legacy-2026-12-14/**" --exclude "tests/catalogue.test.mjs"'),
+              1,
+          ))
+
+          relative = Path("src/data/locations-72.json")
+          directory = (draft / relative).read_bytes()
+          assert directory == (pinned / relative).read_bytes()
+          rows = json.loads(directory)["locations"]
+          allowed = {"address", "city", "id", "name", "postal_code", "province", "region", "status"}
+          assert len(rows) == len({row["id"] for row in rows}) == 72
+          assert all(set(row) == allowed for row in rows)
+          assert sum(row["status"] == "confirmed" for row in rows) == 67
+          assert sum(row["status"] == "pending" for row in rows) == 5
+          for row in rows:
+              assert all(bool(row[field]) == (row["status"] == "confirmed")
+                         for field in ("address", "city", "postal_code"))
+          assert 'DEFAULT_BRAND_ID: BrandId = "pouletpoulet"' in (draft / "src/config/brands.ts").read_text()
+          assert f'SITE_URL = "{os.environ["CLONE_SITE_URL"]}"' in (draft / "src/config/site.ts").read_text()
+          print("Verified Poulet Poulet, pinned directory with 67 confirmed and 5 pending, approved catalogue controls")
+          PY
+
+          node --test "$scratch/draft/tests/catalogue.test.mjs"
+          rsync -a --delete --exclude='/.git/' --exclude='/.github/' "$scratch/draft/" ./
+          test -z "$(git status --porcelain=v1 -- .github/)"
+          git add -A -- . ':(exclude,glob).github/**'
+          git diff --cached --exit-code -- .github/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generate the pinned Poulet Express draft"
+          test "$(git ls-remote --exit-code origin "$DRAFT_REF" | cut -f1)" = "$GITHUB_SHA"
+          test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$REVIEWED_MAIN"
+          git push origin "HEAD:$DRAFT_REF"
+          printf 'Draft candidate %s\n' "$(git rev-parse HEAD)"
