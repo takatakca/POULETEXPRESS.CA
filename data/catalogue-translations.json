@@ -1,0 +1,1982 @@
+{
+  "1": {
+    "en": {
+      "name": "6 pieces + fries + sauce + Pepsi (nuggets or wings)",
+      "description": "6 pieces of crispy fried chicken or chicken wings, with fries, sauce and Pepsi."
+    },
+    "es": {
+      "name": "6 piezas + papas fritas + salsa + Pepsi (nuggets o alitas)",
+      "description": "6 piezas de pollo frito crujiente o alitas, con papas fritas, salsa y Pepsi."
+    }
+  },
+  "2": {
+    "en": {
+      "name": "10 pieces + fries + sauce + Pepsi (nuggets or wings)",
+      "description": "10 pieces of crispy fried chicken or wings, with fries, sauce and Pepsi."
+    },
+    "es": {
+      "name": "10 piezas + papas fritas + salsa + Pepsi (nuggets o alitas)",
+      "description": "10 piezas de pollo frito crujiente o alitas, con papas fritas, salsa y Pepsi."
+    }
+  },
+  "3": {
+    "en": {
+      "name": "15 pieces + fries + 2 sauces + Pepsi (nuggets or wings)",
+      "description": "15 pieces of crispy fried chicken or wings, with fries, two sauces and Pepsi."
+    },
+    "es": {
+      "name": "15 piezas + papas fritas + 2 salsas + Pepsi (nuggets o alitas)",
+      "description": "15 piezas de pollo frito crujiente o alitas, con papas fritas, dos salsas y Pepsi."
+    }
+  },
+  "4": {
+    "en": {
+      "name": "25 pieces + fries + 3 sauces + 2 Pepsi (nuggets or wings)",
+      "description": "25 pieces of crispy fried chicken or wings, with fries, three sauces and two Pepsi."
+    },
+    "es": {
+      "name": "25 piezas + papas fritas + 3 salsas + 2 Pepsi (nuggets o alitas)",
+      "description": "25 piezas de pollo frito crujiente o alitas, con papas fritas, tres salsas y dos Pepsi."
+    }
+  },
+  "5": {
+    "en": {
+      "name": "3 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "3 pieces of crispy fried chicken, 1 serving(s) of fries, 1 sauce(s), 1 coleslaw(s) and 1 Pepsi."
+    },
+    "es": {
+      "name": "3 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "3 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 1 salsa(s), 1 ensalada(s) de col y 1 Pepsi."
+    }
+  },
+  "6": {
+    "en": {
+      "name": "4 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "4 pieces of crispy fried chicken, 1 serving(s) of fries, 1 sauce(s), 1 coleslaw(s) and 1 Pepsi."
+    },
+    "es": {
+      "name": "4 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "4 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 1 salsa(s), 1 ensalada(s) de col y 1 Pepsi."
+    }
+  },
+  "7": {
+    "en": {
+      "name": "9 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "9 pieces of crispy fried chicken, 1 serving(s) of fries, 2 sauce(s), 2 coleslaw(s) and 3 Pepsi."
+    },
+    "es": {
+      "name": "9 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "9 piezas de pollo frito crujiente, 1 porción(es) de papas fritas, 2 salsa(s), 2 ensalada(s) de col y 3 Pepsi."
+    }
+  },
+  "8": {
+    "en": {
+      "name": "15 pieces of fried chicken + fries + sauce + coleslaw + Pepsi",
+      "description": "15 pieces of crispy fried chicken, 2 serving(s) of fries, 3 sauce(s), 2 coleslaw(s) and 4 Pepsi."
+    },
+    "es": {
+      "name": "15 piezas de pollo frito + papas fritas + salsa + ensalada de col + Pepsi",
+      "description": "15 piezas de pollo frito crujiente, 2 porción(es) de papas fritas, 3 salsa(s), 2 ensalada(s) de col y 4 Pepsi."
+    }
+  },
+  "9": {
+    "en": {
+      "name": "Trio #1 — 2 hamburgers + fries + beverage",
+      "description": "Two hamburgers, fries and a beverage."
+    },
+    "es": {
+      "name": "Trío #1 — 2 hamburguesas + papas fritas + bebida",
+      "description": "Dos hamburguesas, papas fritas y una bebida."
+    }
+  },
+  "10": {
+    "en": {
+      "name": "Trio #2 — cheeseburger + 6 wings + beverage",
+      "description": "One cheeseburger, six chicken wings and a beverage."
+    },
+    "es": {
+      "name": "Trío #2 — hamburguesa con queso + 6 alitas + bebida",
+      "description": "Una hamburguesa con queso, seis alitas y una bebida."
+    }
+  },
+  "11": {
+    "en": {
+      "name": "Trio #3 — double cheeseburger + onion rings + beverage",
+      "description": "Double cheeseburger, onion rings and a beverage."
+    },
+    "es": {
+      "name": "Trío #3 — hamburguesa doble con queso + aros de cebolla + bebida",
+      "description": "Hamburguesa doble con queso, aros de cebolla y una bebida."
+    }
+  },
+  "12": {
+    "en": {
+      "name": "Trio #4 — 2 chicken burgers + fries + beverage",
+      "description": "Two chicken burgers, fries and a beverage."
+    },
+    "es": {
+      "name": "Trío #4 — 2 hamburguesas de pollo + papas fritas + bebida",
+      "description": "Dos hamburguesas de pollo, papas fritas y una bebida."
+    }
+  },
+  "13": {
+    "en": {
+      "name": "Trio #5 — chicken burger + 6 wings + beverage",
+      "description": "Trio #5 — chicken burger + 6 wings + beverage"
+    },
+    "es": {
+      "name": "Trío #5 — hamburguesa de pollo + 6 alitas + bebida",
+      "description": "Trío #5 — hamburguesa de pollo + 6 alitas + bebida"
+    }
+  },
+  "14": {
+    "en": {
+      "name": "Trio #6 — double chicken mozzarella burger + onion rings + beverage",
+      "description": "Trio #6 — double chicken mozzarella burger + onion rings + beverage"
+    },
+    "es": {
+      "name": "Trío #6 — hamburguesa doble de pollo con mozzarella + aros de cebolla + bebida",
+      "description": "Trío #6 — hamburguesa doble de pollo con mozzarella + aros de cebolla + bebida"
+    }
+  },
+  "15": {
+    "en": {
+      "name": "Trio #7 — 2 steamed hot dogs + fries + beverage",
+      "description": "Trio #7 — 2 steamed hot dogs + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #7 — 2 perritos calientes al vapor + papas fritas + bebida",
+      "description": "Trío #7 — 2 perritos calientes al vapor + papas fritas + bebida"
+    }
+  },
+  "16": {
+    "en": {
+      "name": "Trio #8 — 2 Michigan hot dogs + fries + beverage",
+      "description": "Trio #8 — 2 Michigan hot dogs + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #8 — 2 perritos calientes Michigan + papas fritas + bebida",
+      "description": "Trío #8 — 2 perritos calientes Michigan + papas fritas + bebida"
+    }
+  },
+  "17": {
+    "en": {
+      "name": "Trio #9 — 2 supreme hot dogs with cheese and bacon + fries + beverage",
+      "description": "Trio #9 — 2 supreme hot dogs with cheese and bacon + fries + beverage"
+    },
+    "es": {
+      "name": "Trío #9 — 2 perritos calientes supremos con queso y tocino + papas fritas + bebida",
+      "description": "Trío #9 — 2 perritos calientes supremos con queso y tocino + papas fritas + bebida"
+    }
+  },
+  "18": {
+    "en": {
+      "name": "Trio #10 — 2 pitas (shish taouk, shawarma or gyros) + 2 mini poutines + 2 beverages",
+      "description": "Trio #10 — 2 pitas (shish taouk, shawarma or gyros) + 2 mini poutines + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #10 — 2 pitas (shish taouk, shawarma o gyros) + 2 mini poutines + 2 bebidas",
+      "description": "Trío #10 — 2 pitas (shish taouk, shawarma o gyros) + 2 mini poutines + 2 bebidas"
+    }
+  },
+  "19": {
+    "en": {
+      "name": "Trio #11 — 2 plates (shish taouk, shawarma or gyros) + 2 beverages",
+      "description": "Trio #11 — 2 plates (shish taouk, shawarma or gyros) + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #11 — 2 platos (shish taouk, shawarma o gyros) + 2 bebidas",
+      "description": "Trío #11 — 2 platos (shish taouk, shawarma o gyros) + 2 bebidas"
+    }
+  },
+  "20": {
+    "en": {
+      "name": "Trio #12 — 2 plates with two chicken or pork skewers each + 2 beverages",
+      "description": "Trio #12 — 2 plates with two chicken or pork skewers each + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #12 — 2 platos con dos brochetas de pollo o cerdo cada uno + 2 bebidas",
+      "description": "Trío #12 — 2 platos con dos brochetas de pollo o cerdo cada uno + 2 bebidas"
+    }
+  },
+  "21": {
+    "en": {
+      "name": "Trio #13 — Pizza and spaghetti",
+      "description": "Trio #13 — Pizza and spaghetti"
+    },
+    "es": {
+      "name": "Trío #13 — Pizza y espaguetis",
+      "description": "Trío #13 — Pizza y espaguetis"
+    }
+  },
+  "22": {
+    "en": {
+      "name": "Trio #14 — Pizza and Caesar salad",
+      "description": "Pizza and Caesar salad with lettuce, Parmesan and dressing."
+    },
+    "es": {
+      "name": "Trío #14 — Pizza y ensalada César",
+      "description": "Pizza y ensalada César con lechuga, parmesano y aderezo."
+    }
+  },
+  "23": {
+    "en": {
+      "name": "Trio #15 — Pizza and lasagna",
+      "description": "Pizza and cheese-topped baked lasagna."
+    },
+    "es": {
+      "name": "Trío #15 — Pizza y lasaña",
+      "description": "Pizza y lasaña gratinada con queso."
+    }
+  },
+  "24": {
+    "en": {
+      "name": "Trio #16 — Lasagna + chef's salad + beverage",
+      "description": "Trio #16 — Lasagna + chef's salad + beverage"
+    },
+    "es": {
+      "name": "Trío #16 — Lasaña + ensalada del chef + bebida",
+      "description": "Trío #16 — Lasaña + ensalada del chef + bebida"
+    }
+  },
+  "25": {
+    "en": {
+      "name": "Trio #17 — Spaghetti + chef's salad + beverage",
+      "description": "Trio #17 — Spaghetti + chef's salad + beverage"
+    },
+    "es": {
+      "name": "Trío #17 — Espaguetis + ensalada del chef + bebida",
+      "description": "Trío #17 — Espaguetis + ensalada del chef + bebida"
+    }
+  },
+  "26": {
+    "en": {
+      "name": "Trio #18 — Two protein salads + 2 beverages",
+      "description": "Trio #18 — Two protein salads + 2 beverages"
+    },
+    "es": {
+      "name": "Trío #18 — Dos ensaladas con proteína + 2 bebidas",
+      "description": "Trío #18 — Dos ensaladas con proteína + 2 bebidas"
+    }
+  },
+  "27": {
+    "en": {
+      "name": "Family taco trio",
+      "description": "Family-size Mexican taco meal."
+    },
+    "es": {
+      "name": "Trío familiar de tacos",
+      "description": "Combo familiar de tacos mexicanos."
+    }
+  },
+  "28": {
+    "en": {
+      "name": "4 Lebanese plates of your choice",
+      "description": "Four Lebanese plates of your choice with rice and sides."
+    },
+    "es": {
+      "name": "4 platos libaneses a elegir",
+      "description": "Cuatro platos libaneses a elegir, con arroz y acompañamientos."
+    }
+  },
+  "29": {
+    "en": {
+      "name": "4 Lebanese pita trios of your choice",
+      "description": "Four pita trios: shish taouk, shawarma or gyros."
+    },
+    "es": {
+      "name": "4 tríos de pita libanesa a elegir",
+      "description": "Cuatro tríos de pita: shish taouk, shawarma o gyros."
+    }
+  },
+  "30": {
+    "en": {
+      "name": "Neapolitan pizza",
+      "description": "Pizza dough, tomato sauce and melted cheese."
+    },
+    "es": {
+      "name": "Pizza napolitana",
+      "description": "Masa de pizza, salsa de tomate y queso fundido."
+    }
+  },
+  "31": {
+    "en": {
+      "name": "Vegetarian pizza",
+      "description": "Pizza topped with vegetables and melted cheese."
+    },
+    "es": {
+      "name": "Pizza vegetariana",
+      "description": "Pizza con verduras y queso fundido."
+    }
+  },
+  "32": {
+    "en": {
+      "name": "All-dressed pizza",
+      "description": "Pizza topped with pepperoni, vegetables and melted cheese."
+    },
+    "es": {
+      "name": "Pizza con todos los ingredientes",
+      "description": "Pizza con pepperoni, verduras y queso fundido."
+    }
+  },
+  "33": {
+    "en": {
+      "name": "Pepperoni pizza",
+      "description": "Pizza dough, pepperoni and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de pepperoni",
+      "description": "Masa de pizza, pepperoni y queso fundido."
+    }
+  },
+  "34": {
+    "en": {
+      "name": "Chicken pizza",
+      "description": "Chicken pieces and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de pollo",
+      "description": "Trozos de pollo y queso fundido sobre masa de pizza."
+    }
+  },
+  "35": {
+    "en": {
+      "name": "Bacon pizza",
+      "description": "Bacon and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de tocino",
+      "description": "Tocino y queso fundido sobre masa de pizza."
+    }
+  },
+  "36": {
+    "en": {
+      "name": "Shawarma pizza",
+      "description": "Shawarma meat and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de shawarma",
+      "description": "Carne de shawarma y queso fundido sobre masa de pizza."
+    }
+  },
+  "37": {
+    "en": {
+      "name": "Shish taouk pizza",
+      "description": "Marinated grilled shish taouk chicken and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla con queso fundido."
+    }
+  },
+  "38": {
+    "en": {
+      "name": "Taco pizza",
+      "description": "Taco-style toppings, Mexican spices and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de tacos",
+      "description": "Ingredientes estilo taco, especias mexicanas y queso fundido."
+    }
+  },
+  "39": {
+    "en": {
+      "name": "Gyros pizza",
+      "description": "Gyros meat and melted cheese on pizza dough."
+    },
+    "es": {
+      "name": "Pizza de gyros",
+      "description": "Carne de gyros y queso fundido sobre masa de pizza."
+    }
+  },
+  "40": {
+    "en": {
+      "name": "Philly steak pizza",
+      "description": "Philadelphia-style steak and melted cheese."
+    },
+    "es": {
+      "name": "Pizza de bistec estilo Filadelfia",
+      "description": "Bistec estilo Filadelfia y queso fundido."
+    }
+  },
+  "41": {
+    "en": {
+      "name": "Magic bread",
+      "description": "House specialty oven-browned bread."
+    },
+    "es": {
+      "name": "Pan mágico",
+      "description": "Pan de la casa dorado al horno."
+    }
+  },
+  "42": {
+    "en": {
+      "name": "Magic cheese bread",
+      "description": "Oven-browned house bread topped with melted cheese."
+    },
+    "es": {
+      "name": "Pan mágico con queso",
+      "description": "Pan de la casa dorado con queso fundido."
+    }
+  },
+  "43": {
+    "en": {
+      "name": "2 small 10-inch pizzas",
+      "description": "Two 10-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas pequeñas de 10 pulgadas",
+      "description": "Dos pizzas de 10 pulgadas con ingredientes a elegir."
+    }
+  },
+  "44": {
+    "en": {
+      "name": "2 medium 12-inch pizzas",
+      "description": "Two 12-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas medianas de 12 pulgadas",
+      "description": "Dos pizzas de 12 pulgadas con ingredientes a elegir."
+    }
+  },
+  "45": {
+    "en": {
+      "name": "2 large 14-inch pizzas",
+      "description": "Two 14-inch pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "2 pizzas grandes de 14 pulgadas",
+      "description": "Dos pizzas de 14 pulgadas con ingredientes a elegir."
+    }
+  },
+  "46": {
+    "en": {
+      "name": "Combo A — small 10-inch pizza + small poutine",
+      "description": "10-inch pizza and small poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo A — pizza pequeña de 10 pulgadas + poutine pequeña",
+      "description": "Pizza de 10 pulgadas y poutine pequeña con papas fritas, queso en grano y salsa."
+    }
+  },
+  "47": {
+    "en": {
+      "name": "Combo B — medium 12-inch pizza + medium poutine",
+      "description": "12-inch pizza and medium poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo B — pizza mediana de 12 pulgadas + poutine mediana",
+      "description": "Pizza de 12 pulgadas y poutine mediana con papas fritas, queso en grano y salsa."
+    }
+  },
+  "48": {
+    "en": {
+      "name": "Combo C — large 14-inch pizza + large poutine",
+      "description": "14-inch pizza and large poutine with fries, cheese curds and gravy."
+    },
+    "es": {
+      "name": "Combo C — pizza grande de 14 pulgadas + poutine grande",
+      "description": "Pizza de 14 pulgadas y poutine grande con papas fritas, queso en grano y salsa."
+    }
+  },
+  "49": {
+    "en": {
+      "name": "Combo #1 — bambino pizza + 2 fried drumsticks + salad, sauce, fries and 1 Pepsi",
+      "description": "Combo #1 — bambino pizza + 2 fried drumsticks + salad, sauce, fries and 1 Pepsi"
+    },
+    "es": {
+      "name": "Combo #1 — pizza bambino + 2 muslos fritos + ensalada, salsa, papas fritas y 1 Pepsi",
+      "description": "Combo #1 — pizza bambino + 2 muslos fritos + ensalada, salsa, papas fritas y 1 Pepsi"
+    }
+  },
+  "50": {
+    "en": {
+      "name": "Combo #2 — small pizza + 3 fried drumsticks + salad, sauce, fries and 2 Pepsi",
+      "description": "Combo #2 — small pizza + 3 fried drumsticks + salad, sauce, fries and 2 Pepsi"
+    },
+    "es": {
+      "name": "Combo #2 — pizza pequeña + 3 muslos fritos + ensalada, salsa, papas fritas y 2 Pepsi",
+      "description": "Combo #2 — pizza pequeña + 3 muslos fritos + ensalada, salsa, papas fritas y 2 Pepsi"
+    }
+  },
+  "51": {
+    "en": {
+      "name": "Combo #3 — medium pizza + 4 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi",
+      "description": "Combo #3 — medium pizza + 4 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi"
+    },
+    "es": {
+      "name": "Combo #3 — pizza mediana + 4 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi",
+      "description": "Combo #3 — pizza mediana + 4 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi"
+    }
+  },
+  "52": {
+    "en": {
+      "name": "Combo #4 — large pizza + 5 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi",
+      "description": "Combo #4 — large pizza + 5 fried drumsticks + salad, sauce, fries and 4 cans of Pepsi"
+    },
+    "es": {
+      "name": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi",
+      "description": "Combo #4 — pizza grande + 5 muslos fritos + ensalada, salsa, papas fritas y 4 latas de Pepsi"
+    }
+  },
+  "53": {
+    "en": {
+      "name": "Combo #5 — Bambino pizza + 10 wings or 12 nuggets + 1 Pepsi",
+      "description": "Bambino pizza, 10 chicken wings or 12 chicken nuggets, and one Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 5 — pizza bambino + 10 alitas o 12 nuggets + 1 Pepsi",
+      "description": "Pizza bambino, 10 alitas de pollo o 12 nuggets de pollo y una Pepsi."
+    }
+  },
+  "54": {
+    "en": {
+      "name": "Combo #6 — Small pizza + 12 wings or 15 nuggets + 2 Pepsi",
+      "description": "Small pizza, 12 chicken wings or 15 chicken nuggets, and two Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 6 — pizza pequeña + 12 alitas o 15 nuggets + 2 Pepsi",
+      "description": "Pizza pequeña, 12 alitas de pollo o 15 nuggets de pollo y dos Pepsi."
+    }
+  },
+  "55": {
+    "en": {
+      "name": "Combo #7 — Medium pizza + 15 wings or 18 nuggets + 4 cans of Pepsi",
+      "description": "Medium pizza, 15 chicken wings or 18 chicken nuggets, and four cans of Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 7 — pizza mediana + 15 alitas o 18 nuggets + 4 latas de Pepsi",
+      "description": "Pizza mediana, 15 alitas de pollo o 18 nuggets de pollo y cuatro latas de Pepsi."
+    }
+  },
+  "56": {
+    "en": {
+      "name": "Combo #8 — Large pizza + 20 wings or 25 nuggets + 4 cans of Pepsi",
+      "description": "Large pizza, 20 chicken wings or 25 chicken nuggets, and four cans of Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 8 — pizza grande + 20 alitas o 25 nuggets + 4 latas de Pepsi",
+      "description": "Pizza grande, 20 alitas de pollo o 25 nuggets de pollo y cuatro latas de Pepsi."
+    }
+  },
+  "57": {
+    "en": {
+      "name": "Combo #9 — Bambino pizza + submarine sandwich + Pepsi",
+      "description": "Bambino pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 9 — pizza bambino + sándwich submarino + Pepsi",
+      "description": "Pizza bambino, un sándwich submarino y Pepsi."
+    }
+  },
+  "58": {
+    "en": {
+      "name": "Combo #10 — Small pizza + submarine sandwich + Pepsi",
+      "description": "Small pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 10 — pizza pequeña + sándwich submarino + Pepsi",
+      "description": "Pizza pequeña, un sándwich submarino y Pepsi."
+    }
+  },
+  "59": {
+    "en": {
+      "name": "Combo #11 — Medium pizza + submarine sandwich + Pepsi",
+      "description": "Medium pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 11 — pizza mediana + sándwich submarino + Pepsi",
+      "description": "Pizza mediana, un sándwich submarino y Pepsi."
+    }
+  },
+  "60": {
+    "en": {
+      "name": "Combo #12 — Large pizza + submarine sandwich + Pepsi",
+      "description": "Large pizza, a submarine sandwich and Pepsi."
+    },
+    "es": {
+      "name": "Combo n.º 12 — pizza grande + sándwich submarino + Pepsi",
+      "description": "Pizza grande, un sándwich submarino y Pepsi."
+    }
+  },
+  "61": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 Bambino pizzas",
+      "description": "Two Bambino pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas bambino",
+      "description": "Dos pizzas bambino con ingredientes a elegir."
+    }
+  },
+  "62": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 small pizzas",
+      "description": "Two small pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas pequeñas",
+      "description": "Dos pizzas pequeñas con ingredientes a elegir."
+    }
+  },
+  "63": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 medium pizzas",
+      "description": "Two medium pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas medianas",
+      "description": "Dos pizzas medianas con ingredientes a elegir."
+    }
+  },
+  "64": {
+    "en": {
+      "name": "Deluxe 2-pizza combo — 2 large pizzas",
+      "description": "Two large pizzas with your choice of toppings."
+    },
+    "es": {
+      "name": "Combo deluxe de 2 pizzas — 2 pizzas grandes",
+      "description": "Dos pizzas grandes con ingredientes a elegir."
+    }
+  },
+  "65": {
+    "en": {
+      "name": "Special — One large 14\" pizza (pickup only)",
+      "description": "Large 14-inch pizza: cheese, pepperoni or mushroom. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — una pizza grande de 14 pulgadas (solo para llevar)",
+      "description": "Pizza grande de 14 pulgadas a elegir: queso, pepperoni o champiñones. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "66": {
+    "en": {
+      "name": "Special — Family meal (pickup only)",
+      "description": "Large 14-inch pizza (cheese, pepperoni, all-dressed or vegetarian), 6 pieces of fried chicken, 1 serving of fries, 1 coleslaw and 1 sauce of your choice. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — comida familiar (solo para llevar)",
+      "description": "Pizza grande de 14 pulgadas (queso, pepperoni, con todos los ingredientes o vegetariana), 6 piezas de pollo frito, 1 porción de papas fritas, 1 ensalada de col y 1 salsa a elegir. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "67": {
+    "en": {
+      "name": "Special — Super family meal (pickup only)",
+      "description": "2 large 14-inch pizzas (cheese, pepperoni, all-dressed or vegetarian), 6 pieces of fried chicken, 1 serving of fries, 1 coleslaw, 1 sauce of your choice and 4 beverages. Pickup only; advertised price excludes taxes."
+    },
+    "es": {
+      "name": "Promoción — supercombo familiar (solo para llevar)",
+      "description": "2 pizzas grandes de 14 pulgadas (queso, pepperoni, con todos los ingredientes o vegetarianas), 6 piezas de pollo frito, 1 porción de papas fritas, 1 ensalada de col, 1 salsa a elegir y 4 bebidas. Solo para llevar; el precio anunciado no incluye impuestos."
+    }
+  },
+  "68": {
+    "en": {
+      "name": "Pepperoni submarine sandwich — 7\"",
+      "description": "Pepperoni and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pepperoni — 7 pulgadas",
+      "description": "Pepperoni y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "69": {
+    "en": {
+      "name": "Pepperoni submarine sandwich — 14\"",
+      "description": "Pepperoni and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pepperoni — 14 pulgadas",
+      "description": "Pepperoni y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "70": {
+    "en": {
+      "name": "Shawarma submarine sandwich — 7\"",
+      "description": "Shawarma meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shawarma — 7 pulgadas",
+      "description": "Carne de shawarma, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "71": {
+    "en": {
+      "name": "Shawarma submarine sandwich — 14\"",
+      "description": "Shawarma meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shawarma — 14 pulgadas",
+      "description": "Carne de shawarma, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "72": {
+    "en": {
+      "name": "Shish taouk submarine sandwich — 7\"",
+      "description": "Marinated grilled shish taouk chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shish taouk — 7 pulgadas",
+      "description": "Pollo shish taouk marinado y a la parrilla, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "73": {
+    "en": {
+      "name": "Shish taouk submarine sandwich — 14\"",
+      "description": "Marinated grilled shish taouk chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de shish taouk — 14 pulgadas",
+      "description": "Pollo shish taouk marinado y a la parrilla, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "74": {
+    "en": {
+      "name": "Steak submarine sandwich — 7\"",
+      "description": "Steak, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de bistec — 7 pulgadas",
+      "description": "Bistec, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "75": {
+    "en": {
+      "name": "Steak submarine sandwich — 14\"",
+      "description": "Steak, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de bistec — 14 pulgadas",
+      "description": "Bistec, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "76": {
+    "en": {
+      "name": "Chicken submarine sandwich — 7\"",
+      "description": "Chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pollo — 7 pulgadas",
+      "description": "Pollo, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "77": {
+    "en": {
+      "name": "Chicken submarine sandwich — 14\"",
+      "description": "Chicken, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de pollo — 14 pulgadas",
+      "description": "Pollo, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "78": {
+    "en": {
+      "name": "Gyros submarine sandwich — 7\"",
+      "description": "Gyros meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de gyros — 7 pulgadas",
+      "description": "Carne de gyros, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "79": {
+    "en": {
+      "name": "Gyros submarine sandwich — 14\"",
+      "description": "Gyros meat, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de gyros — 14 pulgadas",
+      "description": "Carne de gyros, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "80": {
+    "en": {
+      "name": "Taco submarine sandwich — 7\"",
+      "description": "Taco filling seasoned with Mexican spices, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de tacos — 7 pulgadas",
+      "description": "Relleno de tacos sazonado con especias mexicanas, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "81": {
+    "en": {
+      "name": "Taco submarine sandwich — 14\"",
+      "description": "Taco filling seasoned with Mexican spices, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino de tacos — 14 pulgadas",
+      "description": "Relleno de tacos sazonado con especias mexicanas, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "82": {
+    "en": {
+      "name": "Vegetarian submarine sandwich — 7\"",
+      "description": "Grilled vegetables and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 7-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino vegetariano — 7 pulgadas",
+      "description": "Verduras a la parrilla y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 7 pulgadas."
+    }
+  },
+  "83": {
+    "en": {
+      "name": "Vegetarian submarine sandwich — 14\"",
+      "description": "Grilled vegetables and cheese, green or red bell peppers, lettuce, tomato, onion and mushrooms on a 14-inch submarine roll."
+    },
+    "es": {
+      "name": "Sándwich submarino vegetariano — 14 pulgadas",
+      "description": "Verduras a la parrilla y queso, pimientos verdes o rojos, lechuga, tomate, cebolla y champiñones en pan para sándwich submarino de 14 pulgadas."
+    }
+  },
+  "84": {
+    "en": {
+      "name": "House fries",
+      "description": "Golden, crispy fried potatoes."
+    },
+    "es": {
+      "name": "Papas fritas de la casa",
+      "description": "Papas fritas doradas y crujientes."
+    }
+  },
+  "85": {
+    "en": {
+      "name": "Classic poutine",
+      "description": "Quebec-style fries, cheese curds and poutine gravy."
+    },
+    "es": {
+      "name": "Poutine clásica",
+      "description": "Papas fritas al estilo quebequense, queso en grano y salsa para poutine."
+    }
+  },
+  "86": {
+    "en": {
+      "name": "Taco poutine",
+      "description": "Fries, cheese curds, gravy and taco filling seasoned with Mexican spices."
+    },
+    "es": {
+      "name": "Poutine de tacos",
+      "description": "Papas fritas, queso en grano, salsa y relleno de tacos con especias mexicanas."
+    }
+  },
+  "87": {
+    "en": {
+      "name": "All-dressed poutine",
+      "description": "Fries, cheese curds, gravy and assorted toppings."
+    },
+    "es": {
+      "name": "Poutine con todos los ingredientes",
+      "description": "Papas fritas, queso en grano, salsa y diversos ingredientes."
+    }
+  },
+  "88": {
+    "en": {
+      "name": "Gyros poutine",
+      "description": "Fries, cheese curds, gravy and gyros meat."
+    },
+    "es": {
+      "name": "Poutine de gyros",
+      "description": "Papas fritas, queso en grano, salsa y carne de gyros."
+    }
+  },
+  "89": {
+    "en": {
+      "name": "Italian poutine",
+      "description": "Fries, cheese curds and Italian-style spaghetti sauce."
+    },
+    "es": {
+      "name": "Poutine italiana",
+      "description": "Papas fritas, queso en grano y salsa italiana para espaguetis."
+    }
+  },
+  "90": {
+    "en": {
+      "name": "Steak poutine",
+      "description": "Fries, cheese curds, gravy and pieces of beef steak."
+    },
+    "es": {
+      "name": "Poutine de bistec",
+      "description": "Papas fritas, queso en grano, salsa y trozos de bistec de res."
+    }
+  },
+  "91": {
+    "en": {
+      "name": "Shish taouk poutine",
+      "description": "Fries, cheese curds, gravy and marinated grilled shish taouk chicken."
+    },
+    "es": {
+      "name": "Poutine de shish taouk",
+      "description": "Papas fritas, queso en grano, salsa y pollo shish taouk marinado y a la parrilla."
+    }
+  },
+  "92": {
+    "en": {
+      "name": "Hot dog poutine",
+      "description": "Fries, cheese curds, gravy and pieces of hot dog sausage."
+    },
+    "es": {
+      "name": "Poutine de salchicha",
+      "description": "Papas fritas, queso en grano, salsa y trozos de salchicha."
+    }
+  },
+  "93": {
+    "en": {
+      "name": "Bacon poutine",
+      "description": "Fries, cheese curds, gravy and bacon."
+    },
+    "es": {
+      "name": "Poutine de tocino",
+      "description": "Papas fritas, queso en grano, salsa y tocino."
+    }
+  },
+  "94": {
+    "en": {
+      "name": "Fries with gravy",
+      "description": "Fried potatoes topped with gravy."
+    },
+    "es": {
+      "name": "Papas fritas con salsa",
+      "description": "Papas fritas cubiertas de salsa."
+    }
+  },
+  "95": {
+    "en": {
+      "name": "Michigan fries",
+      "description": "Fries with Michigan-style toppings and sauce."
+    },
+    "es": {
+      "name": "Papas fritas Michigan",
+      "description": "Papas fritas con ingredientes y salsa al estilo Michigan."
+    }
+  },
+  "96": {
+    "en": {
+      "name": "Shawarma poutine",
+      "description": "Fries, cheese curds, gravy and shawarma meat."
+    },
+    "es": {
+      "name": "Poutine de shawarma",
+      "description": "Papas fritas, queso en grano, salsa y carne de shawarma."
+    }
+  },
+  "97": {
+    "en": {
+      "name": "Big Matt",
+      "description": "Beef patty with assorted toppings on a burger bun."
+    },
+    "es": {
+      "name": "Big Matt",
+      "description": "Hamburguesa de res con diversos ingredientes en pan de hamburguesa."
+    }
+  },
+  "98": {
+    "en": {
+      "name": "Onion rings",
+      "description": "Breaded and fried onion rings."
+    },
+    "es": {
+      "name": "Aros de cebolla",
+      "description": "Aros de cebolla empanizados y fritos."
+    }
+  },
+  "99": {
+    "en": {
+      "name": "Toasted hot dog",
+      "description": "Sausage in a toasted hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog tostado",
+      "description": "Salchicha en pan de hot dog tostado."
+    }
+  },
+  "100": {
+    "en": {
+      "name": "Samosas (2 pieces)",
+      "description": "Fried pastry with a spiced filling."
+    },
+    "es": {
+      "name": "Samosas (2 piezas)",
+      "description": "Masa frita con relleno sazonado con especias."
+    }
+  },
+  "101": {
+    "en": {
+      "name": "Empanadas",
+      "description": "Golden filled pastries, served as an appetizer or snack."
+    },
+    "es": {
+      "name": "Empanadas",
+      "description": "Empanadas doradas con relleno, como entrada o refrigerio."
+    }
+  },
+  "102": {
+    "en": {
+      "name": "Veggie burger",
+      "description": "Vegetarian patty and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa vegetariana",
+      "description": "Hamburguesa vegetariana con ingredientes en pan de hamburguesa."
+    }
+  },
+  "103": {
+    "en": {
+      "name": "Chicken burger",
+      "description": "Golden chicken fillet with toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa de pollo",
+      "description": "Filete de pollo dorado con ingredientes en pan de hamburguesa."
+    }
+  },
+  "104": {
+    "en": {
+      "name": "Fish burger",
+      "description": "Golden, crispy fish fillet with toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa de pescado",
+      "description": "Filete de pescado dorado y crujiente con ingredientes en pan de hamburguesa."
+    }
+  },
+  "105": {
+    "en": {
+      "name": "Philly burger",
+      "description": "Philadelphia-style beef, melted cheese and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa Philly",
+      "description": "Carne de res al estilo Filadelfia, queso fundido e ingredientes en pan de hamburguesa."
+    }
+  },
+  "106": {
+    "en": {
+      "name": "Sloppy Joe",
+      "description": "American-style ground beef in sauce on a burger bun."
+    },
+    "es": {
+      "name": "Sloppy Joe",
+      "description": "Carne de res molida en salsa al estilo estadounidense, en pan de hamburguesa."
+    }
+  },
+  "107": {
+    "en": {
+      "name": "Steamed hot dog",
+      "description": "Sausage in a steamed hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog al vapor",
+      "description": "Salchicha en pan de hot dog cocido al vapor."
+    }
+  },
+  "108": {
+    "en": {
+      "name": "Michigan hot dog",
+      "description": "Sausage with Michigan-style meat sauce in a hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog Michigan",
+      "description": "Salchicha con salsa de carne al estilo Michigan en pan de hot dog."
+    }
+  },
+  "109": {
+    "en": {
+      "name": "Supreme hot dog",
+      "description": "Sausage with assorted toppings, cheese and bacon in a hot dog bun."
+    },
+    "es": {
+      "name": "Hot dog supremo",
+      "description": "Salchicha con diversos ingredientes, queso y tocino en pan de hot dog."
+    }
+  },
+  "110": {
+    "en": {
+      "name": "Jamaican patty",
+      "description": "Golden pastry with a spicy filling, served as a Caribbean appetizer."
+    },
+    "es": {
+      "name": "Empanada jamaicana",
+      "description": "Empanada dorada con relleno picante, servida como entrada caribeña."
+    }
+  },
+  "111": {
+    "en": {
+      "name": "Hamburger",
+      "description": "Beef patty and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa",
+      "description": "Hamburguesa de res con ingredientes en pan de hamburguesa."
+    }
+  },
+  "112": {
+    "en": {
+      "name": "Cheeseburger",
+      "description": "Beef patty with melted cheese and toppings on a burger bun."
+    },
+    "es": {
+      "name": "Hamburguesa con queso",
+      "description": "Hamburguesa de res con queso fundido e ingredientes en pan de hamburguesa."
+    }
+  },
+  "113": {
+    "en": {
+      "name": "Shish taouk pita / wrap",
+      "description": "Marinated grilled shish taouk chicken with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "114": {
+    "en": {
+      "name": "Taco meat pita / wrap",
+      "description": "Taco meat seasoned with Mexican spices, wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de carne para tacos",
+      "description": "Carne para tacos sazonada con especias mexicanas, enrollada en pan pita."
+    }
+  },
+  "115": {
+    "en": {
+      "name": "Pork souvlaki pita / wrap",
+      "description": "Grilled pork souvlaki with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de souvlaki de cerdo",
+      "description": "Souvlaki de cerdo a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "116": {
+    "en": {
+      "name": "Shawarma pita / wrap",
+      "description": "Shawarma meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de shawarma",
+      "description": "Carne de shawarma con ingredientes, enrollada en pan pita."
+    }
+  },
+  "117": {
+    "en": {
+      "name": "Gyros pita / wrap",
+      "description": "Gyros meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de gyros",
+      "description": "Carne de gyros con ingredientes, enrollada en pan pita."
+    }
+  },
+  "118": {
+    "en": {
+      "name": "Chicken souvlaki pita / wrap",
+      "description": "Grilled chicken souvlaki with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap de souvlaki de pollo",
+      "description": "Souvlaki de pollo a la parrilla con ingredientes, enrollado en pan pita."
+    }
+  },
+  "119": {
+    "en": {
+      "name": "Vegetarian pita / wrap",
+      "description": "Vegetables and vegetarian toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap vegetariano",
+      "description": "Verduras e ingredientes vegetarianos enrollados en pan pita."
+    }
+  },
+  "120": {
+    "en": {
+      "name": "Shawarma plate",
+      "description": "Shawarma meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de shawarma",
+      "description": "Carne de shawarma, arroz y acompañamientos."
+    }
+  },
+  "121": {
+    "en": {
+      "name": "Shish taouk plate",
+      "description": "Marinated grilled shish taouk chicken, rice and sides."
+    },
+    "es": {
+      "name": "Plato de shish taouk",
+      "description": "Pollo shish taouk marinado y a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "122": {
+    "en": {
+      "name": "Taco meat plate",
+      "description": "Seasoned taco meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de carne para tacos",
+      "description": "Carne para tacos sazonada, arroz y acompañamientos."
+    }
+  },
+  "123": {
+    "en": {
+      "name": "Gyros plate",
+      "description": "Gyros meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato de gyros",
+      "description": "Carne de gyros, arroz y acompañamientos."
+    }
+  },
+  "124": {
+    "en": {
+      "name": "Pork souvlaki plate",
+      "description": "Grilled pork skewer, rice and sides."
+    },
+    "es": {
+      "name": "Plato de souvlaki de cerdo",
+      "description": "Brocheta de cerdo a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "125": {
+    "en": {
+      "name": "Chicken souvlaki plate",
+      "description": "Grilled chicken skewer, rice and sides."
+    },
+    "es": {
+      "name": "Plato de souvlaki de pollo",
+      "description": "Brocheta de pollo a la parrilla, arroz y acompañamientos."
+    }
+  },
+  "126": {
+    "en": {
+      "name": "Vegetarian plate",
+      "description": "Vegetables, rice and vegetarian sides."
+    },
+    "es": {
+      "name": "Plato vegetariano",
+      "description": "Verduras, arroz y acompañamientos vegetarianos."
+    }
+  },
+  "127": {
+    "en": {
+      "name": "Mixed plate — shish taouk & shawarma",
+      "description": "Marinated shish taouk chicken and shawarma meat, rice and sides."
+    },
+    "es": {
+      "name": "Plato mixto — shish taouk y shawarma",
+      "description": "Pollo shish taouk marinado y carne de shawarma, arroz y acompañamientos."
+    }
+  },
+  "128": {
+    "en": {
+      "name": "Mixed pita / wrap — shish taouk & shawarma",
+      "description": "Shish taouk chicken and shawarma meat with toppings wrapped in pita bread."
+    },
+    "es": {
+      "name": "Pita / wrap mixto — shish taouk y shawarma",
+      "description": "Pollo shish taouk y carne de shawarma con ingredientes, enrollados en pan pita."
+    }
+  },
+  "129": {
+    "en": {
+      "name": "Chicken skewer",
+      "description": "One grilled chicken skewer for a pita, plate or duo; served with lettuce, tomato, onions, mayonnaise, garlic sauce or tzatziki depending on the meal option."
+    },
+    "es": {
+      "name": "Brocheta de pollo",
+      "description": "Una brocheta de pollo a la parrilla para pita, plato o dúo; servida con lechuga, tomate, cebolla, mayonesa, salsa de ajo o tzatziki según la opción."
+    }
+  },
+  "130": {
+    "en": {
+      "name": "Pork skewer",
+      "description": "One grilled pork skewer for a pita, plate or duo; served with lettuce, tomato, onions, mayonnaise, garlic sauce or tzatziki depending on the meal option."
+    },
+    "es": {
+      "name": "Brocheta de cerdo",
+      "description": "Una brocheta de cerdo a la parrilla para pita, plato o dúo; servida con lechuga, tomate, cebolla, mayonesa, salsa de ajo o tzatziki según la opción."
+    }
+  },
+  "131": {
+    "en": {
+      "name": "Greek salad",
+      "description": "Lettuce, tomatoes, cucumber, olives and feta cheese."
+    },
+    "es": {
+      "name": "Ensalada griega",
+      "description": "Lechuga, tomates, pepino, aceitunas y queso feta."
+    }
+  },
+  "132": {
+    "en": {
+      "name": "Steak salad",
+      "description": "Green salad with pieces of grilled beef steak."
+    },
+    "es": {
+      "name": "Ensalada de bistec",
+      "description": "Ensalada verde con trozos de bistec de res a la parrilla."
+    }
+  },
+  "133": {
+    "en": {
+      "name": "Shish taouk salad",
+      "description": "Green salad with marinated grilled shish taouk chicken."
+    },
+    "es": {
+      "name": "Ensalada de shish taouk",
+      "description": "Ensalada verde con pollo shish taouk marinado y a la parrilla."
+    }
+  },
+  "134": {
+    "en": {
+      "name": "Shawarma salad",
+      "description": "Grilled shawarma chicken, lettuce, tomatoes, cucumber, red onion and garlic sauce."
+    },
+    "es": {
+      "name": "Ensalada de shawarma",
+      "description": "Pollo shawarma a la parrilla, lechuga, tomates, pepino, cebolla morada y salsa de ajo."
+    }
+  },
+  "135": {
+    "en": {
+      "name": "Chicken salad",
+      "description": "Green salad with grilled chicken."
+    },
+    "es": {
+      "name": "Ensalada de pollo",
+      "description": "Ensalada verde con pollo a la parrilla."
+    }
+  },
+  "136": {
+    "en": {
+      "name": "Gyros salad",
+      "description": "Green salad with gyros meat."
+    },
+    "es": {
+      "name": "Ensalada de gyros",
+      "description": "Ensalada verde con carne de gyros."
+    }
+  },
+  "137": {
+    "en": {
+      "name": "Caesar salad",
+      "description": "Lettuce, Parmesan and creamy dressing."
+    },
+    "es": {
+      "name": "Ensalada César",
+      "description": "Lechuga, parmesano y aderezo cremoso."
+    }
+  },
+  "138": {
+    "en": {
+      "name": "House salad",
+      "description": "Green salad with fresh vegetables."
+    },
+    "es": {
+      "name": "Ensalada de la casa",
+      "description": "Ensalada verde con verduras frescas."
+    }
+  },
+  "139": {
+    "en": {
+      "name": "Steak nachos",
+      "description": "Corn chips, pieces of steak, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de bistec",
+      "description": "Totopos de maíz, trozos de bistec, queso fundido e ingredientes."
+    }
+  },
+  "140": {
+    "en": {
+      "name": "Steak quesadillas",
+      "description": "Grilled tortilla with steak and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de bistec",
+      "description": "Tortilla a la parrilla con bistec y queso fundido."
+    }
+  },
+  "141": {
+    "en": {
+      "name": "Ground beef tacos",
+      "description": "Tortilla filled with seasoned ground beef."
+    },
+    "es": {
+      "name": "Tacos de carne molida de res",
+      "description": "Tortilla rellena de carne molida de res sazonada."
+    }
+  },
+  "142": {
+    "en": {
+      "name": "Beef quesadillas",
+      "description": "Grilled tortilla with beef and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de res",
+      "description": "Tortilla a la parrilla con carne de res y queso fundido."
+    }
+  },
+  "143": {
+    "en": {
+      "name": "Chicken quesadillas",
+      "description": "Grilled tortilla with chicken and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de pollo",
+      "description": "Tortilla a la parrilla con pollo y queso fundido."
+    }
+  },
+  "144": {
+    "en": {
+      "name": "Beef nachos",
+      "description": "Corn chips with seasoned beef, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de res",
+      "description": "Totopos con carne de res sazonada, queso fundido y guarniciones."
+    }
+  },
+  "145": {
+    "en": {
+      "name": "Chicken nachos",
+      "description": "Corn chips with chicken, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de pollo",
+      "description": "Totopos con pollo, queso fundido y guarniciones."
+    }
+  },
+  "146": {
+    "en": {
+      "name": "Black bean tacos",
+      "description": "Tortilla filled with seasoned black beans."
+    },
+    "es": {
+      "name": "Tacos de frijoles negros",
+      "description": "Tortilla rellena de frijoles negros sazonados."
+    }
+  },
+  "147": {
+    "en": {
+      "name": "Chicken tacos",
+      "description": "Tortilla filled with seasoned chicken."
+    },
+    "es": {
+      "name": "Tacos de pollo",
+      "description": "Tortilla rellena de pollo sazonado."
+    }
+  },
+  "148": {
+    "en": {
+      "name": "Steak tacos",
+      "description": "Tortilla filled with seasoned steak pieces."
+    },
+    "es": {
+      "name": "Tacos de bistec",
+      "description": "Tortilla rellena de trozos de bistec sazonados."
+    }
+  },
+  "149": {
+    "en": {
+      "name": "Black bean quesadillas",
+      "description": "Grilled tortilla with black beans and melted cheese."
+    },
+    "es": {
+      "name": "Quesadillas de frijoles negros",
+      "description": "Tortilla a la parrilla con frijoles negros y queso fundido."
+    }
+  },
+  "150": {
+    "en": {
+      "name": "Black bean burritos",
+      "description": "Rolled tortilla with black beans and toppings."
+    },
+    "es": {
+      "name": "Burritos de frijoles negros",
+      "description": "Tortilla enrollada con frijoles negros y guarniciones."
+    }
+  },
+  "151": {
+    "en": {
+      "name": "Beef burritos",
+      "description": "Rolled tortilla with seasoned beef and toppings."
+    },
+    "es": {
+      "name": "Burritos de res",
+      "description": "Tortilla enrollada con carne de res sazonada y guarniciones."
+    }
+  },
+  "152": {
+    "en": {
+      "name": "Chicken burritos",
+      "description": "Rolled tortilla with chicken and toppings."
+    },
+    "es": {
+      "name": "Burritos de pollo",
+      "description": "Tortilla enrollada con pollo y guarniciones."
+    }
+  },
+  "153": {
+    "en": {
+      "name": "Steak burritos",
+      "description": "Rolled tortilla with steak pieces and toppings."
+    },
+    "es": {
+      "name": "Burritos de bistec",
+      "description": "Tortilla enrollada con trozos de bistec y guarniciones."
+    }
+  },
+  "154": {
+    "en": {
+      "name": "Black bean nachos",
+      "description": "Corn chips with black beans, melted cheese and toppings."
+    },
+    "es": {
+      "name": "Nachos de frijoles negros",
+      "description": "Totopos con frijoles negros, queso fundido y guarniciones."
+    }
+  },
+  "155": {
+    "en": {
+      "name": "Cheese sauce nachos",
+      "description": "Corn chips topped with cheese sauce."
+    },
+    "es": {
+      "name": "Nachos con salsa de queso",
+      "description": "Totopos cubiertos con salsa de queso."
+    }
+  },
+  "156": {
+    "en": {
+      "name": "Lasagna",
+      "description": "Layers of pasta, sauce and oven-browned cheese."
+    },
+    "es": {
+      "name": "Lasaña",
+      "description": "Capas de pasta, salsa y queso gratinado al horno."
+    }
+  },
+  "157": {
+    "en": {
+      "name": "Baked spaghetti",
+      "description": "Spaghetti with sauce and oven-browned cheese."
+    },
+    "es": {
+      "name": "Espaguetis gratinados",
+      "description": "Espaguetis con salsa y queso gratinado al horno."
+    }
+  },
+  "158": {
+    "en": {
+      "name": "Regular spaghetti",
+      "description": "Spaghetti served with sauce."
+    },
+    "es": {
+      "name": "Espaguetis clásicos",
+      "description": "Espaguetis servidos con salsa."
+    }
+  },
+  "159": {
+    "en": {
+      "name": "Nutella cake",
+      "description": "Chocolate cake with Nutella hazelnut spread."
+    },
+    "es": {
+      "name": "Pastel de Nutella",
+      "description": "Pastel de chocolate con crema de avellanas Nutella."
+    }
+  },
+  "160": {
+    "en": {
+      "name": "Oreo cheesecake",
+      "description": "Cheesecake with Oreo cookies and a chocolate cookie crust."
+    },
+    "es": {
+      "name": "Pastel de queso Oreo",
+      "description": "Pastel de queso con galletas Oreo y base de galletas de chocolate."
+    }
+  },
+  "161": {
+    "en": {
+      "name": "Skor cake",
+      "description": "Caramel and Skor chocolate cake."
+    },
+    "es": {
+      "name": "Pastel de Skor",
+      "description": "Pastel de caramelo y chocolate Skor."
+    }
+  },
+  "162": {
+    "en": {
+      "name": "Oreo cake",
+      "description": "Chocolate cake with Oreo cookies and cream."
+    },
+    "es": {
+      "name": "Pastel de Oreo",
+      "description": "Pastel de chocolate con galletas Oreo y crema."
+    }
+  },
+  "163": {
+    "en": {
+      "name": "Lemon cake",
+      "description": "Lemon-flavoured cake."
+    },
+    "es": {
+      "name": "Pastel de limón",
+      "description": "Pastel con sabor a limón."
+    }
+  },
+  "164": {
+    "en": {
+      "name": "Carrot cake",
+      "description": "Spiced carrot cake."
+    },
+    "es": {
+      "name": "Pastel de zanahoria",
+      "description": "Pastel de zanahoria con especias."
+    }
+  },
+  "165": {
+    "en": {
+      "name": "Amaretto cake",
+      "description": "Cake flavoured with almond and amaretto."
+    },
+    "es": {
+      "name": "Pastel de amaretto",
+      "description": "Pastel con sabor a almendra y amaretto."
+    }
+  },
+  "166": {
+    "en": {
+      "name": "Ferrero Rocher cake",
+      "description": "Chocolate and Ferrero Rocher hazelnut cake."
+    },
+    "es": {
+      "name": "Pastel de Ferrero Rocher",
+      "description": "Pastel de chocolate y avellanas Ferrero Rocher."
+    }
+  },
+  "167": {
+    "en": {
+      "name": "Red velvet cake",
+      "description": "Cocoa cake with creamy frosting."
+    },
+    "es": {
+      "name": "Pastel red velvet",
+      "description": "Pastel de cacao con cobertura cremosa."
+    }
+  },
+  "168": {
+    "en": {
+      "name": "Strawberry cheesecake",
+      "description": "Cheesecake with strawberries."
+    },
+    "es": {
+      "name": "Pastel de queso con fresas",
+      "description": "Pastel de queso con fresas."
+    }
+  },
+  "169": {
+    "en": {
+      "name": "Amaretto cheesecake",
+      "description": "Cheesecake flavoured with almond and amaretto."
+    },
+    "es": {
+      "name": "Pastel de queso con amaretto",
+      "description": "Pastel de queso con sabor a almendra y amaretto."
+    }
+  },
+  "170": {
+    "en": {
+      "name": "Pistachio cheesecake",
+      "description": "Pistachio cheesecake."
+    },
+    "es": {
+      "name": "Pastel de queso con pistacho",
+      "description": "Pastel de queso con pistacho."
+    }
+  },
+  "171": {
+    "en": {
+      "name": "Crepe",
+      "description": "Golden crepe made to order."
+    },
+    "es": {
+      "name": "Crepa",
+      "description": "Crepa dorada preparada al momento."
+    }
+  },
+  "172": {
+    "en": {
+      "name": "Waffle",
+      "description": "Golden, crispy waffle."
+    },
+    "es": {
+      "name": "Gofre",
+      "description": "Gofre dorado y crujiente."
+    }
+  },
+  "173": {
+    "en": {
+      "name": "Whole cake — your choice",
+      "description": "Whole cake to go: Skor, Oreo, lemon, carrot, Nutella, amaretto, Ferrero Rocher or red velvet."
+    },
+    "es": {
+      "name": "Pastel entero — a elegir",
+      "description": "Pastel entero para llevar: Skor, Oreo, limón, zanahoria, Nutella, amaretto, Ferrero Rocher o red velvet."
+    }
+  },
+  "174": {
+    "en": {
+      "name": "Whole cheesecake — your choice",
+      "description": "Whole cheesecake to go: strawberry, Oreo, amaretto or pistachio."
+    },
+    "es": {
+      "name": "Pastel de queso entero — a elegir",
+      "description": "Pastel de queso entero para llevar: fresa, Oreo, amaretto o pistacho."
+    }
+  },
+  "175": {
+    "en": {
+      "name": "Slush",
+      "description": "Fruit-flavoured crushed ice beverage, served cold."
+    },
+    "es": {
+      "name": "Granizado",
+      "description": "Bebida de hielo triturado con sabor a fruta, servida fría."
+    }
+  },
+  "176": {
+    "en": {
+      "name": "Root Beer",
+      "description": "Root beer served cold."
+    },
+    "es": {
+      "name": "Root Beer",
+      "description": "Refresco de raíz servido frío."
+    }
+  },
+  "177": {
+    "en": {
+      "name": "7UP",
+      "description": "Lemon-lime beverage served cold."
+    },
+    "es": {
+      "name": "7UP",
+      "description": "Refresco de limón y lima servido frío."
+    }
+  },
+  "178": {
+    "en": {
+      "name": "Orange Crush",
+      "description": "Orange beverage served cold."
+    },
+    "es": {
+      "name": "Orange Crush",
+      "description": "Refresco de naranja servido frío."
+    }
+  },
+  "179": {
+    "en": {
+      "name": "Cream Soda",
+      "description": "Vanilla-flavoured beverage served cold."
+    },
+    "es": {
+      "name": "Cream Soda",
+      "description": "Refresco con sabor a vainilla servido frío."
+    }
+  },
+  "180": {
+    "en": {
+      "name": "Ginger Ale",
+      "description": "Ginger beverage served cold."
+    },
+    "es": {
+      "name": "Ginger Ale",
+      "description": "Refresco de jengibre servido frío."
+    }
+  },
+  "181": {
+    "en": {
+      "name": "Coca-Cola / Coke",
+      "description": "Cola beverage served cold."
+    },
+    "es": {
+      "name": "Coca-Cola / Coke",
+      "description": "Refresco de cola servido frío."
+    }
+  },
+  "182": {
+    "en": {
+      "name": "Bottled water",
+      "description": "Bottled water served cold."
+    },
+    "es": {
+      "name": "Botella de agua",
+      "description": "Agua embotellada servida fría."
+    }
+  },
+  "183": {
+    "en": {
+      "name": "Pepsi",
+      "description": "Cola beverage served cold."
+    },
+    "es": {
+      "name": "Pepsi",
+      "description": "Refresco de cola servido frío."
+    }
+  },
+  "184": {
+    "en": {
+      "name": "Diet Pepsi",
+      "description": "Diet cola beverage served cold."
+    },
+    "es": {
+      "name": "Diet Pepsi",
+      "description": "Refresco de cola dietético servido frío."
+    }
+  },
+  "185": {
+    "en": {
+      "name": "Chicken drumstick (1)",
+      "description": "One golden, crispy fried chicken drumstick as an extra."
+    },
+    "es": {
+      "name": "Muslo inferior de pollo (1)",
+      "description": "Un muslo inferior de pollo frito, dorado y crujiente, como extra."
+    }
+  },
+  "186": {
+    "en": {
+      "name": "Chicken wing (1)",
+      "description": "One golden, crispy fried chicken wing as an extra."
+    },
+    "es": {
+      "name": "Alita de pollo (1)",
+      "description": "Una alita de pollo frita, dorada y crujiente, como extra."
+    }
+  },
+  "187": {
+    "en": {
+      "name": "Coleslaw",
+      "description": "Shredded cabbage with creamy dressing, served as a side for fried chicken."
+    },
+    "es": {
+      "name": "Ensalada de col",
+      "description": "Col rallada con aderezo cremoso, como acompañamiento del pollo frito."
+    }
+  },
+  "188": {
+    "en": {
+      "name": "Feta cheese (2 portions)",
+      "description": "Crumbled feta cheese as an extra for salads and plates."
+    },
+    "es": {
+      "name": "Queso feta (2 porciones)",
+      "description": "Queso feta desmenuzado como extra para ensaladas y platos."
+    }
+  },
+  "189": {
+    "en": {
+      "name": "Extra sauce",
+      "description": "One extra portion of sauce of your choice for fried chicken, wings or nuggets."
+    },
+    "es": {
+      "name": "Salsa extra",
+      "description": "Una porción adicional de salsa a elegir para pollo frito, alitas o nuggets."
+    }
+  },
+  "190": {
+    "en": {
+      "name": "Extra salad topping",
+      "description": "Extra protein for a salad: steak, chicken, shawarma, shish taouk or gyros."
+    },
+    "es": {
+      "name": "Ingrediente extra para ensaladas",
+      "description": "Proteína adicional para ensalada: bistec, pollo, shawarma, shish taouk o gyros."
+    }
+  },
+  "191": {
+    "en": {
+      "name": "Extra sauce — burgers",
+      "description": "Extra sauce for burgers and hot dogs: BBQ, hot, sweet and sour, honey mustard or garlic and honey."
+    },
+    "es": {
+      "name": "Salsa extra — hamburguesas",
+      "description": "Salsa adicional para hamburguesas y perritos calientes: BBQ, picante, agridulce, mostaza con miel o ajo con miel."
+    }
+  },
+  "192": {
+    "en": {
+      "name": "Extra pizza cheese",
+      "description": "Extra cheese according to pizza size: 8, 10, 12 or 14 inches."
+    },
+    "es": {
+      "name": "Queso extra para pizza",
+      "description": "Queso adicional según el tamaño de la pizza: 8, 10, 12 o 14 pulgadas."
+    }
+  },
+  "193": {
+    "en": {
+      "name": "Extra pizza topping",
+      "description": "Extra topping according to pizza size: tomatoes, green peppers, green olives, black olives, red peppers, onions or mushrooms."
+    },
+    "es": {
+      "name": "Ingrediente extra para pizza",
+      "description": "Ingrediente adicional según el tamaño de la pizza: tomates, pimientos verdes, aceitunas verdes, aceitunas negras, pimientos rojos, cebollas o champiñones."
+    }
+  },
+  "194": {
+    "en": {
+      "name": "Extra pizza meat",
+      "description": "Extra meat according to pizza size: taco meat, gyros, bacon, Philly steak, chicken, pepperoni, shawarma or shish taouk."
+    },
+    "es": {
+      "name": "Carne extra para pizza",
+      "description": "Carne adicional según el tamaño de la pizza: carne para tacos, gyros, tocino, bistec estilo Filadelfia, pollo, pepperoni, shawarma o shish taouk."
+    }
+  },
+  "195": {
+    "en": {
+      "name": "Substitution — small poutine",
+      "description": "Replace a meal side with a small poutine."
+    },
+    "es": {
+      "name": "Sustitución — poutine pequeña",
+      "description": "Sustituye el acompañamiento de una comida por una poutine pequeña."
+    }
+  },
+  "196": {
+    "en": {
+      "name": "Chef's Choice Bowl — regular salad",
+      "description": "Fries, rice, regular salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada clásica",
+      "description": "Papas fritas, arroz, ensalada clásica, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
+  },
+  "197": {
+    "en": {
+      "name": "Chef's Choice Bowl — Caesar salad",
+      "description": "Fries, rice, Caesar salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada César",
+      "description": "Papas fritas, arroz, ensalada César, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
+  },
+  "198": {
+    "en": {
+      "name": "Chef's Choice Bowl — Greek salad",
+      "description": "Fries, rice, Greek salad, pita bread with salad dressing and the chef's choice of meat."
+    },
+    "es": {
+      "name": "Bol a elección del chef — ensalada griega",
+      "description": "Papas fritas, arroz, ensalada griega, pan pita con aderezo para ensalada y carne a elección del chef."
+    }
+  }
+}
