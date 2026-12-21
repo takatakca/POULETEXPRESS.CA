@@ -1,0 +1,30 @@
+name: Dependency lock proof
+on:
+  push:
+    paths: ['package.json', 'package-lock.json', '.github/workflows/dependencies.yml']
+permissions:
+  contents: write
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --package-lock-only --ignore-scripts
+      - run: npm ci --ignore-scripts
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm test
+      - name: Commit validated lockfile
+        if: github.event_name == 'push' && github.ref == 'refs/heads/taktak/storefront-i18n-20261208'
+        run: |
+          git add package-lock.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'build: import audited npm lockfile'
+            git push origin HEAD:refs/heads/taktak/storefront-i18n-20261208
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-lockfile
+          path: package-lock.json
