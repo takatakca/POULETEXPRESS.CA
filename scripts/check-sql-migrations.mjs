@@ -1,5 +1,5 @@
 /**
- * Fast dependency-free structural preflight for the PPP PostgreSQL migrations.
+ * Fast dependency-free structural preflight for the Poulet Express PostgreSQL migrations.
  * This is not a SQL parser: the disposable PostgreSQL CI service is still the
  * only authoritative syntax/permission check. This detects truncated/doubled
  * migration files before a psql run (incident: malformed 0002 on 2026-10-16).
@@ -52,6 +52,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     for (const error of errors) console.error(error);
     process.exitCode = 1;
   } else {
-    console.log("PPPMTL SQL migration structural preflight passed.");
+    console.log("Poulet Express SQL migration structural preflight passed.");
   }
 }

@@ -2,7 +2,8 @@ name: PPPMTL CI
 
 on:
   push:
-    branches: [main]
+    # Validate the clone head even while conflicts prevent pull_request runs.
+    branches: [main, clone-pppmtl-2026-12-14]
   pull_request:
     branches: [main]
   workflow_dispatch:

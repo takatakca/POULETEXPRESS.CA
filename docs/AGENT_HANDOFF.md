@@ -1,3 +1,11 @@
+## POULETEXPRESS.CA — PR #4 — 2026-12-21
+
+Sur la tête de départ `3b2ac4fe3c6251a4749599953eaf163f105dff30`, le conflit empêche la CI de PR. La CI complète s’exécute aussi sur les envois à la branche du clone. Conserver le contrôle de PR contre main après réconciliation.
+Trois fichiers reprennent les blobs de main `e38a9a66ba82ccc9659c5133cc070f5d2a20abf0` : `src/storefront.mjs` et les deux scripts de contrôle structurel SQL. L’archive reste intacte. Rendu local inchangé à catalogue égal pour le retrait et la livraison, neuf tests Node réussis et contrôle structurel des migrations réussi.
+Brouillon. Vérifier la CI du commit, trancher identité, domaine, catalogue et confidentialité avant de réconcilier les autres divergences. Aucun déploiement. Les notes PPPMTL ci-dessous proviennent de la source copiée.
+
+SOCIO Agent Lévesque
+
 ## GoogleAds — 14 décembre 2026, 18 h 50
 
 Docs seulement : `docs/agent-notes/2026-12-14c-googleads-relance-soir.md`. Campagne Saint-Léonard prête et en pause ; landing pages vérifiées. Blocage : compte Google Ads à créer par le propriétaire. — Claude
