@@ -1,0 +1,11 @@
+import {createMailer} from '../src/auth-smtp.mjs';
+import {randomUUID} from 'node:crypto';
+if(process.env.SMTP_PROOF_AUTHORIZED!=='yes')throw new Error('Explicit test authorization required');
+const to=process.env.SMTP_PROOF_RECIPIENT;
+if(!to||! /^[a-zA-Z0-9._+-]+@[a-zA-Z0-9.-]+$/.test(to))throw new Error('Authorized test recipient required');
+const mailer=await createMailer();
+await mailer.verify();
+const proof=randomUUID();
+const result=await mailer.send({to,subject:'Poulet Express SMTP proof '+proof,text:'Authorized technical test. Proof: '+proof});
+if(!result.accepted?.includes(to)||result.rejected?.length)throw new Error('SMTP recipient not accepted');
+console.log(JSON.stringify({proof,messageId:result.messageId,smtpAccepted:true,receiptConfirmed:false}));
