@@ -1,0 +1,6 @@
+# Politique de confidentialité — brouillon non publié
+Responsable désigné à confirmer avant publication : Pierre Lévesque, Quadro Holdings Ltée, pouletmtl@gmail.com.
+FR : L'inscription est destinée à créer et vérifier un compte. Aucun consentement marketing n'est présumé. Les demandes d'accès, rectification, suppression et retrait peuvent être adressées au responsable. Les durées de conservation, fournisseurs, transferts hors Québec et procédures d'identification doivent être validés avant collecte.
+EN: Registration is intended to create and verify an account. Marketing consent is not assumed. Access, correction, deletion and withdrawal requests may be addressed to the privacy officer. Retention periods, processors, transfers outside Quebec and identity verification procedures must be confirmed before collection.
+ES: El registro permite crear y verificar una cuenta. No se presume el consentimiento comercial. Las solicitudes de acceso, rectificación, eliminación y retirada pueden dirigirse al responsable. Los plazos de conservación, proveedores, transferencias fuera de Quebec y procedimientos de identificación deben confirmarse antes de recopilar datos.
+Aucune collecte activée. Ce brouillon ne certifie pas la conformité Loi 25.
