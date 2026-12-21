@@ -9,4 +9,11 @@ Détails : `docs/CLONE-72-2026-12-14.md`, `BRAND.md`.
 
 Canonique : (450) 999-4999, livraison 5,00 $.
 
+## Références de la branche principale à préserver lors de l’intégration
+
+- [Architecture du site](https://github.com/takatakca/POULETEXPRESS.CA/blob/e38a9a66ba82ccc9659c5133cc070f5d2a20abf0/docs/CLONE-PPP-POULET-EXPRESS.md)
+- [Blocages propriétaire et publication](https://github.com/takatakca/POULETEXPRESS.CA/blob/e38a9a66ba82ccc9659c5133cc070f5d2a20abf0/docs/BLOCAGES-MATT.md)
+
+Ces références sont épinglées au commit de main : elles ne signifient pas que le moteur catalogue historique ou les commandes de cette version ont été intégrés au clone. Ne pas publier avant réconciliation et validation des gates.
+
 — Taktak
