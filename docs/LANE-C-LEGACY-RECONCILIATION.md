@@ -1,0 +1,2 @@
+Current TanStack application remains active and unchanged. The legacy storefront is preserved under reference/legacy-pouletexpress with its own manifest, lockfile and tests. Nested workflows are archival, not active. Do not deploy the legacy app or run its migrations against production. Functional integration, isolated CI and privacy/release certification remain required before marking ready.
+Signed: ChatGPT / TAKATAK lane C.
