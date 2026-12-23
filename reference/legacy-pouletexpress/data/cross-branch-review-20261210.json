@@ -1,0 +1,72 @@
+{
+  "status": "review_only",
+  "sources": {
+    "pr2": "6d038dbf79577857d3cd059848a493742bc8e69c",
+    "pr3": "a08cb57c03e23a5f7cb0ffe3979af3f0da8fdc78",
+    "catalogueBlob": "175439385e8ce03ec38dedb8ae3869ebc6bbf90c",
+    "foodhub": "7aaee938f88cbe80bec84d81681bc35288ff971f"
+  },
+  "identity": {
+    "authority": "FoodHub/TAKATAK",
+    "tenant": null,
+    "defaultTenants": [
+      "pppmtl",
+      "on2go"
+    ],
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "localAccountsApproved": false
+  },
+  "payments": {
+    "provider": null,
+    "merchantConfirmed": false,
+    "foodhubStrictPricing": true
+  },
+  "delivery": {
+    "approved": false,
+    "location": "NDG",
+    "feeCents": 500,
+    "postalPrefixes": [
+      "H3X",
+      "H4A",
+      "H4B",
+      "H4V",
+      "H4W",
+      "H4X",
+      "H3W",
+      "H3S",
+      "H3T",
+      "H3Y",
+      "H3Z",
+      "H4C"
+    ]
+  },
+  "cloverSnapshot": {
+    "generatedAt": "2026-10-29T10:43:18.540Z",
+    "itemCount": 178,
+    "groupCount": 226,
+    "extra195": {
+      "candidate": "0R7QXJAEN3YBE",
+      "present": false,
+      "parentsVerified": false
+    },
+    "samples": [
+      {
+        "catalogueId": 1,
+        "cloverId": "PQTJ2AABECNZG",
+        "priceCents": 1399
+      },
+      {
+        "catalogueId": 5,
+        "cloverId": "1Z3Q6Z3XD36J8",
+        "priceCents": 1499
+      }
+    ]
+  },
+  "tax": {
+    "approvedItems": 0
+  },
+  "activationAllowed": false
+}

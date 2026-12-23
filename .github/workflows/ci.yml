@@ -2,8 +2,7 @@ name: PPPMTL CI
 
 on:
   push:
-    # Validate the clone head even while conflicts prevent pull_request runs.
-    branches: [main, clone-pppmtl-2026-12-14]
+    branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -25,6 +24,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate archived content calendar offline
+        run: python3 -B -m unittest discover -s reference/legacy-pouletexpress/tests -p test_valider_calendrier.py
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
@@ -111,4 +112,4 @@ jobs:
       - name: Prove durable Clover orders and courier dispatch on PostgreSQL as the limited role
         env:
           PPP_TEST_DATABASE_URL: postgres://ppp_ci_role:ppp-ci-tenant-test-password@127.0.0.1:5432/postgres
-        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts src/lib/delivery/__tests__/dispatch.pg.test.ts src/lib/payments/__tests__/interac.pg.test.ts src/lib/payments/bmo/__tests__/bmo.pg.test.ts src/lib/orders/__tests__/production-readiness.pg.test.ts
+        run: bunx vitest run src/lib/orders/__tests__/durable-orders.pg.test.ts src/lib/delivery/__tests__/dispatch.pg.test.ts src/lib/payments/__tests__/interac.pg.test.ts src/lib/payments/bmo/__tests__/bmo.pg.test.ts

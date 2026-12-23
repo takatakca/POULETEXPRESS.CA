@@ -11,3 +11,6 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/catalogue.test.mjs
+      - name: Run archived storefront unit tests in isolation
+        working-directory: reference/legacy-pouletexpress
+        run: env -i PATH="$PATH" LANG=C.UTF-8 TZ=UTC node --test tests/*.test.mjs

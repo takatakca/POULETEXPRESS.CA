@@ -14,6 +14,9 @@ Canonique : (450) 999-4999, livraison 5,00 $.
 - [Architecture du site](https://github.com/takatakca/POULETEXPRESS.CA/blob/e38a9a66ba82ccc9659c5133cc070f5d2a20abf0/docs/CLONE-PPP-POULET-EXPRESS.md)
 - [Blocages propriétaire et publication](https://github.com/takatakca/POULETEXPRESS.CA/blob/e38a9a66ba82ccc9659c5133cc070f5d2a20abf0/docs/BLOCAGES-MATT.md)
 
-Ces références sont épinglées au commit de main : elles ne signifient pas que le moteur catalogue historique ou les commandes de cette version ont été intégrés au clone. Ne pas publier avant réconciliation et validation des gates.
+- État vérifié, conflits et blocages : [docs/ETAT-VERIFIE-2026-12-05.md](docs/ETAT-VERIFIE-2026-12-05.md)
+- Calendrier de contenu janvier 2027 : [contenu/2027-01-calendrier.md](contenu/2027-01-calendrier.md) — validation : `python3 -I scripts/valider_calendrier.py contenu/2027-01-calendrier.md`
+- Site web (clone rebrandé de pppmtl.com, TanStack Start) : [docs/CLONE-PPP-POULET-EXPRESS.md](docs/CLONE-PPP-POULET-EXPRESS.md) · blocages à jour : [docs/BLOCAGES-MATT.md](docs/BLOCAGES-MATT.md)
+- Moteur de catalogue v3 (Node, `src/catalogue.mjs`, `data/catalogue-v3.json`) : voir les relevés `docs/RELEVE-*.md`.
 
-— Taktak
+Commandes du site : `bun install` · `npx vitest run` · `npx tsc --noEmit` · `NITRO_PRESET=node-server npx vite build`. — Taktak
