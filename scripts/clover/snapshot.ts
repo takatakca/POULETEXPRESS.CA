@@ -6,7 +6,7 @@
  *   From a Clover export kept OUTSIDE this repository (clover-items.json + clover-modifiers.json, prices in $):
  *     npm run clover:snapshot -- --export <clover-items.json> <clover-modifiers.json>
  *   From the deployed site's live menu, no Clover token needed (the menu checkout prices with):
- *     npm run clover:snapshot -- --url https://pppmtl.com/api/public/clover-menu
+ *     npm run clover:snapshot -- --url https://pouletexpress.ca/api/public/clover-menu
  *     A mapped item Clover no longer sells is kept, unavailable, so its site slot shows as sold out until it is
  *     remapped in src/config/clover-item-map.ts.
  *

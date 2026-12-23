@@ -5,7 +5,7 @@ import { usePPP } from "@/context/ppp-store";
  * Presentation-only greeting banner for lifecycle moments. Nothing here decides
  * when a moment happens — a caller passes the moment once a real signal exists
  * (signup completed, first order placed, returning member). Never rendered on
- * speculation, so PPP never congratulates a customer for something they
+ * speculation, so Poulet Express never congratulates a customer for something they
  * haven't done.
  */
 export type CustomerMoment = "welcome" | "firstOrder" | "returning";

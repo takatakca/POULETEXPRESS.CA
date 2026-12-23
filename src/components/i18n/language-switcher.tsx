@@ -6,7 +6,7 @@ type Variant = "compact" | "menu" | "popup";
 
 /**
  * The single EN / FR / ES control. Changing language only writes the language
- * field of the PPP session — cart, store, mode and searches are untouched.
+ * field of the Poulet Express session — cart, store, mode and searches are untouched.
  */
 export function LanguageSwitcher({
   variant = "compact",

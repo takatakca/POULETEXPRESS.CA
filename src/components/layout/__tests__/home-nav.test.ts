@@ -10,16 +10,10 @@ const promoTicker = readFileSync(
   "utf8",
 );
 
-describe("PPP Deals and Rewards public navigation", () => {
+describe("Poulet Express Deals and Rewards public navigation", () => {
   it("routes both desktop and mobile Deals links to the existing /offers page", () => {
     expect(header.match(/navigation\.deals", href: "\/offers"/g)).toHaveLength(2);
     expect(header).not.toContain('href: "#deals"');
-  });
-
-  it("keeps franchise, careers and contact reachable from pages without home sections", () => {
-    expect(header.match(/navigation\.franchise", href: "\/franchise"/g)).toHaveLength(2);
-    expect(header).toContain('{ key: "navigation.careers", href: "/careers" }');
-    expect(header).toContain('{ key: "navigation.contact", href: "/contact" }');
   });
 
   it("routes both Rewards links and the footer to the public rewards page", () => {

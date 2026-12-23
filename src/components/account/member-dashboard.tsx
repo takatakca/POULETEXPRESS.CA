@@ -1,5 +1,4 @@
-import { useOrderHistory } from "@/components/order/use-order-history";
-import { OrderLoadState } from "@/components/order/order-load-state";
+import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Clock, Gift, Heart, LogOut, MapPin, Star, Trash2 } from "lucide-react";
 import { LocationPreference } from "@/components/account/location-preference";
@@ -8,7 +7,7 @@ import { usePPP } from "@/context/ppp-store";
 import { useCustomerSession } from "@/lib/customer/session";
 import { pppBusiness } from "@/config/business";
 import type { RestaurantCustomer } from "@/lib/customer/types";
-import type { OrderView } from "@/lib/orders/orders.functions";
+import { listMyOrders, type OrderView } from "@/lib/orders/orders.functions";
 import { menuRepository } from "@/lib/menu-repository";
 import { localizedName } from "@/lib/search";
 
@@ -17,7 +16,21 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
     usePPP();
   const { signOut } = useCustomerSession();
   const name = customer.preferredName ?? customer.firstName ?? customer.username ?? "";
-  const { orders, retry } = useOrderHistory(customer.id ?? null, customer.phone ?? null);
+  const [orders, setOrders] = useState<OrderView[] | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    listMyOrders({ data: { customerId: customer.id ?? null, phone: customer.phone ?? null } })
+      .then((result) => {
+        if (alive) setOrders(result.orders);
+      })
+      .catch(() => {
+        if (alive) setOrders([]);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [customer.id, customer.phone]);
 
   const favouriteItems = favourites
     .map((id) => menuRepository.getItem(id))
@@ -38,16 +51,16 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
     <>
       <section className="border border-border bg-primary p-6 sm:p-10">
         <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-primary-foreground/80">
-          PPP {pppBusiness.shortLocationName}
+          Poulet Express {pppBusiness.shortLocationName}
         </p>
         <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] text-primary-foreground sm:text-7xl">
           {t("Hey", "Salut", "Hola")} {name}
         </h1>
         <p className="mt-3 max-w-xl text-sm text-primary-foreground/90">
           {t(
-            "Everything PPP knows about how you like to order, in one place.",
-            "Tout ce que PPP sait de vos habitudes de commande, au même endroit.",
-            "Todo lo que PPP sabe sobre cómo te gusta pedir, en un solo lugar.",
+            "Everything Poulet Express knows about how you like to order, in one place.",
+            "Tout ce que Poulet Express sait de vos habitudes de commande, au même endroit.",
+            "Todo lo que Poulet Express sabe sobre cómo te gusta pedir, en un solo lugar.",
           )}
         </p>
         <div className="mt-5 flex flex-wrap gap-2">
@@ -70,7 +83,7 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
 
       <section className="mt-2 border border-border bg-card p-5">
         <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-          {t("PPP Rewards", "Points PPP", "Recompensas PPP")}
+          {t("Poulet Express Rewards", "Points Poulet Express", "Recompensas Poulet Express")}
         </p>
         <h2 className="mt-1 font-display text-3xl uppercase leading-none">
           {t("Your rewards progress", "Votre progression", "Tu progreso de recompensas")}
@@ -79,9 +92,9 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
           <Star className="h-8 w-8 shrink-0 text-muted-foreground" />
           <p className="text-sm text-muted-foreground">
             {t(
-              "No points yet. Order directly from PPP to start earning.",
-              "Aucun point pour l'instant. Commandez directement chez PPP pour en gagner.",
-              "Aún no hay puntos. Pide directamente en PPP para empezar a acumular.",
+              "No points yet. Order directly from Poulet Express to start earning.",
+              "Aucun point pour l'instant. Commandez directement chez Poulet Express pour en gagner.",
+              "Aún no hay puntos. Pide directamente en Poulet Express para empezar a acumular.",
             )}
           </p>
         </div>
@@ -94,9 +107,7 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
             <Clock className="h-5 w-5 text-primary" />
             <h2 className="font-display text-2xl uppercase leading-none">{tr("account.orders")}</h2>
           </div>
-          {orders === undefined || orders === "error" ? (
-            <OrderLoadState failed={orders === "error"} retry={retry} />
-          ) : orders.length > 0 ? (
+          {orders && orders.length > 0 ? (
             <ul className="mt-3 space-y-2">
               {orders.slice(0, 4).map((order) => (
                 <li
@@ -264,8 +275,8 @@ export function MemberDashboard({ customer }: { customer: RestaurantCustomer }) 
             <dd className="mt-1 font-display text-2xl uppercase">{name}</dd>
             <p className="mt-1 text-[0.7rem] text-muted-foreground">
               {t(
-                "Set once. Contact PPP Help to change it.",
-                "Défini une seule fois. Contactez l'aide PPP pour le modifier.",
+                "Set once. Contact Poulet Express Help to change it.",
+                "Défini une seule fois. Contactez l'aide Poulet Express pour le modifier.",
               )}
             </p>
           </div>

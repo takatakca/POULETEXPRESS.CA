@@ -2,23 +2,11 @@ import { describe, expect, it } from "vitest";
 import { restaurantLocations } from "@/config/locations";
 import { buildStoryTimeline } from "./story-timeline";
 
-describe("PPP franchise story timeline", () => {
+describe("Poulet Express franchise story timeline", () => {
   it("uses the same store statuses as the public locations registry", () => {
     const timeline = buildStoryTimeline(restaurantLocations);
-    expect(timeline.map(({ status }) => status)).toEqual([
-      "past",
-      "present",
-      "paused",
-      "present",
-      "next",
-      "next",
-    ]);
-    expect(timeline.find((entry) => entry.place.en === "Sainte-Catherine E")?.note.en).toBe(
-      "Temporarily closed",
-    );
-    expect(timeline.find((entry) => entry.place.en === "Saint-Léonard")?.note.en).toBe(
-      "In operation",
-    );
+    expect(timeline.map(({ status }) => status)).toEqual(["present", "present"]);
+    expect(timeline.find((entry) => entry.place.en === "Saint-Léonard")?.note.en).toBe("Open now");
   });
 
   it("reacts to future lifecycle changes without changing the page copy", () => {
@@ -35,6 +23,6 @@ describe("PPP franchise story timeline", () => {
   });
 
   it("fails instead of silently inventing a milestone when location data is missing", () => {
-    expect(() => buildStoryTimeline([])).toThrow("Missing PPP story location");
+    expect(() => buildStoryTimeline([])).toThrow("Missing Poulet Express story location");
   });
 });

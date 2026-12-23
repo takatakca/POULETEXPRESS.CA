@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Bike, MapPin, Mic, Search, ShoppingBag, Star } from "lucide-react";
-import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
-import { canOrder } from "@/config/locations";
+import { usePPP, useSelectedLocation } from "@/context/ppp-store";
 import { menuRepository } from "@/lib/menu-repository";
 import { getDiscountedItems } from "@/lib/promotions";
 import { localizedName } from "@/lib/search";
@@ -12,19 +11,15 @@ import { pppBusiness } from "@/config/business";
 import { usePointerDepth } from "@/components/motion/reveal";
 
 const cravings = [
-  { en: "Poutine", fr: "Poutine", es: "Poutine" },
-  { en: "Chicken", fr: "Poulet", es: "Pollo" },
-  { en: "Pizza", fr: "Pizza", es: "Pizza" },
-  { en: "Shawarma", fr: "Shawarma", es: "Shawarma" },
-  { en: "Burger", fr: "Burger", es: "Hamburguesa" },
-  { en: "Combos", fr: "Combos", es: "Combos" },
+  { en: "Poutine", fr: "Poutine" },
+  { en: "Chicken", fr: "Poulet" },
+  { en: "Burger", fr: "Burger" },
+  { en: "Combos", fr: "Combos" },
 ];
 
 export function Hero() {
-  const { lang, mode, setMode, openSearch, openLocationSheet, openOrderSheet, locationId, t } =
-    usePPP();
-  const selectedRestaurant = useSelectedRestaurantLocation();
-  const directOrderAvailable = canOrder(selectedRestaurant);
+  const { lang, mode, setMode, openSearch, openLocationSheet, locationId, t } = usePPP();
+  const location = useSelectedLocation();
   const { containerRef, layer } = usePointerDepth(14);
   const showcase = menuRepository.getPopularItems(locationId, 3);
   const topDeal = getDiscountedItems(locationId, 1)[0];
@@ -66,10 +61,10 @@ export function Hero() {
             </p>
             <h1 className="mt-1.5 font-display text-[2.9rem] uppercase leading-[0.8] sm:text-8xl lg:text-[7rem]">
               <span className="line-rise block" style={{ animationDelay: "60ms" }}>
-                {t("Craving", "Envie de", "¿Se te antoja")}
+                {t("Craving", "Envie de")}
               </span>
               <span className="line-rise block" style={{ animationDelay: "170ms" }}>
-                <span className="text-flame">{t("PPP?", "PPP?")}</span>
+                <span className="text-flame">{t("Poulet Express?", "Poulet Express?")}</span>
               </span>
             </h1>
             <p
@@ -77,73 +72,42 @@ export function Hero() {
               style={{ animationDelay: "280ms" }}
             >
               {t(
-                `Chicken · pizza · poutine, from our NDG kitchen — ${itemCount} items, pickup or delivery.`,
-                `Poulet · pizza · poutine, de notre cuisine NDG — ${itemCount} articles, cueillette ou livraison.`,
-                `Pollo, pizza y poutine de nuestra cocina en NDG. Elige entre ${itemCount} artículos para recoger o recibir a domicilio.`,
+                `Wings · chicken · poutine, from our NDG kitchen — ${itemCount} items, pickup or delivery.`,
+                `Ailes · poulet · poutine, de notre cuisine NDG — ${itemCount} articles, cueillette ou livraison.`,
               )}
             </p>
 
             {/* Mobile campaign strip — real product, real price, no wasted height */}
-            {topDeal &&
-              (directOrderAvailable ? (
-                <Link
-                  to="/order"
-                  search={orderSearch({ item: topDeal.item.id })}
-                  className="press-tap food-motion zoom-reveal mt-3 flex items-stretch gap-3 border border-primary/60 bg-card lg:hidden"
-                >
-                  <MenuItemImage
-                    src={topDeal.item.image}
-                    alt={localizedName(topDeal.item, lang)}
-                    size="compact"
-                    priority
-                  />
-                  <span className="min-w-0 flex-1 py-2 pr-3">
-                    <span className="sale-pop inline-block origin-left bg-primary px-1.5 py-0.5 text-[0.55rem] font-bold uppercase tracking-widest text-primary-foreground">
-                      −{topDeal.percent}% {t("off", "de rabais", "de descuento")}
+            {topDeal && (
+              <Link
+                to="/order"
+                search={orderSearch({ item: topDeal.item.id })}
+                className="press-tap food-motion zoom-reveal mt-3 flex items-stretch gap-3 border border-primary/60 bg-card lg:hidden"
+              >
+                <MenuItemImage
+                  src={topDeal.item.image}
+                  alt={localizedName(topDeal.item, lang)}
+                  size="compact"
+                  priority
+                />
+                <span className="min-w-0 flex-1 py-2 pr-3">
+                  <span className="sale-pop inline-block origin-left bg-primary px-1.5 py-0.5 text-[0.55rem] font-bold uppercase tracking-widest text-primary-foreground">
+                    −{topDeal.percent}% {t("off", "de rabais")}
+                  </span>
+                  <span className="mt-1 line-clamp-1 block font-display text-lg uppercase leading-tight">
+                    {localizedName(topDeal.item, lang)}
+                  </span>
+                  <span className="mt-0.5 flex items-baseline gap-2">
+                    <span className="price-in font-display text-2xl leading-none text-flame">
+                      ${(topDeal.item.price as number).toFixed(2)}
                     </span>
-                    <span className="mt-1 line-clamp-1 block font-display text-lg uppercase leading-tight">
-                      {localizedName(topDeal.item, lang)}
-                    </span>
-                    <span className="mt-0.5 flex items-baseline gap-2">
-                      <span className="price-in font-display text-2xl leading-none text-flame">
-                        ${(topDeal.item.price as number).toFixed(2)}
-                      </span>
-                      <span className="text-xs text-muted-foreground line-through">
-                        ${(topDeal.item.compareAtPrice as number).toFixed(2)}
-                      </span>
+                    <span className="text-xs text-muted-foreground line-through">
+                      ${(topDeal.item.compareAtPrice as number).toFixed(2)}
                     </span>
                   </span>
-                </Link>
-              ) : (
-                <button
-                  type="button"
-                  onClick={openOrderSheet}
-                  className="press-tap food-motion zoom-reveal mt-3 flex w-full items-stretch gap-3 border border-primary/60 bg-card text-left lg:hidden"
-                >
-                  <MenuItemImage
-                    src={topDeal.item.image}
-                    alt={localizedName(topDeal.item, lang)}
-                    size="compact"
-                    priority
-                  />
-                  <span className="min-w-0 flex-1 py-2 pr-3">
-                    <span className="sale-pop inline-block origin-left bg-primary px-1.5 py-0.5 text-[0.55rem] font-bold uppercase tracking-widest text-primary-foreground">
-                      −{topDeal.percent}% {t("off", "de rabais", "de descuento")}
-                    </span>
-                    <span className="mt-1 line-clamp-1 block font-display text-lg uppercase leading-tight">
-                      {localizedName(topDeal.item, lang)}
-                    </span>
-                    <span className="mt-0.5 flex items-baseline gap-2">
-                      <span className="price-in font-display text-2xl leading-none text-flame">
-                        ${(topDeal.item.price as number).toFixed(2)}
-                      </span>
-                      <span className="text-xs text-muted-foreground line-through">
-                        ${(topDeal.item.compareAtPrice as number).toFixed(2)}
-                      </span>
-                    </span>
-                  </span>
-                </button>
-              ))}
+                </span>
+              </Link>
+            )}
 
             {/* Order terminal — search, voice, mode and location on first screen */}
             <div
@@ -156,7 +120,6 @@ export function Hero() {
                     <button
                       key={m}
                       onClick={() => setMode(m)}
-                      aria-pressed={mode === m}
                       className={`press-tap inline-flex items-center justify-center gap-1.5 px-3 py-2 text-[0.62rem] font-bold uppercase tracking-widest transition-colors focus-ppp ${
                         mode === m ? "bg-primary text-primary-foreground" : "text-muted-foreground"
                       }`}
@@ -166,9 +129,7 @@ export function Hero() {
                       ) : (
                         <Bike className="h-3.5 w-3.5" />
                       )}
-                      {m === "pickup"
-                        ? t("Pickup", "Cueillette", "Recoger")
-                        : t("Delivery", "Livraison", "Entrega")}
+                      {m === "pickup" ? t("Pickup", "Cueillette") : t("Delivery", "Livraison")}
                     </button>
                   ))}
                 </div>
@@ -178,7 +139,7 @@ export function Hero() {
                 >
                   <MapPin className="h-3.5 w-3.5 shrink-0 text-primary" />
                   <span className="truncate text-[0.65rem] font-bold uppercase tracking-widest">
-                    {selectedRestaurant.neighborhood}
+                    {location?.name ?? t("Choose a location", "Choisir un emplacement")}
                   </span>
                 </button>
               </div>
@@ -192,7 +153,6 @@ export function Hero() {
                   {t(
                     "Search or say “poutine”, “taouk”…",
                     "Cherchez ou dites « poutine », « taouk »…",
-                    "Busca o di «poutine», «taouk»…",
                   )}
                 </span>
                 <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center bg-primary text-primary-foreground">
@@ -210,34 +170,20 @@ export function Hero() {
                     }}
                     className="shrink-0 border border-border px-3 py-1.5 text-[0.65rem] font-bold uppercase tracking-widest text-muted-foreground transition-colors hover:border-primary hover:text-foreground focus-ppp"
                   >
-                    {c[lang]}
+                    {lang === "fr" ? c.fr : c.en}
                   </button>
                 ))}
               </div>
 
-              {directOrderAvailable ? (
-                <Link
-                  to="/order"
-                  search={orderSearch()}
-                  className="cta-glow cta-motion press-tap mt-2 flex w-full items-center justify-center gap-2 bg-primary py-3 font-display text-xl uppercase leading-none text-primary-foreground focus-ppp lg:py-3.5 lg:text-2xl"
-                >
-                  {mode === "pickup"
-                    ? t("Start pickup order", "Commander en cueillette", "Pedir para recoger")
-                    : t("Start delivery order", "Commander en livraison", "Pedir a domicilio")}
-                </Link>
-              ) : (
-                <button
-                  type="button"
-                  onClick={openOrderSheet}
-                  className="cta-glow cta-motion press-tap mt-2 flex w-full items-center justify-center gap-2 bg-primary py-3 font-display text-xl uppercase leading-none text-primary-foreground focus-ppp lg:py-3.5 lg:text-2xl"
-                >
-                  {t(
-                    "View this location's options",
-                    "Voir les options de cette succursale",
-                    "Ver las opciones de esta sucursal",
-                  )}
-                </button>
-              )}
+              <Link
+                to="/order"
+                search={orderSearch()}
+                className="cta-glow cta-motion press-tap mt-2 flex w-full items-center justify-center gap-2 bg-primary py-3 font-display text-xl uppercase leading-none text-primary-foreground focus-ppp lg:py-3.5 lg:text-2xl"
+              >
+                {mode === "pickup"
+                  ? t("Start pickup order", "Commander en cueillette")
+                  : t("Start delivery order", "Commander en livraison")}
+              </Link>
             </div>
           </div>
 

@@ -7,7 +7,7 @@ import { preferredNameError } from "@/lib/customer/validation";
 
 /**
  * Onboarding step between "authenticated" and "member": the customer chooses
- * what PPP calls them. Confirmed once, then locked — every receipt, greeting
+ * what Poulet Express calls them. Confirmed once, then locked — every receipt, greeting
  * and order uses the same name from then on.
  */
 export function PreferredNameStep() {
@@ -43,8 +43,8 @@ export function PreferredNameStep() {
       </h1>
       <p className="mt-2 text-sm text-muted-foreground">
         {t(
-          "This is the name on your PPP greetings, receipts and pickup orders.",
-          "C'est le nom utilisé pour vos accueils PPP, vos reçus et vos commandes à emporter.",
+          "This is the name on your Poulet Express greetings, receipts and pickup orders.",
+          "C'est le nom utilisé pour vos accueils Poulet Express, vos reçus et vos commandes à emporter.",
         )}
       </p>
 
@@ -57,8 +57,8 @@ export function PreferredNameStep() {
           <p className="mt-1 font-display text-4xl uppercase leading-none">{clean}</p>
           <p className="mt-3 text-[0.75rem] text-muted-foreground">
             {t(
-              "This name is set once. After you confirm it, PPP support has to change it for you.",
-              "Ce nom est défini une seule fois. Après confirmation, le soutien PPP doit le modifier pour vous.",
+              "This name is set once. After you confirm it, Poulet Express support has to change it for you.",
+              "Ce nom est défini une seule fois. Après confirmation, le soutien Poulet Express doit le modifier pour vous.",
             )}
           </p>
           <div className="mt-4 grid gap-2 sm:grid-cols-2">

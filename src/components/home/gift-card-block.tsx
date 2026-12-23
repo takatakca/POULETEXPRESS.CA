@@ -15,15 +15,15 @@ export function GiftCardBlock() {
       >
         <div>
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-            {t("PPP gift cards", "Cartes-cadeaux PPP")}
+            {t("Poulet Express gift cards", "Cartes-cadeaux Poulet Express")}
           </p>
           <h2 className="mt-1 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-            {t("Give PPP.", "Offrez PPP.")}
+            {t("Give Poulet Express.", "Offrez Poulet Express.")}
           </h2>
           <p className="mt-2 max-w-md text-sm text-muted-foreground">
             {t(
-              "Chicken, pizza and poutine on Somerled — the easiest gift in NDG.",
-              "Poulet, pizza et poutine sur Somerled — le cadeau le plus simple dans NDG.",
+              "Chicken wings, fried chicken and poutine on Somerled — the easiest gift in NDG.",
+              "Ailes, poulet frit et poutine sur Somerled — le cadeau le plus simple dans NDG.",
             )}
           </p>
           <span className="press-tap mt-4 inline-flex items-center gap-2 bg-primary px-5 py-3 font-display text-lg uppercase leading-none text-primary-foreground">
@@ -42,7 +42,7 @@ export function GiftCardBlock() {
                   {t("Gift card", "Carte-cadeau")}
                 </p>
                 <p className="text-[0.6rem] uppercase tracking-[0.3em] text-muted-foreground">
-                  PPP Pizzeria · NDG
+                  Poulet Express · NDG
                 </p>
               </div>
             </div>

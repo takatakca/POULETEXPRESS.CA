@@ -18,7 +18,7 @@ export function SignedOutHero({ accountsAvailable }: { accountsAvailable: boolea
       icon: Clock,
       title: t("One-tap reorder", "Recommander en une touche"),
       body: t(
-        "Your last PPP order, ready to send again.",
+        "Your last Poulet Express order, ready to send again.",
         "Votre dernière commande, prête à repartir.",
       ),
     },
@@ -47,22 +47,22 @@ export function SignedOutHero({ accountsAvailable }: { accountsAvailable: boolea
       <section className="relative overflow-hidden border border-border bg-primary p-6 sm:p-10">
         <div className="stagger">
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-primary-foreground/80">
-            PPP {pppBusiness.shortLocationName}
+            Poulet Express {pppBusiness.shortLocationName}
           </p>
           <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] text-primary-foreground sm:text-7xl">
-            {t("My PPP", "Mon PPP")}
+            {t("My Poulet Express", "Mon Poulet Express")}
           </h1>
           <p className="mt-3 font-display text-2xl uppercase leading-[0.95] text-primary-foreground/90 sm:text-3xl">
             {t("Your orders.", "Vos commandes.")}
             <br />
             {t("Your favourites.", "Vos favoris.")}
             <br />
-            {t("Your PPP experience.", "Votre expérience PPP.")}
+            {t("Your Poulet Express experience.", "Votre expérience Poulet Express.")}
           </p>
           <p className="mt-3 max-w-xl text-sm text-primary-foreground/90">
             {t(
-              "Order faster, find your favourites again, and keep your PPP details in one place — or order as a guest any time.",
-              "Commandez plus vite, retrouvez vos favoris et gardez vos infos PPP au même endroit — ou commandez sans compte quand vous voulez.",
+              "Order faster, find your favourites again, and keep your Poulet Express details in one place — or order as a guest any time.",
+              "Commandez plus vite, retrouvez vos favoris et gardez vos infos Poulet Express au même endroit — ou commandez sans compte quand vous voulez.",
             )}
           </p>
 
@@ -74,7 +74,7 @@ export function SignedOutHero({ accountsAvailable }: { accountsAvailable: boolea
                   to="/account/sign-up"
                   className="lift-btn press-tap bg-background py-3.5 text-center font-display text-xl uppercase leading-none focus-ppp"
                 >
-                  {t("Create my PPP account", "Créer mon compte PPP")}
+                  {t("Create my Poulet Express account", "Créer mon compte Poulet Express")}
                 </Link>
                 <Link
                   to="/account/sign-in"
@@ -87,8 +87,8 @@ export function SignedOutHero({ accountsAvailable }: { accountsAvailable: boolea
             ) : (
               <p className="border border-primary-foreground/40 px-4 py-3 text-sm text-primary-foreground/90">
                 {t(
-                  "PPP accounts open soon. Ordering, pickup and delivery all work right now without one.",
-                  "Les comptes PPP arrivent bientôt. La commande, la cueillette et la livraison fonctionnent déjà sans compte.",
+                  "Poulet Express accounts open soon. Ordering, pickup and delivery all work right now without one.",
+                  "Les comptes Poulet Express arrivent bientôt. La commande, la cueillette et la livraison fonctionnent déjà sans compte.",
                 )}
               </p>
             )}
@@ -130,7 +130,7 @@ export function SignedOutHero({ accountsAvailable }: { accountsAvailable: boolea
             "Les cartes-cadeaux ne nécessitent pas de compte — achetez-en une quand vous voulez.",
           )}{" "}
           <Link to="/gift-cards" className="text-accent underline focus-ppp">
-            {t("PPP gift cards", "Cartes-cadeaux PPP")}
+            {t("Poulet Express gift cards", "Cartes-cadeaux Poulet Express")}
           </Link>
         </p>
       </section>

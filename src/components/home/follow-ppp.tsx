@@ -5,7 +5,7 @@ import { trackSocialLink } from "@/lib/analytics";
 import { TikTokIcon, XIcon } from "@/components/brand/social-icons";
 import { Reveal } from "@/components/motion/reveal";
 
-export const pppSocials = [
+const allSocials = [
   {
     id: "instagram" as const,
     name: "Instagram",
@@ -22,6 +22,11 @@ export const pppSocials = [
   { id: "x" as const, name: "X", href: externalPresence.social.x, Icon: XIcon },
 ];
 
+/** Only the profiles that are confirmed (a null link is never rendered). */
+export const pppSocials = allSocials.filter(
+  (s): s is (typeof allSocials)[number] & { href: string } => typeof s.href === "string",
+);
+
 /** Compact social module — icons only, no third-party timeline embeds. */
 export function FollowPPP() {
   const { t } = usePPP();
@@ -32,10 +37,10 @@ export function FollowPPP() {
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-              {t("PPP after hours", "PPP après les heures")}
+              {t("Poulet Express after hours", "Poulet Express après les heures")}
             </p>
             <h2 className="mt-1 font-display text-5xl uppercase leading-[0.85] sm:text-6xl">
-              {t("Follow PPP", "Suivez PPP")}
+              {t("Follow Poulet Express", "Suivez Poulet Express")}
             </h2>
             <p className="mt-2 max-w-md text-sm text-muted-foreground">
               {t(
@@ -52,7 +57,7 @@ export function FollowPPP() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackSocialLink(s.id)}
-                  aria-label={`Visit PPP Pizzeria on ${s.name}`}
+                  aria-label={`Visit Poulet Express on ${s.name}`}
                   className="group inline-flex flex-col items-center gap-1.5 border border-border px-5 py-4 transition-all duration-200 hover:scale-[1.08] hover:border-primary focus-ppp"
                 >
                   <s.Icon className="h-6 w-6 text-primary transition-colors group-hover:text-foreground" />

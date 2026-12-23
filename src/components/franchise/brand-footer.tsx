@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { usePPP } from "@/context/ppp-store";
 import { useBrand } from "@/context/brand";
-import { brandKitchen, brandPhone, hoursText } from "@/config/brands";
+import { KITCHENS, brandPhone, hoursText } from "@/config/brands";
 import { PPPLogo } from "@/components/brand/ppp-logo";
 import { LanguageSwitcher } from "@/components/i18n/language-switcher";
 
@@ -28,7 +28,7 @@ export function BrandFooter() {
         </div>
         <div className="grid gap-6 sm:grid-cols-2">
           {brand.kitchens.map(({ kitchen: id }) => {
-            const k = brandKitchen(brand, id);
+            const k = KITCHENS[id];
             return (
               <address key={id} className="not-italic text-sm text-muted-foreground">
                 <p className="font-display text-xl uppercase leading-none text-foreground">
@@ -75,25 +75,7 @@ export function BrandFooter() {
               href="/#commander"
               className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
             >
-              {t("Addresses", "Adresses", "Direcciones")}
-            </a>
-            <Link
-              to="/help"
-              className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
-            >
-              {t("Help", "Aide", "Ayuda")}
-            </Link>
-            <a
-              href="/privacy.html"
-              className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
-            >
-              {t("Privacy", "Confidentialité", "Privacidad")}
-            </a>
-            <a
-              href="/data-deletion.html"
-              className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
-            >
-              {t("Data deletion", "Suppression des données", "Eliminación de datos")}
+              {t("Addresses", "Adresses")}
             </a>
           </nav>
         </div>
