@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate archived content calendar offline
+        run: python3 -B -m unittest discover -s reference/legacy-pouletexpress/tests -p test_valider_calendrier.py
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
