@@ -39,14 +39,14 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: "10 MCX + Frites + Sauce + Pepsi (CROQ. OU AIL)",
   },
   {
-    site: "trio-2-cheeseburger-6-ailes-de-poulet-boisson-gazeus",
+    site: "trio-2-cheeseburger-6-ailes-de-poulet-breuvage-gazeu",
     clover: "TXR37X7C4MFQ2",
     cloverName: "Trio #2 — Cheeseburger + 6 ailes de poulet + breuvage",
   },
   { site: "sous-marin-tacos", clover: "9CJ0N85E1WPNY", cloverName: "Sous-marin Tacos" },
   { site: "poutine-classique", clover: "7BF0CQ2WDEY2R", cloverName: "Poutine classique" },
   {
-    site: "trio-5-burger-poulet-6-ailes-de-poulet-boisson-gazeu",
+    site: "trio-5-burger-poulet-6-ailes-de-poulet-breuvage-gaze",
     clover: "K3GJ1FFGXMXH0",
     cloverName: "Trio #5 — Burger poulet + 6 ailes de poulet + breuvage",
   },
@@ -93,7 +93,7 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: "Trio #6 — Burger double poulet mozza + rondelles d’oignon + breuvage",
   },
   {
-    site: "trio-3-cheeseburger-double-rondelles-d-oignon-boisso",
+    site: "trio-3-cheeseburger-double-rondelles-d-oignon-breuva",
     clover: "V04ZTAZFAJHER",
     cloverName: "Trio #3 — Cheeseburger double + rondelles d’oignon + breuvage",
   },
@@ -108,7 +108,7 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: "Trio #9 — 2 hot-dogs suprêmes fromage & bacon + frites + breuvage",
   },
   {
-    site: "trio-4-2-burgers-poulet-frite-boisson-gazeuse",
+    site: "trio-4-2-burgers-poulet-frite-breuvage-gazeux",
     clover: "ZMJFXFG7DZZJ4",
     cloverName: "Trio #4 — 2 burgers poulet + frite + breuvage",
   },
@@ -155,7 +155,7 @@ export const cloverItemMap: CloverSlot[] = [
     cloverName: "Trio #18 — Deux salades protéinées + 2 breuvages",
   },
   {
-    site: "trio-1-2-hamburgers-frite-boisson-gazeuse",
+    site: "trio-1-2-hamburgers-frite-breuvage-gazeux",
     clover: "ZR4DKS7XCBB06",
     cloverName: "Trio #1 — 2 hamburgers + frite + breuvage",
   },
@@ -427,9 +427,4 @@ export const cloverItemMap: CloverSlot[] = [
   { site: "salade-de-choux", clover: "YR956YC5NHQQG", cloverName: "SALADE DE CHOUX" },
   { site: "clean-water", clover: "6W5G1JHJB5P8P", cloverName: "CLEAN WATER" },
   { site: "2-fromage-feta", clover: "SH6288Z189A7W", cloverName: "(2) FROMAGE FETA" },
-  {
-    site: "service-traiteur-noel",
-    clover: "7X4NWSHNHSJTM",
-    cloverName: "service traiteur NOEL",
-  },
 ];

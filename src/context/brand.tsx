@@ -1,7 +1,7 @@
 import { createContext, useContext, useMemo, type ReactNode } from "react";
 import {
   DEFAULT_BRAND_ID,
-  brandKitchen,
+  KITCHENS,
   getBrand,
   liveLinks,
   orderLinkUrl,
@@ -30,7 +30,7 @@ export function useBrand(): Brand {
   return useContext(BrandContext);
 }
 
-/** PPP keeps its own home page and links; every other brand uses the franchise front. */
+/** Poulet Express keeps its own home page and links; every other brand uses the franchise front. */
 export function useIsPPP(): boolean {
   return useBrand().id === DEFAULT_BRAND_ID;
 }
@@ -53,7 +53,7 @@ export interface BrandKitchenView {
 /** The brand's kitchens with their live store links in the visitor's language. */
 export function brandKitchens(brand: Brand, lang: "en" | "fr" | "es"): BrandKitchenView[] {
   return brand.kitchens.map(({ kitchen }) => ({
-    kitchen: brandKitchen(brand, kitchen),
+    kitchen: KITCHENS[kitchen],
     links: liveLinks(brand, kitchen).map((link) => ({
       link,
       name: PLATFORM_NAMES[link.platform],
@@ -65,13 +65,13 @@ export function brandKitchens(brand: Brand, lang: "en" | "fr" | "es"): BrandKitc
 const PLATFORM_TO_CHANNEL = { ubereats: "uber_eats", doordash: "doordash", skip: "skip" } as const;
 
 /**
- * Delivery-app buttons for the order sheet and the mobile menu: PPP's own channels on PPP, the brand's live
+ * Delivery-app buttons for the order sheet and the mobile menu: Poulet Express's own channels on Poulet Express, the brand's live
  * store pages elsewhere (first kitchen that has one per app).
  */
 export function useOrderingChannels(lang: "en" | "fr" | "es"): OrderingChannelConfig[] {
   const brand = useBrand();
   return useMemo(() => {
-    if (brand.id === "ppp") return orderingChannels;
+    if (brand.id === DEFAULT_BRAND_ID) return orderingChannels;
     const seen = new Set<string>();
     const out: OrderingChannelConfig[] = [];
     for (const { kitchen } of brand.kitchens) {

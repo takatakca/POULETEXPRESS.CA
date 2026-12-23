@@ -1,4 +1,4 @@
-/** Canonical language type for the whole PPP storefront. */
+/** Canonical language type for the whole Poulet Express storefront. */
 export type Lang = "en" | "fr" | "es";
 
 export interface LanguageMeta {

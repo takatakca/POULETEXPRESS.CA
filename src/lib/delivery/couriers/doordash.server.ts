@@ -101,7 +101,7 @@ async function call(
   });
 }
 
-/** Delivery status (Get Delivery / accept answer) → PPP lifecycle. Unknown values stay "requested". */
+/** Delivery status (Get Delivery / accept answer) → Poulet Express lifecycle. Unknown values stay "requested". */
 export function doorDashStatus(value: string | null): DispatchStatus {
   switch (value) {
     case "quote":
@@ -131,7 +131,7 @@ export function doorDashStatus(value: string | null): DispatchStatus {
   }
 }
 
-/** Webhook event_name → PPP lifecycle; null for events that do not change the status. */
+/** Webhook event_name → Poulet Express lifecycle; null for events that do not change the status. */
 export function doorDashEventStatus(eventName: string | null): DispatchStatus | null {
   switch (eventName) {
     case "DASHER_CONFIRMED":
@@ -204,7 +204,7 @@ export function parseDoorDashDelivery(
 
 /** DoorDash's external_delivery_id: our order number plus a random suffix, one per quote round. */
 export function doorDashExternalId(orderNumber: string, random: string): string {
-  const base = orderNumber.replace(/[^A-Za-z0-9-]/g, "").slice(0, 40) || "PPP";
+  const base = orderNumber.replace(/[^A-Za-z0-9-]/g, "").slice(0, 40) || "Poulet Express";
   return `${base}-${random.replace(/[^A-Za-z0-9]/g, "").slice(0, 10)}`;
 }
 

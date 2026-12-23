@@ -1,28 +1,20 @@
 /**
- * Social content model for the homepage "Fresh from PPP" band.
+ * Social content model for the homepage "Fresh from Poulet Express" band.
  *
  * Today every post is `curated`/`ppp` — content written and photographed by
- * PPP itself, never presented as a real Instagram/Facebook/TikTok post. The
+ * Poulet Express itself, never presented as a real Instagram/Facebook/TikTok post. The
  * `SocialFeedRepository` seam below is shaped so a real platform adapter
  * (Instagram/Facebook/TikTok) can be plugged in later without touching any
  * component. There is no network call here.
  */
 
-import foodPizza from "@/assets/food-pizza.jpg";
-import foodChicken from "@/assets/food-chicken.jpg";
-import foodPoutine from "@/assets/food-poutine.jpg";
-import foodPita from "@/assets/food-pita.jpg";
-import foodBurger from "@/assets/food-burger.jpg";
-import foodDessert from "@/assets/food-dessert.jpg";
-import comboBurger from "@/assets/combo-burger.jpg";
-import menuRotisserie from "@/assets/menu-rotisserie.jpg";
 import { NDG_LOCATION_ID } from "@/config/locations";
 
 /** Where a post's content actually came from. */
 export type SocialSource = "curated" | "instagram" | "facebook" | "tiktok";
 
 /**
- * `ppp` = authored by PPP for this site (must be labelled "From PPP" and
+ * `ppp` = authored by Poulet Express for this site (must be labelled "From Poulet Express" and
  * never wear a platform badge). `platform` = a real post pulled from a
  * third-party platform (only valid once a live adapter is wired up).
  */
@@ -43,100 +35,11 @@ export interface SocialPost {
 }
 
 /**
- * PPP-authored cards. Images reuse the existing menu catalog imagery.
+ * Poulet Express-authored cards. Images reuse the existing menu catalog imagery.
  * `href: null` because there is no real per-post destination to link to —
  * the cards intentionally render as non-clickable.
  */
-const curatedPosts: SocialPost[] = [
-  {
-    id: "post-pizza-friday",
-    source: "curated",
-    provenance: "ppp",
-    image: foodPizza,
-    captionEn: "Fresh out of the oven — pizza night starts here.",
-    captionFr: "Fraîche sortie du four — la soirée pizza commence ici.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-07-18",
-  },
-  {
-    id: "post-fried-chicken",
-    source: "curated",
-    provenance: "ppp",
-    image: foodChicken,
-    captionEn: "Pressure-fried, always crispy, always by the piece.",
-    captionFr: "Frit sous pression, toujours croustillant, toujours au morceau.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-07-10",
-  },
-  {
-    id: "post-poutine",
-    source: "curated",
-    provenance: "ppp",
-    image: foodPoutine,
-    captionEn: "Poutine weather, every day of the year.",
-    captionFr: "Un temps à poutine, à longueur d'année.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-06-30",
-  },
-  {
-    id: "post-pita",
-    source: "curated",
-    provenance: "ppp",
-    image: foodPita,
-    captionEn: "Wrapped tight, packed with flavour.",
-    captionFr: "Bien enroulé, plein de saveur.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-06-22",
-  },
-  {
-    id: "post-burger",
-    source: "curated",
-    provenance: "ppp",
-    image: foodBurger,
-    captionEn: "The trio lineup — burger, fries, drink, done right.",
-    captionFr: "La gamme de trios — burger, frites, boisson, comme il faut.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-06-08",
-  },
-  {
-    id: "post-dessert",
-    source: "curated",
-    provenance: "ppp",
-    image: foodDessert,
-    captionEn: "Save room. Always save room.",
-    captionFr: "Gardez de la place. Toujours garder de la place.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-05-27",
-  },
-  {
-    id: "post-family-combo",
-    source: "curated",
-    provenance: "ppp",
-    image: comboBurger,
-    captionEn: "Family combos built for the whole table.",
-    captionFr: "Des combos familiaux pensés pour toute la table.",
-    href: null,
-    locationId: NDG_LOCATION_ID,
-    publishedAt: "2026-05-14",
-  },
-  {
-    id: "post-rotisserie",
-    source: "curated",
-    provenance: "ppp",
-    image: menuRotisserie,
-    captionEn: "Slow-turned rotisserie, ready when you are.",
-    captionFr: "Poulet rôti à la broche, prêt quand vous l'êtes.",
-    href: null,
-    locationId: null,
-    publishedAt: "2026-05-02",
-  },
-];
+const curatedPosts: SocialPost[] = [];
 
 /**
  * A source of social posts. `CuratedSocialFeedRepository` is the only

@@ -1,11 +1,11 @@
 /**
- * Customer domain types for the PPP restaurant customer.
+ * Customer domain types for the Poulet Express restaurant customer.
  *
  * IMPORTANT — production architecture seam:
  * Supabase Auth owns credentials (email, password hashing, verification,
  * reset, session). Prisma owns the RestaurantCustomer profile and its
  * related records, keyed by `authUserId` (the Supabase auth user UUID).
- * A PPP customer is NOT a TAKATAK workspace user: no Client,
+ * A Poulet Express customer is NOT a TAKATAK workspace user: no Client,
  * ClientMembership, WorkspaceMembership or merchant permission ever
  * applies here. No password field exists in this domain, by design.
  */
@@ -16,7 +16,7 @@ export interface RestaurantCustomer {
   email: string;
   username: string | null;
   /**
-   * What PPP calls the customer everywhere in the product. Chosen once
+   * What Poulet Express calls the customer everywhere in the product. Chosen once
    * during onboarding; `preferredNameLockedAt` records when it was
    * confirmed. Once locked it is not self-editable — changing it is a
    * support action, so the value stays stable across receipts and orders.

@@ -1,5 +1,5 @@
 /**
- * PPP-owned location routing. Canonical location facts remain in locations.ts.
+ * Poulet Express-owned location routing. Canonical location facts remain in locations.ts.
  * Clover continues to be the POS for NDG. Every other storefront is reserved
  * for TAKATAK Food Hub, with NO inferred provider id or active order transport.
  */
@@ -15,7 +15,7 @@ export interface LocationIntegrationMapping {
   orderingProvider: IntegrationProviderId;
   /** Null until explicitly verified against the active operator/provider store. */
   providerLocationId: string | null;
-  /** Food Hub store code, not necessarily the PPP display slug. */
+  /** Food Hub store code, not necessarily the Poulet Express display slug. */
   foodhubLocationCode: string | null;
   /** Food Hub brand identity must also be verified before any order transfer. */
   foodhubBrandRef: string | null;
@@ -32,7 +32,7 @@ export const CLOVER_LOCATION_SLUGS = ["ndg"];
 
 export const locationIntegrationMappings: LocationIntegrationMapping[] = restaurantLocations.map(
   (location) => ({
-    internalId: `PPP-${location.slug.toUpperCase()}`,
+    internalId: `PE-${location.slug.toUpperCase()}`,
     locationId: location.id,
     name: location.displayName,
     address: `${location.address}, ${location.city}`,

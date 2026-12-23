@@ -46,6 +46,7 @@ export function StandardPlatformCard({
       target="_blank"
       rel="noopener noreferrer"
       onClick={onClick}
+      aria-label={`${actionLabel} — ${name}`}
       className={`presence-card group flex h-full flex-col justify-between gap-4 border border-border bg-card p-5 focus-ppp ${className}`}
     >
       <div className="flex items-start gap-3">
@@ -70,7 +71,7 @@ export function StandardPlatformCard({
 
 /**
  * Muted treatment for records belonging to a closed or superseded identity.
- * Deliberately not a warning colour — this is PPP's history, not an error.
+ * Deliberately not a warning colour — this is Poulet Express's history, not an error.
  */
 export function HistoricalPlatformCard({
   record,
@@ -93,6 +94,7 @@ export function HistoricalPlatformCard({
       target="_blank"
       rel="noopener noreferrer"
       onClick={onClick}
+      aria-label={`${actionLabel} — ${name}`}
       className="presence-card group flex h-full flex-col gap-3 border border-dashed border-border bg-background p-5 opacity-90 focus-ppp"
     >
       <div className="flex items-start gap-3">

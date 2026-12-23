@@ -1,7 +1,7 @@
 /**
- * PROVIDER <-> PPP MENU MAPPING TABLES
+ * PROVIDER <-> Poulet Express MENU MAPPING TABLES
  *
- * Provider ids can change; PPP ids are permanent because they appear in
+ * Provider ids can change; Poulet Express ids are permanent because they appear in
  * customer links, favourites, order history and SEO. So we never let a
  * provider id become the customer-facing id: we map it.
  *
@@ -10,7 +10,7 @@
  */
 
 export interface CategoryMapping {
-  /** Permanent PPP category id, e.g. "cat-pizza". */
+  /** Permanent Poulet Express category id, e.g. "cat-pizza". */
   pppCategoryId: string;
   /** Provider category ref_id. Null = not mapped yet. */
   providerCategoryRef: string | null;
@@ -19,7 +19,7 @@ export interface CategoryMapping {
 }
 
 export interface ProductMapping {
-  /** Permanent PPP product id (slug used in customer URLs). */
+  /** Permanent Poulet Express product id (slug used in customer URLs). */
   pppProductId: string;
   /** Provider product ref_id. Null = not mapped yet. */
   providerProductRef: string | null;
@@ -30,13 +30,13 @@ export interface ProductMapping {
 export interface ModifierMapping {
   pppModifierId: string;
   providerModifierRef: string | null;
-  /** Modifier group this option belongs to, PPP-side. */
+  /** Modifier group this option belongs to, Poulet Express-side. */
   pppGroupId: string | null;
 }
 
 /**
- * PPP category registry with room for the provider's own naming.
- * Example: Food Hub "Fast Food" -> PPP "Combos". Operators edit the
+ * Poulet Express category registry with room for the provider's own naming.
+ * Example: Food Hub "Fast Food" -> Poulet Express "Combos". Operators edit the
  * provider side; the customer side never moves.
  */
 export const categoryMappings: CategoryMapping[] = [

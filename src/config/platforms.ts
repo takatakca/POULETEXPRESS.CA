@@ -1,7 +1,7 @@
 /**
  * One registry for how each external platform is named and drawn.
  *
- * Nothing here decides *whether* PPP is on a platform — that stays in
+ * Nothing here decides *whether* Poulet Express is on a platform — that stays in
  * `presence-directory.ts`. This file only answers "what is this platform
  * called, and what mark do we draw for it?" so no route has to keep its own
  * icon map.

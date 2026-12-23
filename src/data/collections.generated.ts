@@ -1,4 +1,4 @@
-// AUTO-GENERATED from the published PPP NDG storefront (Po Poulet NDG, store 27982486).
+// AUTO-GENERATED from the group's published master menu (catalogue maître v3). Do not hand-edit prices.
 // These are merchandising *placements*, not products: every id below also lives in
 // exactly one real category in `catalog.generated.ts`.
 
@@ -8,10 +8,10 @@ export const mostOrderedItemIds: string[] = [
   "4-mcx-frites-sauce-salade-de-chou-pepsi",
   "sous-marin-steak",
   "10-mcx-frites-sauce-pepsi",
-  "trio-2-cheeseburger-6-ailes-de-poulet-boisson-gazeus",
+  "trio-2-cheeseburger-6-ailes-de-poulet-breuvage-gazeu",
   "sous-marin-tacos",
   "poutine-classique",
-  "trio-5-burger-poulet-6-ailes-de-poulet-boisson-gazeu",
+  "trio-5-burger-poulet-6-ailes-de-poulet-breuvage-gaze",
   "assiette-mixte-shish-taouk-shawarma",
   "poutine-shish-taouk",
   "quesadillas-buf",
@@ -52,5 +52,5 @@ export const sourceStorefront = {
   address: "6284 Av Somerled, Montréal, QC",
   storeSlug: "po-poulet-ndg-montréal-27982486",
   url: "https://www.doordash.com/en-CA/store/po-poulet-ndg-montr%C3%A9al-27982486/110185563/",
-  note: "A separate 'PPP Pizzeria' storefront is indexed publicly with overlapping products and different prices. No item from it is imported.",
+  note: "Master menu only: no item from any other storefront is imported.",
 } as const;

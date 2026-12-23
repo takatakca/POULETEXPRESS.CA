@@ -53,7 +53,7 @@ export function maskEmail(email: string) {
   return `${user.slice(0, 1)}•••@${domain}`;
 }
 
-/** The name PPP uses everywhere once confirmed — short, human, one-time. */
+/** The name Poulet Express uses everywhere once confirmed — short, human, one-time. */
 export function preferredNameError(raw: string): string | null {
   const n = raw.trim();
   if (n.length < 2) return "Use at least 2 characters.";

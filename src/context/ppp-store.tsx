@@ -129,7 +129,7 @@ const defaults: Persisted = {
 const PPPContext = createContext<Store | null>(null);
 
 export function PPPProvider({ children }: { children: ReactNode }) {
-  // Franchise domains start in French (Québec); PPP keeps English. A saved choice still wins.
+  // Franchise domains start in French (Québec); Poulet Express keeps English. A saved choice still wins.
   const brand = useBrand();
   const [state, setState] = useState<Persisted>(() =>
     brand.id === "ppp" ? defaults : { ...defaults, lang: "fr" },

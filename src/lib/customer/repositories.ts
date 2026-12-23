@@ -7,18 +7,18 @@ import type {
 } from "./types";
 
 /**
- * PRODUCTION BACKEND SEAM — TAKATAK-BACKED, NOT PPP-OWNED.
+ * PRODUCTION BACKEND SEAM — TAKATAK-BACKED, NOT PE-OWNED.
  *
- * PPP must never own a customer database. TAKATAK is the identity and
+ * Poulet Express must never own a customer database. TAKATAK is the identity and
  * customer-data authority: one human -> one TAKATAK MasterCustomer -> many
- * company/brand/location relationships. PPP is a tenant that receives only
+ * company/brand/location relationships. Poulet Express is a tenant that receives only
  * the scoped projection of its own relationship with that person.
  *
  * Until the TAKATAK customer APIs exist, every adapter below is explicitly
  * DISABLED: it reports `unavailable` rather than faking persistence. When
  * those APIs ship, replace these with TAKATAK-backed adapters
  * (identity/register, identity/login, customer/me, orders, addresses,
- * favourites, rewards) — never with a PPP-local database connector, and
+ * favourites, rewards) — never with a Poulet Express-local database connector, and
  * without touching any UI component.
  */
 export const backendEnabled = false;
@@ -28,7 +28,7 @@ function unavailable<T>(): Promise<AuthResult<T>> {
     ok: false,
     code: "unavailable",
     message:
-      "PPP accounts are coming soon. Nothing was saved — please try again once accounts open.",
+      "Poulet Express accounts are coming soon. Nothing was saved — please try again once accounts open.",
   });
 }
 
