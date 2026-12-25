@@ -7,7 +7,7 @@
  * server-priced lines and a durable exactly-once order/outbox handoff.
  *
  * This adapter is deliberately fail-closed. A future approved implementation
- * can replace the methods without changing the PPP product/catalog screens.
+ * can replace the methods without changing the Poulet Express product/catalog screens.
  */
 import type { ProviderAdapterSet } from "@/lib/integration/core/adapter";
 import type { CapabilityStatus } from "@/lib/integration/core/contracts";

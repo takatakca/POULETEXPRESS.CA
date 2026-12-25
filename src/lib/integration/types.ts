@@ -1,7 +1,7 @@
 /**
  * Provider-agnostic ordering contracts.
  *
- * The PPP frontend must never know whether menu, order and history data come
+ * The Poulet Express frontend must never know whether menu, order and history data come
  * from Food Hub, Clover, TAKATAK or the local catalog. Every
  * integration implements these interfaces; screens only ever talk to them.
  *

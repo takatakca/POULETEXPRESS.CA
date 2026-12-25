@@ -1,5 +1,5 @@
 /**
- * Normalized reputation + social models for PPP's public presence.
+ * Normalized reputation + social models for Poulet Express's public presence.
  *
  * These shapes are provider-agnostic on purpose: a configured snapshot today
  * and a live Google Business Profile / Meta / TikTok / Yelp response later

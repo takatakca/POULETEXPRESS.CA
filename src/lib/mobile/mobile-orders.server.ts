@@ -4,7 +4,6 @@
  */
 import type { PlaceOrderInput, OrderView } from "@/lib/orders/orders.functions";
 import type { OrderError } from "@/lib/orders/errors";
-import { withoutPaymentLinks } from "@/lib/orders/payment-links";
 import { parseReceipts, receiptAllows, type ReceiptRef } from "./mobile-api.server";
 
 export interface MobilePlaceResult {
@@ -70,7 +69,7 @@ export async function mobilePlace(input: unknown, scope: string): Promise<Mobile
   if (!submitted.ok) {
     return {
       ok: false,
-      order: toView(withoutPaymentLinks(created.data)),
+      order: toView(created.data),
       token: signOrderGrant([created.data.id], key),
       error: submitted.error,
     };

@@ -1,3 +1,4 @@
 # WORKLOG
 
+2026-12-25 | Claude C6 | clone-pppmtl-2026-12-14 → PR #4 | PR #4 | Union refaite avec main a0b6011 comme parent : code commun = main (aucun texte PPP réintroduit), ajouts = docs + annuaire 72 centres non branché à l'interface. | CI de la tête exacte, puis fusion si verte. Brancher l'annuaire = changement visuel, oui de Pierre requis.
 2026-12-21 | SOCIO Agent Lévesque | clone-pppmtl-2026-12-14 → PR #4 | blocked: identité et domaine | 40fff322 : trois fichiers repris de main, 9/9 en local, CI 3/3. Ajout du 35e test PostgreSQL omis dans le job dédié. | Vérifier les résultats GitHub, confirmer la cible commerciale et réconcilier les autres fichiers. Aucune mise en ligne.

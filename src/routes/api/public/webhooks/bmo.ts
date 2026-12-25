@@ -1,6 +1,6 @@
 /**
  * BMO Push Notifications (Interac request-money status). Give BMO at onboarding:
- *   https://pppmtl.com/api/public/webhooks/bmo   (x-api-key or Authorization = BMO_PUSH_SECRET)
+ *   https://pouletexpress.ca/api/public/webhooks/bmo   (x-api-key or Authorization = BMO_PUSH_SECRET)
  * Decryption and status handling: src/lib/payments/bmo/push.server.ts.
  */
 import { createFileRoute } from "@tanstack/react-router";

@@ -1,7 +1,7 @@
 /**
  * menu_sync_events — one record per menu synchronisation attempt.
  *
- * PPP has no database yet, so records live in a bounded in-memory ring and are
+ * Poulet Express has no database yet, so records live in a bounded in-memory ring and are
  * mirrored to the server console. The shape matches the future table 1:1, so
  * moving to storage is a repository swap.
  */
@@ -13,7 +13,7 @@ export type MenuSyncStatus = "STARTED" | "SUCCESS" | "FAILED";
 export interface MenuSyncEvent {
   id: string;
   provider: IntegrationProviderId;
-  /** PPP location id (canonical registry), not a provider store id. */
+  /** Poulet Express location id (canonical registry), not a provider store id. */
   locationId: string;
   startedAt: string;
   completedAt: string | null;

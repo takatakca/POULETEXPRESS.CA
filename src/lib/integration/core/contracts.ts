@@ -3,7 +3,7 @@
  *
  * Provider-neutral models. Nothing in here knows about UrbanPiper, Clover,
  * Food Hub or any marketplace: every provider adapter maps its own payloads
- * into these shapes, and the PPP frontend only ever sees these shapes.
+ * into these shapes, and the Poulet Express frontend only ever sees these shapes.
  *
  * Nothing here performs I/O, so these models are safe to import anywhere and
  * are the unit under test for mapping.
@@ -136,8 +136,8 @@ export interface UniversalOrderLine {
 }
 
 /**
- * The customer projection PPP is allowed to hold. TAKATAK owns master
- * identity; PPP stores a reference, never a competing customer record.
+ * The customer projection Poulet Express is allowed to hold. TAKATAK owns master
+ * identity; Poulet Express stores a reference, never a competing customer record.
  */
 export interface UniversalCustomerRef {
   /** TAKATAK master identity id — the authority. */

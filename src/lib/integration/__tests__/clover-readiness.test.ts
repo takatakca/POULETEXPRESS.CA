@@ -33,7 +33,7 @@ describe("Clover payment safety gate", () => {
   it("opens production checkout only with the PostgreSQL store and the Clover REST token", () => {
     credentials();
     vi.stubEnv("CLOVER_ENV", "");
-    vi.stubEnv("DATABASE_URL", "postgres://ppp_app:pw@db:5432/pppmtl");
+    vi.stubEnv("DATABASE_URL", "postgres://ppp_app:pw@db:5432/pouletexpress");
     vi.stubEnv("CLOVER_API_TOKEN", "");
     vi.stubEnv("CLOVER_API_KEY", "");
     expect(cloverCheckoutConfigured(locationId)).toBe(false);

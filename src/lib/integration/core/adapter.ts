@@ -46,7 +46,7 @@ export interface CustomerAdapter {
   readonly provider: IntegrationProviderId;
   status(locationId: string): CapabilityStatus;
   /**
-   * Push the TAKATAK-owned projection to the provider. PPP never creates a
+   * Push the TAKATAK-owned projection to the provider. Poulet Express never creates a
    * competing customer record; it only mirrors what TAKATAK authorises.
    */
   upsertCustomer(customer: UniversalCustomerRef): Promise<IntegrationResult<UniversalCustomerRef>>;
@@ -80,7 +80,7 @@ export interface WebhookEvent {
   externalOrderId: string | null;
   status: UniversalOrderStatus | null;
   receivedAt: string;
-  /** Reference only — raw payloads are never persisted by PPP. */
+  /** Reference only — raw payloads are never persisted by Poulet Express. */
   payloadReference: string;
 }
 

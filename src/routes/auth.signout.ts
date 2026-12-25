@@ -1,4 +1,4 @@
-/** Sign the customer out of pppmtl.com (their TAKATAK session on takatak.ca is unchanged). */
+/** Sign the customer out of pouletexpress.ca (their TAKATAK session on takatak.ca is unchanged). */
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/auth/signout")({

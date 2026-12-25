@@ -1,6 +1,6 @@
 /**
  * BMO Push Notifications (spec "Push Notifications" 1.1.0): BMO POSTs pain.002 status updates to
- *   https://pppmtl.com/api/public/webhooks/bmo
+ *   https://pouletexpress.ca/api/public/webhooks/bmo
  * Register that URL with BMO at onboarding and subscribe to the request-money statuses. BMO retries 3 times at once,
  * then hourly for 24 h on 5xx; a 4xx is not retried (BMO support investigates). SERVER ONLY.
  */

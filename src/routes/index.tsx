@@ -13,7 +13,7 @@ import { Rewards } from "@/components/home/rewards";
 import { DealBanner } from "@/components/marketing/deal-banner";
 import { StickyOrderCTA } from "@/components/layout/sticky-order-cta";
 import { AccountModule } from "@/components/home/account-module";
-import { AppMenu } from "@/components/home/app-preview";
+import { AppPreview } from "@/components/home/app-preview";
 import { GiftCardBlock } from "@/components/home/gift-card-block";
 import { OrderYourWay } from "@/components/home/order-your-way";
 import { FreshFromPPP } from "@/components/home/fresh-from-ppp";
@@ -66,17 +66,17 @@ export const Route = createFileRoute("/")({
 function pppHomeHead() {
   return {
     meta: [
-      { title: "PPP Pizzeria Montreal | Pizza, Chicken & Poutine in NDG" },
+      { title: "Poulet Express | Chicken Wings, Fried Chicken & Poutine in NDG" },
       {
         name: "description",
         content:
-          "Order pickup or delivery from PPP Pizzeria Montreal in Notre-Dame-de-Grâce, 6280 Av. Somerled. Pizza, rotisserie chicken, poutine, shawarma and combo deals.",
+          "Order pickup or delivery from Poulet Express in Notre-Dame-de-Grâce, 6280 Av. Somerled. Chicken wings and nuggets, fried chicken, poutine and combo deals.",
       },
-      { property: "og:title", content: "PPP Pizzeria NDG | Poulet · Pizza · Poutine" },
+      { property: "og:title", content: "Poulet Express NDG | Ailes · Poulet frit · Poutine" },
       {
         property: "og:description",
         content:
-          "Explore the PPP Pizzeria menu, prices and pickup or delivery options at 6280 Av. Somerled, Notre-Dame-de-Grâce.",
+          "Voice and text food search, pickup or delivery, combos and Poulet Express Rewards — 6280 Av. Somerled, Notre-Dame-de-Grâce.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -113,7 +113,7 @@ function PPPIndex() {
         <OrderYourWay />
         <Rewards />
         <AccountModule />
-        <AppMenu />
+        <AppPreview />
         <GiftCardBlock />
         <LocationsSection />
         <LocationStrip />

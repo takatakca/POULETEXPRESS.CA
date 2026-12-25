@@ -1,15 +1,15 @@
 /**
  * Clover Hosted Checkout webhook. SERVER ONLY.
  * URL to set in Clover (Settings → Ecommerce → Hosted Checkout → Webhook):
- *   https://pppmtl.com/api/public/webhooks/clover  (or /api/public/webhooks/provider?provider=clover)
+ *   https://pouletexpress.ca/api/public/webhooks/clover  (or /api/public/webhooks/provider?provider=clover)
  *
  * 1. `Clover-Signature: t=…,v1=…` is checked with CLOVER_WEBHOOK_SECRET (5-minute window, replays ignored).
- * 2. APPROVED: the PPP order (when this server holds it) becomes paid + confirmed.
- * 3. With a REST token: the payment's Clover order gets the title "🌐 Site web · PPP-… · <first name>" and a
+ * 2. APPROVED: the Poulet Express order (when this server holds it) becomes paid + confirmed.
+ * 3. With a REST token: the payment's Clover order gets the title "🌐 Site web · PE-… · <first name>" and a
  *    pickup / paid note, then ONE print on the order printer (and the KDS set as order printer). An order that
  *    already carries the title is left alone, so a repeated webhook never prints a second ticket. The Food Hub
  *    kitchen tablet recognises website orders by that title.
- * A signed payment must match a tracked PPP Clover checkout before Clover orders are modified.
+ * A signed payment must match a tracked Poulet Express Clover checkout before Clover orders are modified.
  * Missing local linkage is retryable, not permission to title/print a merchant order.
  * With DATABASE_URL (always, for real cards) steps 2–3 are durable instead: the payment is recorded in
  * PostgreSQL with its title task in one transaction, and the kitchen outbox titles then prints once, retrying
@@ -170,7 +170,7 @@ export async function handleCloverHostedCheckoutWebhook(request: Request): Promi
     const { applyCloverPayment } = await import("@/lib/orders/order-service");
     order = applyCloverPayment(event.checkoutSessionId, event.paymentId, approved);
     // A valid Clover signature and merchant id do not prove that the payment
-    // belongs to a PPP website checkout. A signed event for another Clover
+    // belongs to a Poulet Express website checkout. A signed event for another Clover
     // session must not label or print an unrelated merchant order.
 
     if (!order) {
@@ -181,7 +181,7 @@ export async function handleCloverHostedCheckoutWebhook(request: Request): Promi
         status: "error",
         payloadReference: event.checkoutSessionId,
       });
-      return new Response("Checkout session not linked to a PPP order", {
+      return new Response("Checkout session not linked to a Poulet Express order", {
         status: 503,
         headers: { "Retry-After": "30", "Cache-Control": "no-store" },
       });

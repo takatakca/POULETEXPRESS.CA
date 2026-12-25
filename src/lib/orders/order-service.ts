@@ -1,5 +1,5 @@
 /**
- * PPP ORDER SERVICE — SERVER ONLY.
+ * Poulet Express ORDER SERVICE — SERVER ONLY.
  *
  * The single place an order is validated, created, submitted, cancelled and
  * read. The browser never talks to a provider; it talks to server functions,
@@ -27,7 +27,6 @@ import { durableOrderStoreConfigured } from "./database.server";
 import type { ProviderOrderAdapter } from "./provider-order-adapter";
 import { orderError, orderFailure, type OrderErrorCode, type OrderResult } from "./errors";
 import { claimOrderKey, deriveIdempotencyKey, releaseOrderKey } from "./idempotency";
-import { withoutPaymentLinks as cachedSummary } from "./payment-links";
 import { orderToUniversalDraft } from "./order-mapping";
 import { validateOrderDraft, type ValidationReport } from "./validation";
 import {
@@ -349,9 +348,9 @@ async function fail(
   order: InternalOrder,
   code: OrderErrorCode,
 ): Promise<OrderResult<InternalOrder>> {
-  const failed = updateOrder(order.id, { status: "FAILED", failureCode: code, paymentUrl: null });
+  const failed = updateOrder(order.id, { status: "FAILED", failureCode: code });
   // Every failure here happens before a payment page reaches the customer, so "Pay" again is a new order.
-  releaseOrderKey(order.idempotencyKey, order.id);
+  releaseOrderKey(order.idempotencyKey);
   if (failed && isDurable(failed)) {
     // Best effort: a stored order that never got a payment page cannot be paid either way.
     await (await durableOrders()).recordUnpaidOutcome(failed).catch(() => undefined);
@@ -366,74 +365,15 @@ async function fail(
   return orderFailure(code);
 }
 
-// One in-flight request for a given server-generated order id in this process.
-// Other processes coordinate in PostgreSQL, without keeping connections open during I/O.
-const submissions = new Map<string, Promise<OrderResult<InternalOrder>>>();
-
+/** 3 — SUBMIT. Idempotent by construction; refuses rather than pretends. */
 export async function submitOrder(
   orderId: string,
   options: { returnTo?: "web" | "app" } = {},
 ): Promise<OrderResult<InternalOrder>> {
-  const pending = submissions.get(orderId);
-  if (pending) return pending;
-  const submission = submitOnce(orderId, options);
-  submissions.set(orderId, submission);
-  try {
-    return await submission;
-  } finally {
-    submissions.delete(orderId);
-  }
-}
-
-// A concurrent worker may already have committed, or our own COMMIT may have lost
-// its acknowledgement. Never publish an unconfirmed URL or fail a linked session.
-async function resumeStoredCheckout(orderId: string): Promise<OrderResult<InternalOrder>> {
-  const stored = await (await durableOrders()).loadDurableOrder(orderId).catch(() => null);
-  if (stored && (stored.status === "SUBMITTED" || stored.paymentStatus === "PAID")) {
-    return { ok: true, data: saveOrder(stored) };
-  }
-  if (stored && (stored.status === "CANCELLED" || stored.status === "FAILED")) {
-    saveOrder(stored);
-    releaseOrderKey(stored.idempotencyKey, stored.id);
-  }
-  return orderFailure("provider_unavailable");
-}
-
-async function failCardAttempt(
-  order: InternalOrder,
-  attempt: string,
-  code: OrderErrorCode,
-): Promise<OrderResult<InternalOrder>> {
-  const failed: InternalOrder = { ...order, status: "FAILED", failureCode: code, paymentUrl: null };
-  const db = await durableOrders();
-  const changed = await db.recordUnpaidOutcome(failed, attempt).catch(() => false);
-  if (!changed) return resumeStoredCheckout(order.id);
-  saveOrder(failed);
-  releaseOrderKey(order.idempotencyKey, order.id);
-  logIntegrationEvent({
-    provider: order.provider,
-    eventType: "order.submit_failed",
-    status: "error",
-    payloadReference: order.id,
-    detail: code,
-  });
-  return orderFailure(code);
-}
-
-async function submitOnce(
-  orderId: string,
-  options: { returnTo?: "web" | "app" },
-): Promise<OrderResult<InternalOrder>> {
   let order = readOrder(orderId);
   if (!order) return orderFailure("order_not_found");
   // Never answer a retry with an earlier failed attempt as if it had been placed.
-  if (order.status === "FAILED" || order.status === "CANCELLED") {
-    return orderFailure("provider_unavailable");
-  }
-  if (order.status === "SUBMITTED" && isDurable(order)) {
-    // A provider callback on another process may already have settled this order.
-    return resumeStoredCheckout(order.id);
-  }
+  if (order.status === "FAILED") return orderFailure("provider_unavailable");
   if (order.status !== "CREATED") return { ok: true, data: order };
 
   const providerLocationId = order.providerLocationId;
@@ -453,35 +393,24 @@ async function submitOnce(
     } catch {
       return fail(order, "provider_unavailable");
     }
-    // Even the same id may have advanced on another worker.
-    if (stored.status === "FAILED" || stored.status === "CANCELLED") {
-      return orderFailure("provider_unavailable");
+    if (stored.id !== order.id) {
+      // Same browser, same cart, same window, across a restart: continue the first order.
+      order = saveOrder(stored);
+      if (order.status !== "CREATED") return { ok: true, data: order };
     }
-    order = saveOrder(stored);
-    if (order.status !== "CREATED") return { ok: true, data: order };
   }
 
   if (order.paymentMethod === "INTERAC") return submitInteracOrder(order, durable);
 
-  const attempt = durable ? randomUUID() : null;
-  if (attempt) {
-    const db = await durableOrders();
-    const claimed = await db.claimCardCheckout(order.id, attempt).catch(() => false);
-    if (!claimed) return resumeStoredCheckout(order.id);
-  }
+  const result = await adapter.createOrder(
+    orderToUniversalDraft(order),
+    providerLocationId,
+    order.idempotencyKey,
+    { orderId: order.id, ...(options.returnTo ? { returnTo: options.returnTo } : {}) },
+  );
+  if (!result.ok) return fail(order, result.error.code);
 
-  const result = await adapter
-    .createOrder(orderToUniversalDraft(order), providerLocationId, order.idempotencyKey, {
-      orderId: order.id,
-      ...(options.returnTo ? { returnTo: options.returnTo } : {}),
-    })
-    .catch(() => null);
-  if (!result?.ok) {
-    const code = result?.error.code ?? "provider_unavailable";
-    return attempt ? failCardAttempt(order, attempt, code) : fail(order, code);
-  }
-
-  const session = {
+  const updated = updateOrder(order.id, {
     status: result.data.status,
     providerOrderId: result.data.providerOrderId,
     providerStatus: result.data.providerStatus,
@@ -489,20 +418,19 @@ async function submitOnce(
     subtotal: result.data.subtotal ?? order.subtotal,
     tax: result.data.tax,
     total: result.data.total,
-    paymentUrl: result.data.paymentUrl ?? null,
-  };
+    ...(result.data.paymentUrl ? { paymentUrl: result.data.paymentUrl } : {}),
+  });
+  if (!updated) return orderFailure("order_not_found");
 
-  if (attempt) {
+  // The customer is only sent to Clover once the session is linked to the stored order.
+  if (durable) {
     try {
-      const db = await durableOrders();
-      const stored = await db.linkCheckoutSession({ ...order, ...session }, attempt);
-      return { ok: true, data: saveOrder(stored) };
+      await (await durableOrders()).linkCheckoutSession(updated);
     } catch {
-      return failCardAttempt(order, attempt, "provider_unavailable");
+      return fail(updated, "provider_unavailable");
     }
   }
-  const updated = updateOrder(order.id, session);
-  return updated ? { ok: true, data: updated } : orderFailure("order_not_found");
+  return { ok: true, data: updated };
 }
 
 /**
@@ -517,10 +445,8 @@ async function submitInteracOrder(
     await import("@/lib/integration/providers/clover/orders");
   const priced = await priceForInterac(orderToUniversalDraft(order), order.id);
   if (!priced.ok) return fail(order, priced.error.code);
-  const updated: InternalOrder = {
-    ...order,
+  const updated = updateOrder(order.id, {
     status: "SUBMITTED",
-    updatedAt: new Date().toISOString(),
     providerStatus: "awaiting_interac",
     orderNumber: websiteOrderNumber(order.id),
     subtotal: priced.data.subtotal,
@@ -532,13 +458,15 @@ async function submitInteracOrder(
       lines: priced.data.lines,
       updatedAt: new Date().toISOString(),
     },
-  };
+  });
+  if (!updated) return orderFailure("order_not_found");
   if (durable) {
-    const db = await durableOrders();
-    const first = await db.recordInteracPending(updated).catch(() => false);
-    if (!first) return resumeStoredCheckout(order.id);
+    try {
+      await (await durableOrders()).recordInteracPending(updated);
+    } catch {
+      return fail(updated, "provider_unavailable");
+    }
   }
-  saveOrder(updated);
   const { announceInteracOrder } = await import("@/lib/payments/interac.server");
   await announceInteracOrder(updated).catch(() => undefined);
   return { ok: true, data: updated };
@@ -594,41 +522,11 @@ export async function cancelOrder(
     if (result && !result.ok) return orderFailure(result.error.code);
   }
 
-  if (isDurable(order)) {
-    // Cancel in PostgreSQL before changing this process's cache. The read above may
-    // be stale: another worker can link a Clover session while this request waits.
-    const updatedAt = new Date().toISOString();
-    const cancelled: InternalOrder = {
-      ...order,
-      status: "CANCELLED",
-      paymentUrl: null,
-      updatedAt,
-      ...(order.paymentMethod === "INTERAC" && order.interac
-        ? {
-            providerStatus: "interac_cancelled",
-            interac: { ...order.interac, status: "cancelled" as const, updatedAt },
-          }
-        : {}),
-    };
-    const db = await durableOrders();
-    let changed: boolean;
-    try {
-      changed = await db.recordUnpaidOutcome(cancelled);
-    } catch {
-      return orderFailure("provider_unavailable");
-    }
-    if (!changed) {
-      const latest = await db.loadDurableOrder(order.id).catch(() => null);
-      if (latest) saveOrder(latest);
-      return orderFailure("not_cancellable");
-    }
-    saveOrder(cancelled);
-    releaseOrderKey(order.idempotencyKey, order.id);
-    return { ok: true, data: cancelled };
-  }
-
   const updated = applyStatus(order.id, "CANCELLED");
-  if (updated) releaseOrderKey(updated.idempotencyKey, updated.id);
+  if (updated) releaseOrderKey(updated.idempotencyKey);
+  if (updated && isDurable(updated)) {
+    await (await durableOrders()).recordUnpaidOutcome(updated).catch(() => undefined);
+  }
   return updated ? { ok: true, data: updated } : orderFailure("order_not_found");
 }
 
@@ -666,10 +564,8 @@ export async function getOrderById(orderId: string): Promise<InternalOrder | nul
       const stored = await (await durableOrders()).loadDurableOrder(orderId);
       if (stored) return saveOrder(stored);
     } catch {
-      // A read failure cannot confirm an outstanding balance.
+      // Database briefly unreachable: this process's copy is the best answer.
     }
-    const cached = readOrder(orderId);
-    return cached ? cachedSummary(cached) : null;
   }
   return readOrder(orderId);
 }
@@ -683,9 +579,7 @@ export async function listOrdersOfTakatakCustomer(takatakSub: string): Promise<I
       // Database briefly unreachable: fall back to this process's copies.
     }
   }
-  return listAllOrders(500)
-    .filter((o) => o.customer.takatakCustomerId === takatakSub)
-    .map((order) => (isDurable(order) ? cachedSummary(order) : order));
+  return listAllOrders(500).filter((o) => o.customer.takatakCustomerId === takatakSub);
 }
 
 export function listCustomerOrders(customerId: string | null, phone: string | null) {

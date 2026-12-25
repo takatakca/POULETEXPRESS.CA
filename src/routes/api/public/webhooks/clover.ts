@@ -1,6 +1,6 @@
 /**
  * Clover Hosted Checkout webhook, at a plain address for the Clover dashboard:
- *   https://pppmtl.com/api/public/webhooks/clover
+ *   https://pouletexpress.ca/api/public/webhooks/clover
  * (`/api/public/webhooks/provider?provider=clover` does the same.) Signature, payment and the single print in Clover
  * are handled in `src/lib/integration/providers/clover/webhook.ts`.
  */

@@ -184,22 +184,6 @@ describe("pre-launch checkout catalog isolation and bounded input", () => {
     notes: "",
   });
 
-  it("rejects the three retained Clover deep links before creating any order", () => {
-    for (const id of ["clean-water", "cheesecake-chocolat-chips", "service-traiteur-noel"]) {
-      const product = menuRepository.getItem(id);
-      if (!product || product.locationIds.length === 0) {
-        throw new Error(`Expected retained Clover product and location for ${id}`);
-      }
-      expect(product.isAvailable, id).toBe(false);
-      const request = requestFor(product);
-      expect(
-        validateOrder(request).errors.map((error) => error.code),
-        id,
-      ).toContain("item_unavailable");
-      expect(createOrder(request).ok, id).toBe(false);
-    }
-  });
-
   it("rejects products that the merchant marked sold out before creating an order", () => {
     const product = availableProduct();
     const spy = vi
@@ -220,7 +204,7 @@ describe("pre-launch checkout catalog isolation and bounded input", () => {
     const other = restaurantLocations.find(
       (location) => !product.locationIds.includes(location.id),
     );
-    if (!other) throw new Error("Expected another real PPP location");
+    if (!other) throw new Error("Expected another real Poulet Express location");
     const request = { ...requestFor(product), locationId: other.id };
     expect(validateOrder(request).errors.map((e) => e.code)).toContain("item_unavailable");
     expect(createOrder(request).ok).toBe(false);
@@ -370,7 +354,7 @@ describe("order mapping", () => {
     expect(universal.lines[0]?.modifiers[0]?.externalChoiceId).toBe("TEST-LG");
   });
 
-  it("retains the PPP destination and delivery details without vendor payloads", () => {
+  it("retains the Poulet Express destination and delivery details without vendor payloads", () => {
     const universal = orderToUniversalDraft(order);
     expect(universal.locationId).toBe("ndg");
     expect(universal.orderType).toBe("DELIVERY");

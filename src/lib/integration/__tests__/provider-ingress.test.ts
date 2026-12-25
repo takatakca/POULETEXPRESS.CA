@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { MAX_WEBHOOK_BYTES } from "../core/webhook-body.server";
 import { Route } from "@/routes/api/public/webhooks/provider";
 
-const endpoint = "https://pppmtl.com/api/public/webhooks/provider?provider=urbanpiper";
+const endpoint = "https://pouletexpress.ca/api/public/webhooks/provider?provider=urbanpiper";
 
 /** Exercise the actual public route without sending a network request. */
 const route = Route as unknown as {
@@ -16,7 +16,7 @@ const route = Route as unknown as {
 };
 const post = route.options.server.handlers.POST;
 
-// UrbanPiper is retired from PPP (PR #23): the route rejects every UrbanPiper
+// UrbanPiper is retired from Poulet Express (PR #23): the route rejects every UrbanPiper
 // call with 410 before the body is read, so the ingress-safety expectations
 // below are stronger than the former HMAC-era ones — nothing is parsed,
 // authenticated or allocated for this provider at all.

@@ -20,13 +20,13 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/menu")({
   head: () => ({
     meta: [
-      { title: "Full Menu — PPP Pizzeria NDG | Chicken, Pizza, Poutine" },
+      { title: "Full Menu — Poulet Express NDG | Wings, Chicken, Poutine" },
       {
         name: "description",
         content:
-          "Browse every PPP Pizzeria NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
+          "Browse every Poulet Express NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
       },
-      { property: "og:title", content: "Full Menu — PPP Pizzeria NDG" },
+      { property: "og:title", content: "Full Menu — Poulet Express NDG" },
       {
         property: "og:description",
         content: "One grid per category. Every product, every option, ready to order.",
@@ -124,19 +124,18 @@ function MenuPage() {
               {t(
                 `${categories.length} categories · ${total} products`,
                 `${categories.length} catégories · ${total} produits`,
-                `${categories.length} categorías · ${total} productos`,
               )}
             </p>
             <div className="mt-1 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3">
               <h1 className="min-w-0 font-display text-3xl uppercase leading-none sm:text-6xl">
-                {t("The full PPP menu", "Le menu PPP complet", "El menú completo de PPP")}
+                {t("The full Poulet Express menu", "Le menu Poulet Express complet")}
               </h1>
               <button
                 onClick={() => openSearch()}
                 className="press-tap inline-flex shrink-0 items-center gap-2 border border-border px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-muted-foreground hover:border-primary hover:text-foreground focus-ppp"
               >
                 <Search className="h-3.5 w-3.5" />
-                {t("Search", "Rechercher", "Buscar")}
+                {t("Search", "Rechercher")}
               </button>
             </div>
           </div>
@@ -149,7 +148,7 @@ function MenuPage() {
           className="no-scrollbar sticky top-14 z-40 flex gap-1.5 overflow-x-auto border-t border-border bg-background/95 px-3 py-2 backdrop-blur-xl sm:px-6 lg:top-24"
         >
           {[
-            { id: "most-ordered", label: t("Most ordered", "Plus commandés", "Los más pedidos") },
+            { id: "most-ordered", label: t("Most ordered", "Plus commandés") },
             ...categories.map((c) => ({ id: c.id, label: localizedName(c, lang) })),
           ].map((c) => (
             <a
@@ -177,19 +176,11 @@ function MenuPage() {
             kicker={
               <>
                 <Flame className="h-3.5 w-3.5" />
-                {t(
-                  "Ordered again and again",
-                  "Commandé encore et encore",
-                  "Los favoritos de nuestros clientes",
-                )}
+                {t("Ordered again and again", "Commandé encore et encore")}
               </>
             }
-            title={t("Most ordered", "Les plus commandés", "Los más pedidos")}
-            count={t(
-              `${popular.length} products`,
-              `${popular.length} produits`,
-              `${popular.length} productos`,
-            )}
+            title={t("Most ordered", "Les plus commandés")}
+            count={t(`${popular.length} products`, `${popular.length} produits`)}
           >
             {popular.map((item, i) => (
               <ProductCard
@@ -197,7 +188,7 @@ function MenuPage() {
                 item={item}
                 index={i}
                 onOpen={setActive}
-                badge={t("Popular", "Populaire", "Popular")}
+                badge={t("Popular", "Populaire")}
               />
             ))}
           </MenuRail>
@@ -212,11 +203,7 @@ function MenuPage() {
                     {localizedName(c, lang)}
                   </h2>
                   <span className="hidden text-[0.6rem] font-bold uppercase tracking-[0.25em] text-muted-foreground sm:inline">
-                    {t(
-                      `${items.length} products`,
-                      `${items.length} produits`,
-                      `${items.length} productos`,
-                    )}
+                    {t(`${items.length} products`, `${items.length} produits`)}
                   </span>
                 </div>
                 <ul className="mx-auto mt-2 grid max-w-[110rem] grid-cols-2 gap-2 px-3 pb-2 pt-1 sm:grid-cols-3 sm:px-6 lg:grid-cols-4 xl:grid-cols-5">

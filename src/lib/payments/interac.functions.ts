@@ -36,7 +36,7 @@ function parse(input: unknown): { orderId: string; action: Action; by: string } 
 export interface BmoBoardStatus {
   /** All BMO settings are present. */
   configured: boolean;
-  /** The restaurant authorized PPP at BMO and the token is still valid. */
+  /** The restaurant authorized Poulet Express at BMO and the token is still valid. */
   connected: boolean;
   /** Setting names still missing (names only, never values). */
   missing: string[];

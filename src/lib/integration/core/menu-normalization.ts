@@ -1,5 +1,5 @@
 /**
- * PPP-owned provider-neutral menu validation and normalization.
+ * Poulet Express-owned provider-neutral menu validation and normalization.
  * Food Hub can reuse these rules without adopting a third-party schema.
  * No credentials, web requests, or changes to the published Clover catalog.
  */
@@ -138,7 +138,7 @@ export interface NormalizedMenu {
   syncedAt: string;
 }
 
-/** Stable PPP IDs and approved-first imagery; no untrusted CDN hotlinking. */
+/** Stable Poulet Express IDs and approved-first imagery; no untrusted CDN hotlinking. */
 export function normalizeMenu(
   menu: UniversalMenu,
   validated: MenuValidationResult,

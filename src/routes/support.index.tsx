@@ -2,26 +2,28 @@ import { useRef } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { LifeBuoy, MapPin, MessageCircleQuestion, Phone } from "lucide-react";
 import { AskPPP } from "@/components/support/ask-ppp";
+import { CallbackSheet } from "@/components/support/callback-sheet";
 import { SupportRouter } from "@/components/support/support-router";
-import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
+import { usePPP } from "@/context/ppp-store";
+import { restaurantLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/support/")({
   head: () => ({
     meta: [
-      { title: "Support | PPP Pizzeria Montréal" },
+      { title: "Support | Poulet Express" },
       {
         name: "description",
         content:
-          "Get help with a PPP order — routed to the right place whether you ordered directly, by phone, or through Uber Eats, DoorDash or SkipTheDishes.",
+          "Get help with a Poulet Express order — routed to the right place whether you ordered directly, by phone, or through Uber Eats, DoorDash or SkipTheDishes.",
       },
-      { property: "og:title", content: "PPP Support" },
+      { property: "og:title", content: "Poulet Express Support" },
       {
         property: "og:description",
-        content: "Find help for PPP Direct, phone and delivery app orders.",
+        content:
+          "Order help, routed intelligently — Poulet Express Direct, phone or marketplace orders.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: canonicalUrl("/support") },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/support") }],
@@ -32,11 +34,7 @@ export const Route = createFileRoute("/support/")({
 function SupportIndexPage() {
   const { t } = usePPP();
   const routerRef = useRef<HTMLDivElement | null>(null);
-  const location = useSelectedRestaurantLocation();
-  function goToSupport() {
-    routerRef.current?.focus({ preventScroll: true });
-    routerRef.current?.scrollIntoView({ block: "start" });
-  }
+  const openLocation = restaurantLocations.find((l) => l.lifecycleStatus === "open");
 
   return (
     <main className="pt-14 lg:pt-24">
@@ -45,42 +43,43 @@ function SupportIndexPage() {
         <div className="mx-auto max-w-[80rem] px-3 py-10 sm:px-6 sm:py-16">
           <p className="flex items-center gap-1.5 font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
             <LifeBuoy className="h-3.5 w-3.5" />
-            {t("PPP support", "Aide PPP", "Ayuda de PPP")}
+            {t("Poulet Express support", "Support Poulet Express")}
           </p>
           <h1 className="mt-2 max-w-2xl font-display text-4xl uppercase leading-[0.9] sm:text-7xl">
-            {t("How can we", "Comment pouvons-nous", "¿Cómo podemos")}
+            {t("How can we", "Comment pouvons-nous")}
             <br />
-            <span className="text-flame">{t("help?", "vous aider?", "ayudarte?")}</span>
+            <span className="text-flame">{t("help?", "vous aider?")}</span>
           </h1>
           <p className="mt-3 max-w-lg text-sm text-muted-foreground">
             {t(
-              "Choose where you placed your order and what you need help with. We’ll show you who to contact.",
-              "Indiquez où vous avez commandé et le problème rencontré pour savoir qui joindre.",
-              "Indica dónde hiciste tu pedido y qué pasó para saber a quién contactar.",
+              "Tell us where you ordered and what happened. We'll route you to Poulet Express directly or straight to the marketplace that owns your order — never a guess.",
+              "Dites-nous où vous avez commandé et ce qui s'est passé. Nous vous dirigerons vers Poulet Express directement ou vers la plateforme responsable de votre commande — jamais une supposition.",
             )}
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <button
               type="button"
-              onClick={goToSupport}
+              onClick={() =>
+                routerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+              }
               className="press-tap inline-flex items-center gap-2 bg-primary px-5 py-3 font-display text-sm uppercase tracking-widest text-primary-foreground focus-ppp"
             >
-              {t("Start support", "Commencer", "Obtener ayuda")}
+              {t("Start support", "Commencer")}
             </button>
             <Link
               to="/faq"
               className="press-tap inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase tracking-widest hover:border-primary focus-ppp"
             >
               <MessageCircleQuestion className="h-4 w-4" />
-              {t("Browse FAQ", "Voir la FAQ", "Preguntas frecuentes")}
+              {t("Browse FAQ", "Voir la FAQ")}
             </Link>
-            {location.lifecycleStatus === "open" && location.phone && (
+            {openLocation?.phone && (
               <a
-                href={`tel:${location.phone.e164}`}
+                href={`tel:${openLocation.phone.e164}`}
                 className="press-tap inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase tracking-widest hover:border-primary focus-ppp"
               >
                 <Phone className="h-4 w-4" />
-                {t("Call PPP", "Appeler PPP", "Llamar a PPP")}
+                {t("Call Poulet Express", "Appeler Poulet Express")}
               </a>
             )}
           </div>
@@ -88,8 +87,12 @@ function SupportIndexPage() {
       </section>
 
       <div className="mx-auto grid max-w-[80rem] gap-4 px-3 py-6 sm:px-6 sm:py-10 lg:grid-cols-2 lg:gap-6">
-        <AskPPP onEscalate={goToSupport} />
-        <div ref={routerRef} tabIndex={-1} className="scroll-mt-28 focus-ppp">
+        <AskPPP
+          onEscalate={() =>
+            routerRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+          }
+        />
+        <div ref={routerRef}>
           <SupportRouter />
         </div>
       </div>
@@ -97,34 +100,28 @@ function SupportIndexPage() {
       <section className="border-t border-border bg-card/40">
         <div className="mx-auto max-w-[80rem] px-3 py-6 sm:px-6 sm:py-10">
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-            {t("Good to know", "Bon à savoir", "Información útil")}
+            {t("Good to know", "Bon à savoir")}
           </p>
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
             <div className="border border-border bg-background p-4">
               <p className="font-display text-sm uppercase leading-tight">
-                {t("Contact PPP", "Joindre PPP", "Contactar con PPP")}
+                {t("Poulet Express handles", "Poulet Express s'occupe de")}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 {t(
-                  "For PPP Direct or phone orders, or questions about the menu and restaurants.",
-                  "Pour les commandes PPP Direct ou par téléphone et les questions sur le menu et les succursales.",
-                  "Para pedidos de PPP Direct o por teléfono y preguntas sobre el menú o las sucursales.",
+                  "Poulet Express Direct orders, phone orders, restaurant/food questions, rewards, gift cards and location questions.",
+                  "Commandes Poulet Express Direct, commandes par téléphone, questions sur le restaurant ou la nourriture, récompenses, cartes-cadeaux et emplacements.",
                 )}
               </p>
             </div>
             <div className="border border-border bg-background p-4">
               <p className="font-display text-sm uppercase leading-tight">
-                {t(
-                  "Contact the delivery app",
-                  "Joindre la plateforme de livraison",
-                  "Contactar con la plataforma de entrega",
-                )}
+                {t("The marketplace handles", "La plateforme s'occupe de")}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 {t(
                   "Order tracking, courier issues, cancellations and refunds for anything ordered on Uber Eats, DoorDash or SkipTheDishes.",
-                  "Pour le suivi, les problèmes de livraison, les annulations et les remboursements de commandes passées sur Uber Eats, DoorDash ou Skip.",
-                  "Para seguimiento, problemas de entrega, cancelaciones y reembolsos de pedidos hechos en Uber Eats, DoorDash o Skip.",
+                  "Le suivi de commande, les problèmes de livreur, les annulations et les remboursements pour tout ce qui est commandé sur Uber Eats, DoorDash ou SkipTheDishes.",
                 )}
               </p>
             </div>
@@ -134,12 +131,11 @@ function SupportIndexPage() {
             className="mt-4 inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-accent underline focus-ppp"
           >
             <MapPin className="h-3.5 w-3.5" />
-            {t(
-              "Find a location’s phone number",
-              "Trouver le numéro d’une succursale",
-              "Buscar el teléfono de una sucursal",
-            )}
+            {t("Find a location's phone number", "Trouver le numéro d'un emplacement")}
           </Link>
+          <div className="mt-4">
+            <CallbackSheet />
+          </div>
         </div>
       </section>
     </main>

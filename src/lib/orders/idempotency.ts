@@ -90,9 +90,7 @@ export function claimOrderKey(
 }
 
 /** An order that failed before any payment page was shown frees its key: the retry is a new order. */
-export function releaseOrderKey(key: string, expectedId?: string): void {
-  // A delayed cancellation must not remove a replacement cart's claim.
-  if (expectedId && claims.get(key)?.orderId !== expectedId) return;
+export function releaseOrderKey(key: string): void {
   claims.delete(key);
 }
 

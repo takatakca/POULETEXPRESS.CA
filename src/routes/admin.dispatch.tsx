@@ -44,11 +44,11 @@ import { MAX_COURIER_TIP_CENTS } from "@/config/delivery-dispatch";
 export const Route = createFileRoute("/admin/dispatch")({
   head: () => ({
     meta: [
-      { title: "Courier dispatch | PPP internal" },
+      { title: "Courier dispatch | Poulet Express internal" },
       { name: "robots", content: "noindex, nofollow" },
       {
         name: "description",
-        content: "Internal courier dispatch for PPP Pizzeria delivery orders.",
+        content: "Internal courier dispatch for Poulet Express delivery orders.",
       },
     ],
   }),
@@ -156,7 +156,7 @@ function DispatchScreen() {
       <header className="flex flex-wrap items-center gap-3 border border-border bg-card p-4">
         <div className="mr-auto">
           <p className="font-display text-xs uppercase tracking-[0.35em] text-accent">
-            PPP internal
+            Poulet Express internal
           </p>
           <h1 className="font-display text-3xl uppercase leading-none sm:text-4xl">
             Courier dispatch

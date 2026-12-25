@@ -1,7 +1,7 @@
 /**
  * Uber Eats marketplace channel.
  *
- * Marketplaces are NOT called from PPP. They are aggregated by the ordering
+ * Marketplaces are NOT called from Poulet Express. They are aggregated by the ordering
  * engine (TAKATAK Food Hub) and, for the customer, they are simply
  * storefront links owned by `src/config/locations.ts`.
  */

@@ -1,15 +1,15 @@
 /**
- * "Sign in with TAKATAK" for pppmtl.com customers (Google, e-mail or phone on takatak.ca). SERVER ONLY.
+ * "Sign in with TAKATAK" for pouletexpress.ca customers (Google, e-mail or phone on takatak.ca). SERVER ONLY.
  *
  * Owner decision 2026-10-31: the customer goes to takatak.ca first (TAKATAK auth), then the account exists on
- * pppmtl.com, then payment on Clover. TAKATAK's Supabase Auth is an OAuth 2.1 / OpenID Connect provider with its
- * consent screen at takatak.ca/oauth/consent (takatakca/takatak-v1, src/lib/auth/oauth-consent.ts). pppmtl.com is
+ * pouletexpress.ca, then payment on Clover. TAKATAK's Supabase Auth is an OAuth 2.1 / OpenID Connect provider with its
+ * consent screen at takatak.ca/oauth/consent (takatakca/takatak-v1, src/lib/auth/oauth-consent.ts). pouletexpress.ca is
  * a confidential client: authorization code + PKCE (S256) + nonce, client_secret_basic at the token endpoint, and
  * the ID token is verified against TAKATAK's published keys (issuer, audience, expiry, nonce).
  *   Endpoints: https://pcjfahhlozsseqqevimi.supabase.co/auth/v1/.well-known/openid-configuration
  *   Guide:     https://supabase.com/docs/guides/auth/oauth-server/oauth-flows
  *
- * TAKATAK stays the identity authority: pppmtl.com keeps only the TAKATAK user id (`sub`) and the contact details
+ * TAKATAK stays the identity authority: pouletexpress.ca keeps only the TAKATAK user id (`sub`) and the contact details
  * in a signed HttpOnly cookie, never a password and never a second master customer record.
  *
  *   TAKATAK_OAUTH_CLIENT_ID, TAKATAK_OAUTH_CLIENT_SECRET   TAKATAK Supabase → Authentication → OAuth Server

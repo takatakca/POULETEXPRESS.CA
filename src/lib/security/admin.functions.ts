@@ -1,4 +1,4 @@
-/** Server actions for temporary PPP operations access. Replace the bootstrap with TAKATAK Auth roles. */
+/** Server actions for temporary Poulet Express operations access. Replace the bootstrap with TAKATAK Auth roles. */
 import { createServerFn } from "@tanstack/react-start";
 
 export const adminAuthStatus = createServerFn({ method: "GET" }).handler(async () => {

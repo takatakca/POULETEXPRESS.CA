@@ -1,60 +1,41 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { FranchiseShell } from "@/components/franchise/franchise-shell";
 import { KitchenView } from "@/components/franchise/brand-store";
-import { KITCHENS, defaultKitchen, type KitchenId } from "@/config/brands";
+import { KITCHENS, defaultKitchen, listKitchens, type KitchenId } from "@/config/brands";
 import { useBrand } from "@/context/brand";
-import { currentBrand, currentOrigin } from "@/lib/brand/current";
+import { currentBrand } from "@/lib/brand/current";
 import { brandsInKitchen } from "@/lib/brand/facts";
 import { kitchenListJsonLd } from "@/lib/brand/schema";
 import { canonicalUrl } from "@/config/site";
-import { directoryKitchens, kitchenLocation, readKitchen } from "@/lib/brand/directory";
+import { currentOrigin } from "@/lib/brand/current";
 
-/** Every restaurant of a kitchen in one list (?cuisine=ndg | st-leonard | hochelaga). */
+/** Every restaurant of a kitchen in one list (?cuisine=ndg | st-leonard). */
 export const Route = createFileRoute("/marques/")({
-  validateSearch: readKitchen,
-  beforeLoad: ({ search }) => {
-    if (
-      currentBrand().id === "ppp" &&
-      search.cuisine &&
-      !directoryKitchens(currentBrand()).includes(search.cuisine)
-    ) {
-      const location = kitchenLocation(search.cuisine);
-      if (location)
-        throw redirect({
-          to: "/locations/$slug",
-          params: { slug: location.slug },
-          statusCode: 302,
-        });
-    }
-  },
+  validateSearch: (search: Record<string, unknown>): { cuisine?: KitchenId | undefined } => ({
+    cuisine:
+      search["cuisine"] === "st-leonard" || search["cuisine"] === "ndg"
+        ? search["cuisine"]
+        : undefined,
+  }),
   head: ({ match }) => {
     const kitchen: KitchenId = defaultKitchen(currentBrand(), match.search.cuisine);
     const k = KITCHENS[kitchen];
     const title = `Tous nos restaurants · ${k.labelFr}, Montréal`;
-    const description = `Consultez les menus, les heures et les options de commande des restaurants de ${k.area} au ${k.street}, ${k.city}.`;
-    const page = canonicalUrl(
-      kitchen === defaultKitchen(currentBrand()) ? "/marques" : "/marques?cuisine=" + kitchen,
-    );
+    const description = `Les restaurants de notre cuisine ${k.area} (${k.street}, ${k.city}) : un seul panier, une seule commande.`;
     return {
       meta: [
         { title },
         { name: "description", content: description },
         { property: "og:title", content: title },
         { property: "og:description", content: description },
-        { property: "og:url", content: page },
+        { property: "og:url", content: canonicalUrl("/marques") },
       ],
-      links: [{ rel: "canonical", href: page }],
+      links: [{ rel: "canonical", href: canonicalUrl("/marques") }],
       scripts: [
         {
           type: "application/ld+json",
           children: JSON.stringify(
-            kitchenListJsonLd(
-              currentOrigin(),
-              brandsInKitchen(kitchen),
-              k.labelFr,
-              page,
-              currentBrand().id === "ppp" ? kitchen : undefined,
-            ),
+            kitchenListJsonLd(currentOrigin(), brandsInKitchen(kitchen), k.labelFr),
           ),
         },
       ],
@@ -66,10 +47,9 @@ export const Route = createFileRoute("/marques/")({
 function KitchenPage() {
   const { cuisine } = Route.useSearch();
   const site = useBrand();
-  const kitchen = defaultKitchen(site, cuisine);
   return (
-    <FranchiseShell pageLocation={site.id === "ppp" ? kitchenLocation(kitchen) : undefined}>
-      <KitchenView kitchen={kitchen} options={directoryKitchens(site)} />
+    <FranchiseShell>
+      <KitchenView kitchen={defaultKitchen(site, cuisine)} options={listKitchens(site)} />
     </FranchiseShell>
   );
 }

@@ -6,7 +6,7 @@ import type { ModifierGroup } from "@/data/catalog-types";
 import { displayGroupName, displayName, groupNameEn, type CloverInventory } from "./catalog";
 
 /**
- * Clover's cross-sell groups ("Accompagnements suggérés", "Boissons suggérées", "Desserts suggérés").
+ * Clover's cross-sell groups ("Accompagnements suggérés", "Breuvages suggérées", "Desserts suggérés").
  * The item sheet already cross-sells once, through its "Complétez votre commande" rail, so these
  * groups never appear as option groups on the sheet.
  */
@@ -27,13 +27,13 @@ export function preparationRank(labelFr: string): number {
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim();
-  // 'Extra sauces' and 'Boisson extra' are extras, not included choices.
+  // 'Extra sauces' and 'Breuvage extra' are extras, not included choices.
   if (/\b(extra|extras|supplement|supplements|ajout|ajouts)\b/.test(label)) return 6;
   if (/^(en )?trio\b|\boption trio\b/.test(label)) return 4;
   if (/^(en )?combo\b|\boption combo\b/.test(label)) return 5;
   if (/sauce|vinaigrette|trempette|coulis/.test(label)) return 1;
   if (/garniture|legume|salade|condiment|crudite|accompagnement|frite/.test(label)) return 2;
-  if (/boisson|breuvage|liqueur|jus|canette|drink/.test(label)) return 3;
+  if (/breuvage|breuvage|liqueur|jus|canette|drink/.test(label)) return 3;
   if (/^\d+/.test(label)) return 0;
   if (/^(choix|format|grandeur|taille|nombre|type|cuisson|pain|pate|assiette|portion)/.test(label))
     return 0;

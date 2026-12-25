@@ -5,7 +5,7 @@
  *   BMO_CLIENT_ID, BMO_CLIENT_SECRET     the app registered on developer.bmo.com (OAuth 2.0, x-client-id)
  *   BMO_API_KEY                          x-api-key (defaults to BMO_CLIENT_ID)
  *   BMO_CREDITOR_ACCOUNT                 the restaurant's BMO account that receives the money (as BMO gives it)
- *   BMO_CREDITOR_NAME                    name shown on the request (default "PPP Pizzeria")
+ *   BMO_CREDITOR_NAME                    name shown on the request (default "Poulet Express")
  *   BMO_ENV                              "sandbox" (default) or "production"
  *   BMO_API_BASE_URL, BMO_OAUTH_BASE_URL sandbox defaults built in; REQUIRED in production (BMO gives them)
  *   BMO_ENCRYPTION_PUBLIC_KEY, BMO_ENCRYPTION_KEY_ID   BMO's public key (PEM) and its id: requests are encrypted
@@ -61,7 +61,7 @@ export function bmoSettings(): BmoSettings {
     clientSecret: env("BMO_CLIENT_SECRET"),
     apiKey: env("BMO_API_KEY") || env("BMO_CLIENT_ID"),
     creditorAccount: env("BMO_CREDITOR_ACCOUNT"),
-    creditorName: env("BMO_CREDITOR_NAME") || "PPP Pizzeria",
+    creditorName: env("BMO_CREDITOR_NAME") || "Poulet Express",
     creditorAgentId: env("BMO_CREDITOR_AGENT_ID") || "001",
     encrypt: !/^(off|false|no|0)$/i.test(env("BMO_PAYLOAD_ENCRYPTION")),
     bmoPublicKey: pem("BMO_ENCRYPTION_PUBLIC_KEY"),

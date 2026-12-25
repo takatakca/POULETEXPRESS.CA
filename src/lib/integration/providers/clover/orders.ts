@@ -1,9 +1,9 @@
 /**
  * Clover order adapters. SERVER ONLY.
  *
- * A PPP order paid online becomes a Clover Hosted Checkout session: the site prices the cart from Clover (live
+ * A Poulet Express order paid online becomes a Clover Hosted Checkout session: the site prices the cart from Clover (live
  * inventory with a REST token, else the committed snapshot), sends one Clover line per cart line (options in the
- * note) and redirects the customer to Clover's payment page. Card data never touches PPP. The order is confirmed
+ * note) and redirects the customer to Clover's payment page. Card data never touches Poulet Express. The order is confirmed
  * by Clover's webhook (webhook.ts), which also titles and prints it in Clover.
  * Pickup, or delivery (flat fee, config/delivery.ts): the restaurant books the courier after payment.
  */
@@ -91,7 +91,7 @@ export function draftLines(draft: UniversalOrderDraft): CheckoutLineInput[] {
 
 /** Short number said to the customer and shown on the Clover ticket. */
 export function websiteOrderNumber(orderId: string): string {
-  return `PPP-${orderId
+  return `PE-${orderId
     .replace(/[^a-z0-9]/gi, "")
     .slice(-5)
     .toUpperCase()}`;
@@ -135,7 +135,7 @@ export const cloverOrderAdapter: OrderAdapter = {
   getOrder: async () => ({
     ok: false,
     code: "invalid_request",
-    message: "Read orders from the PPP order service.",
+    message: "Read orders from the Poulet Express order service.",
   }),
   listOrders: async () => ({ ok: true, data: [] }),
   cancelOrder: async () => ({

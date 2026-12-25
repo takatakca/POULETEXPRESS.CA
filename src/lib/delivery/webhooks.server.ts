@@ -1,11 +1,11 @@
 /**
  * DoorDash Drive and Uber Direct status webhooks. SERVER ONLY.
  *
- *   https://pppmtl.com/api/public/webhooks/doordash   DoorDash sends the Authorization header value configured
+ *   https://pouletexpress.ca/api/public/webhooks/doordash   DoorDash sends the Authorization header value configured
  *       in its Developer Portal (https://developer.doordash.com/en-US/docs/drive/how_to/webhooks); we compare it
  *       with DOORDASH_WEBHOOK_SECRET in constant time. Event fields:
  *       https://developer.doordash.com/en-US/docs/drive/reference/webhooks/ (retried up to 3 times on non-200).
- *   https://pppmtl.com/api/public/webhooks/uber       x-uber-signature (or x-postmates-signature) = HMAC-SHA256
+ *   https://pouletexpress.ca/api/public/webhooks/uber       x-uber-signature (or x-postmates-signature) = HMAC-SHA256
  *       hex of the raw body with UBER_DIRECT_WEBHOOK_SECRET
  *       (https://developer.uber.com/docs/deliveries/guides/webhooks; retried on 5xx / timeout).
  *

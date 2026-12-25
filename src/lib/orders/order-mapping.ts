@@ -1,5 +1,5 @@
 /**
- * PPP internal order -> provider-neutral draft.
+ * Poulet Express internal order -> provider-neutral draft.
  *
  * Provider adapters take the universal draft and shape their own payload, so
  * this file never mentions UrbanPiper. Pure and fully testable.

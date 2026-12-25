@@ -19,25 +19,28 @@ import { getSummariesSync } from "@/lib/reputation/repositories";
 import { NDG_LOCATION_ID, restaurantLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 
+const CANONICAL = canonicalUrl("/around-the-web");
+
 export const Route = createFileRoute("/around-the-web")({
   head: () => ({
     meta: [
-      { title: "Talking About PPP — Around the Web | PPP Pizzeria Montréal" },
+      { title: "Talking About Poulet Express — Around the Web | Poulet Express" },
       {
         name: "description",
         content:
-          "Every place PPP Pizzeria shows up online: Google, review platforms, directories, social accounts, delivery marketplaces, and a history section for the original Montréal-Nord identity.",
+          "Every place Poulet Express shows up online: Google, review platforms, directories, social accounts, delivery marketplaces, and a history section for the original Montréal-Nord identity.",
       },
-      { property: "og:title", content: "Talking About PPP — Around the Web" },
+      { property: "og:title", content: "Talking About Poulet Express — Around the Web" },
       {
         property: "og:description",
-        content: "A single directory of PPP Pizzeria's real online presence, current and historic.",
+        content:
+          "A single directory of Poulet Express's real online presence, current and historic.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: canonicalUrl("/around-the-web") },
+      { property: "og:url", content: CANONICAL },
       { name: "twitter:card", content: "summary" },
     ],
-    links: [{ rel: "canonical", href: canonicalUrl("/around-the-web") }],
+    links: [{ rel: "canonical", href: CANONICAL }],
     scripts: [
       {
         type: "application/ld+json",
@@ -50,7 +53,7 @@ export const Route = createFileRoute("/around-the-web")({
               "@type": "ListItem",
               position: 2,
               name: "Around the Web",
-              item: canonicalUrl("/around-the-web"),
+              item: CANONICAL,
             },
           ],
         }),
@@ -125,8 +128,8 @@ function AroundTheWebPage() {
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
               {t(
-                "PPP doesn't republish customer reviews here. Read them where they were written, on the platforms customers trust.",
-                "PPP ne republie pas les avis ici. Lisez-les là où ils ont été écrits, sur les plateformes de confiance.",
+                "Poulet Express doesn't republish customer reviews here. Read them where they were written, on the platforms customers trust.",
+                "Poulet Express ne republie pas les avis ici. Lisez-les là où ils ont été écrits, sur les plateformes de confiance.",
               )}
             </p>
             <div className="mt-6">
@@ -148,10 +151,10 @@ function AroundTheWebPage() {
 
         <PresenceBand
           eyebrow={t("Follow the kitchen", "Suivez la cuisine")}
-          title={t("PPP, day to day", "PPP, au quotidien")}
+          title={t("Poulet Express, day to day", "Poulet Express, au quotidien")}
           intro={t(
-            "New drops, specials and what's coming out of the fryer — posted by the PPP team on the accounts below.",
-            "Nouveautés, spéciaux et ce qui sort de la friteuse — publiés par l'équipe PPP sur les comptes ci-dessous.",
+            "New drops, specials and what's coming out of the fryer — posted by the Poulet Express team on the accounts below.",
+            "Nouveautés, spéciaux et ce qui sort de la friteuse — publiés par l'équipe Poulet Express sur les comptes ci-dessous.",
           )}
           records={social}
           actionLabel={t("Follow", "Suivre")}
@@ -159,46 +162,21 @@ function AroundTheWebPage() {
 
         <PresenceBand
           eyebrow={t("Order your way", "Commandez à votre façon")}
-          title={t("Where you can order PPP", "Où commander PPP")}
+          title={t("Where you can order Poulet Express", "Où commander Poulet Express")}
           intro={t(
-            "Delivery marketplaces carry the PPP menu too. Prices and fees are set by each platform.",
-            "Les plateformes de livraison proposent aussi le menu PPP. Les prix et frais sont fixés par chaque plateforme.",
+            "Delivery marketplaces carry the Poulet Express menu too. Prices and fees are set by each platform.",
+            "Les plateformes de livraison proposent aussi le menu Poulet Express. Les prix et frais sont fixés par chaque plateforme.",
           )}
           records={ordering}
           actionLabel={t("Order here", "Commander ici")}
         />
 
-        {legacy.length > 0 && (
-          <Reveal as="section" className="mt-16 border-t border-border pt-10">
-            <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-muted-foreground">
-              {t("Where it started", "Là où tout a commencé")}
-            </p>
-            <h2 className="mt-1 font-display text-3xl uppercase leading-none text-muted-foreground sm:text-4xl">
-              {t("The Montréal-Nord chapter", "Le chapitre Montréal-Nord")}
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-              {t(
-                "PPP began on Rue Léger in Montréal-Nord. Those pages still exist online, so we point at them honestly — they belong to that first kitchen, not to the Somerled restaurant serving you today.",
-                "PPP a commencé rue Léger, à Montréal-Nord. Ces pages existent toujours en ligne, alors nous les indiquons honnêtement — elles appartiennent à cette première cuisine, pas au restaurant de Somerled qui vous sert aujourd'hui.",
-              )}
-            </p>
-            <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {legacy.map((r) => (
-                <HistoricalPlatformCard
-                  key={r.id}
-                  record={r}
-                  label={t("First location", "Premier emplacement")}
-                  note={t("Montréal-Nord", "Montréal-Nord")}
-                  actionLabel={t("View archived page", "Voir la page archivée")}
-                />
-              ))}
-            </div>
-          </Reveal>
-        )}
-
         <Reveal as="section" className="mt-16">
           <h2 className="font-display text-2xl uppercase leading-none">
-            {t("Every PPP link, in one place", "Tous les liens PPP, au même endroit")}
+            {t(
+              "Every Poulet Express link, in one place",
+              "Tous les liens Poulet Express, au même endroit",
+            )}
           </h2>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {everything.map((r) => (
@@ -215,8 +193,8 @@ function AroundTheWebPage() {
               </h2>
               <p className="mt-2 max-w-xl text-sm text-muted-foreground">
                 {t(
-                  "Ordering straight from PPP keeps the menu, the prices and the crew all in one place.",
-                  "Commander directement chez PPP garde le menu, les prix et l'équipe au même endroit.",
+                  "Ordering straight from Poulet Express keeps the menu, the prices and the crew all in one place.",
+                  "Commander directement chez Poulet Express garde le menu, les prix et l'équipe au même endroit.",
                 )}
               </p>
             </div>
@@ -231,7 +209,7 @@ function AroundTheWebPage() {
                 to="/locations"
                 className="press-tap inline-flex items-center justify-center border border-border px-5 py-3.5 font-display text-lg uppercase leading-none focus-ppp"
               >
-                {t("Find a PPP", "Trouver un PPP")}
+                {t("Find a Poulet Express", "Trouver un Poulet Express")}
               </Link>
             </div>
           </div>

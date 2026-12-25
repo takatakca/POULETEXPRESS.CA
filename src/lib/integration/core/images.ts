@@ -1,10 +1,10 @@
 /**
  * IMAGE REPOSITORY
  *
- * Provider image URLs are never rendered directly by customer screens. PPP
+ * Provider image URLs are never rendered directly by customer screens. Poulet Express
  * decides what a customer sees, in this order:
  *
- *   1. PPP-owned image (our photography / art direction)   -> "ppp"
+ *   1. Poulet Express-owned image (our photography / art direction)   -> "ppp"
  *   2. cached provider image (once caching is wired)        -> "cached"
  *   3. provider image, only if the host is allow-listed     -> "provider"
  *   4. category fallback                                    -> "fallback"
@@ -23,7 +23,7 @@ export interface ResolvedImage {
 }
 
 export interface ImageResolutionInput {
-  /** Image PPP owns for this product/category, if any. */
+  /** Image Poulet Express owns for this product/category, if any. */
   pppUrl?: string | null;
   /** Locally cached copy of the provider image, if any. */
   cachedUrl?: string | null;

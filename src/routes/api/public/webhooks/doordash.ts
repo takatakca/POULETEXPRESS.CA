@@ -1,6 +1,6 @@
 /**
  * DoorDash Drive delivery status webhook. Register in the DoorDash Developer Portal → Webhooks:
- *   https://pppmtl.com/api/public/webhooks/doordash   (authentication: Basic, value = DOORDASH_WEBHOOK_SECRET)
+ *   https://pouletexpress.ca/api/public/webhooks/doordash   (authentication: Basic, value = DOORDASH_WEBHOOK_SECRET)
  * Authorization check and status mapping: src/lib/delivery/webhooks.server.ts.
  */
 import { createFileRoute } from "@tanstack/react-router";

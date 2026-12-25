@@ -1,6 +1,6 @@
 /**
  * DoorDash marketplace channel. Storefront links only — order and menu sync
- * belong to Food Hub once the direct integration is authorized; PPP still only exposes links.
+ * belong to Food Hub once the direct integration is authorized; Poulet Express still only exposes links.
  */
 
 import type { MarketplaceChannel } from "./types";

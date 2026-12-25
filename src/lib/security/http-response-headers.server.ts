@@ -1,5 +1,5 @@
 /**
- * Conservative security headers for PPP's Nitro/TanStack server responses.
+ * Conservative security headers for Poulet Express's Nitro/TanStack server responses.
  *
  * This is defence in depth, NOT proof of edge/CDN configuration or a security
  * penetration test. Do not introduce a broad script/style CSP here: this app

@@ -1,23 +1,21 @@
-import { ReceiptAmounts } from "@/components/order/receipt-amounts";
-import { OrderLoadState } from "@/components/order/order-load-state";
 import { useEffect, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, Printer, RefreshCw } from "lucide-react";
 import { OrderTimeline } from "@/components/order/order-timeline";
 import { usePPP } from "@/context/ppp-store";
 import { getOrderById, type OrderView } from "@/lib/orders/orders.functions";
-import { awaitingPayment, receiptStatus } from "@/lib/orders/receipt-status";
+import { statusLabel } from "@/lib/orders/status-mapping";
 import { locationById } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/orders/$orderId")({
   head: ({ params }) => ({
     meta: [
-      { title: `Order #${params.orderId} | PPP Pizzeria` },
+      { title: `Order #${params.orderId} | Poulet Express` },
       { name: "robots", content: "noindex" },
-      { name: "description", content: "View your PPP order receipt and live status." },
-      { property: "og:title", content: `PPP Order #${params.orderId}` },
-      { property: "og:description", content: "Your PPP order receipt." },
+      { name: "description", content: "View your Poulet Express order receipt and live status." },
+      { property: "og:title", content: `Poulet Express Order #${params.orderId}` },
+      { property: "og:description", content: "Your Poulet Express order receipt." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -28,13 +26,8 @@ export const Route = createFileRoute("/orders/$orderId")({
 
 function OrderReceiptPage() {
   const { orderId } = Route.useParams();
-  return <OrderReceipt key={orderId} orderId={orderId} />;
-}
-
-function OrderReceipt({ orderId }: { orderId: string }) {
   const { lang, t, tr, reorderToCart, clearCart } = usePPP();
-  const [order, setOrder] = useState<OrderView | null>();
-  const [attempt, setAttempt] = useState(0);
+  const [order, setOrder] = useState<OrderView | null>(null);
   const [error, setError] = useState(false);
   /** A redirect from Clover is not proof of payment: only the signed webhook can mark an order PAID. */
   const [paidReturn, setPaidReturn] = useState(false);
@@ -65,11 +58,11 @@ function OrderReceipt({ orderId }: { orderId: string }) {
             setOrder(result.order);
             // Clover confirms a card payment by webhook within seconds; an Interac e-Transfer can take a while.
             const interac = result.order.paymentMethod === "INTERAC";
-            if (awaitingPayment(result.order) && tries < (interac ? 240 : 30)) {
+            if (result.order.paymentStatus === "UNPAID" && tries < (interac ? 240 : 30)) {
               tries += 1;
               timer = setTimeout(load, interac ? 15_000 : 4000);
             }
-          } else setOrder(null);
+          } else setError(true);
         })
         .catch(() => {
           if (alive) setError(true);
@@ -80,13 +73,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
       alive = false;
       if (timer) clearTimeout(timer);
     };
-  }, [orderId, attempt]);
-
-  function retry() {
-    setError(false);
-    setOrder(undefined);
-    setAttempt((n) => n + 1);
-  }
+  }, [orderId]);
 
   const handleReorder = () => {
     if (!order) return;
@@ -101,7 +88,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
   };
 
   // A missing in-memory order plus ?paid=1 is NOT evidence of payment.
-  if ((error || order === null) && paidReturn) {
+  if (error && paidReturn) {
     return (
       <main className="mx-auto max-w-3xl px-4 pt-24 pb-24 sm:px-6 lg:pt-32">
         <div className="border border-primary bg-card p-8 text-center">
@@ -119,13 +106,6 @@ function OrderReceipt({ orderId }: { orderId: string }) {
               "No pudimos verificar el pago aquí. Guarda tu recibo de Clover, si lo recibiste, y contacta al restaurante para confirmar el pedido antes de recogerlo. Tu carrito se conserva.",
             )}
           </p>
-          <button
-            type="button"
-            className="mt-5 mr-3 min-h-11 border border-border px-5 focus-ppp"
-            onClick={retry}
-          >
-            {tr("orders.retry")}
-          </button>
           <Link
             to="/support/order"
             className="mt-5 inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase leading-none focus-ppp hover:border-primary"
@@ -138,26 +118,12 @@ function OrderReceipt({ orderId }: { orderId: string }) {
     );
   }
 
-  if (error || order === undefined) {
-    return (
-      <main className="mx-auto max-w-3xl px-4 pt-24 pb-24 sm:px-6 lg:pt-32">
-        <OrderLoadState failed={error} retry={retry} />
-      </main>
-    );
-  }
-
-  if (order === null) {
+  if (error || (!order && !error)) {
     return (
       <main className="mx-auto max-w-3xl px-4 pt-24 pb-24 sm:px-6 lg:pt-32">
         <div className="border border-border bg-card p-8 text-center">
           <p className="font-display text-2xl uppercase leading-none">{tr("orders.notFound")}</p>
           <p className="mt-2 text-sm text-muted-foreground">{tr("orders.lookupHint")}</p>
-          <Link
-            to="/support/order"
-            className="mt-3 mr-3 inline-flex min-h-11 items-center underline focus-ppp"
-          >
-            {tr("help.myOrder")}
-          </Link>
           <Link
             to="/orders"
             className="mt-5 inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase leading-none focus-ppp hover:border-primary"
@@ -169,6 +135,8 @@ function OrderReceipt({ orderId }: { orderId: string }) {
       </main>
     );
   }
+
+  if (!order) return null;
 
   const location = locationById(order.locationId);
   const date = new Date(order.createdAt).toLocaleString(
@@ -205,7 +173,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
             {tr("orders.orderNumber")} #{order.orderNumber ?? order.id}
           </h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            {receiptStatus(order, lang)} · {date}
+            {statusLabel(order.status, lang)} · {date}
           </p>
           {order.paymentStatus === "PAID" && (
             <p className="mt-2 text-sm text-primary">
@@ -222,7 +190,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
                   )}
             </p>
           )}
-          {awaitingPayment(order) && order.interac && (
+          {order.paymentStatus === "UNPAID" && order.interac && order.status !== "CANCELLED" && (
             <div className="mt-4 border-2 border-primary p-4 text-sm">
               <p className="font-display text-xl uppercase leading-none">
                 {t(
@@ -234,14 +202,14 @@ function OrderReceipt({ orderId }: { orderId: string }) {
               <p className="mt-2">
                 {order.interac.status === "requested"
                   ? t(
-                      "PPP Pizzeria sent you the request. Accept it in your bank app or from the email.",
-                      "PPP Pizzeria vous a envoyé la demande. Acceptez-la dans votre application bancaire ou depuis le courriel.",
-                      "PPP Pizzeria te envió la solicitud. Acéptala en tu app bancaria o desde el correo.",
+                      "Poulet Express sent you the request. Accept it in your bank app or from the email.",
+                      "Poulet Express vous a envoyé la demande. Acceptez-la dans votre application bancaire ou depuis le courriel.",
+                      "Poulet Express te envió la solicitud. Acéptala en tu app bancaria o desde el correo.",
                     )
                   : t(
-                      "PPP Pizzeria is sending you an Interac e-Transfer request by email. Accept it in your bank app.",
-                      "PPP Pizzeria vous envoie une demande de virement Interac par courriel. Acceptez-la dans votre application bancaire.",
-                      "PPP Pizzeria te envía una solicitud de transferencia Interac por correo. Acéptala en tu app bancaria.",
+                      "Poulet Express is sending you an Interac e-Transfer request by email. Accept it in your bank app.",
+                      "Poulet Express vous envoie une demande de virement Interac par courriel. Acceptez-la dans votre application bancaire.",
+                      "Poulet Express te envía una solicitud de transferencia Interac por correo. Acéptala en tu app bancaria.",
                     )}
               </p>
               {order.interac.payUrl && (
@@ -262,7 +230,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
               </p>
             </div>
           )}
-          {awaitingPayment(order) && !order.interac && (
+          {order.paymentStatus === "UNPAID" && !order.interac && (
             <p className="mt-2 text-sm text-muted-foreground">
               {paidReturn
                 ? t(
@@ -281,7 +249,7 @@ function OrderReceipt({ orderId }: { orderId: string }) {
         </div>
 
         <div className="p-6">
-          <OrderTimeline order={order} />
+          <OrderTimeline status={order.status} />
 
           <dl className="mt-6 grid gap-4 border-b border-border pb-6 sm:grid-cols-2">
             <div>
@@ -319,7 +287,31 @@ function OrderReceipt({ orderId }: { orderId: string }) {
             ))}
           </ul>
 
-          <ReceiptAmounts order={order} lang={lang} />
+          <dl className="mt-6 space-y-2 border-t border-border pt-4">
+            <div className="flex justify-between text-sm">
+              <dt className="text-muted-foreground">{tr("orders.subtotal")}</dt>
+              <dd>${(order.subtotal / 100).toFixed(2)}</dd>
+            </div>
+            <div className="flex justify-between text-sm">
+              <dt className="text-muted-foreground">{tr("orders.tax")}</dt>
+              <dd className="text-muted-foreground">
+                {t(
+                  "Confirmed by the restaurant",
+                  "Confirmées par le restaurant",
+                  "Confirmados por el restaurante",
+                )}
+              </dd>
+            </div>
+            <div className="flex items-baseline justify-between border-t border-border pt-3">
+              <dt className="font-display text-xl uppercase leading-none">{tr("orders.total")}</dt>
+              <dd className="font-display text-3xl leading-none">
+                $
+                {order.total !== null
+                  ? (order.total / 100).toFixed(2)
+                  : `${(order.subtotal / 100).toFixed(2)}+`}
+              </dd>
+            </div>
+          </dl>
 
           <div className="mt-6 flex flex-wrap gap-2">
             <button

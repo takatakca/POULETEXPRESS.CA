@@ -1,5 +1,5 @@
 /**
- * One opt-in invocation of the PPPMTL Clover kitchen outbox.
+ * One opt-in invocation of the Poulet Express Clover kitchen outbox.
  *
  * SERVER ONLY; this is not an auto-running scheduler or a deployed worker.
  * Call only from a trusted server job after TAKATAK has resolved the tenant

@@ -1,5 +1,5 @@
 /**
- * Legacy provider webhook URL. Owner retired UrbanPiper from PPP Pizzeria.
+ * Legacy provider webhook URL. Owner retired UrbanPiper from Poulet Express.
  *
  * Never parse or authenticate an UrbanPiper payload. This endpoint rejects it
  * before the body is read, even when old credentials are still set on a server.

@@ -1,11 +1,11 @@
 /**
- * Provider status / webhook event -> universal PPP order status.
+ * Provider status / webhook event -> universal Poulet Express order status.
  * Pure: this is the unit under test for every provider we ever add.
  */
 
 import type { OrderStatus } from "./types";
 
-/** Canonical webhook event names PPP understands. */
+/** Canonical webhook event names Poulet Express understands. */
 export type ProviderOrderEvent =
   | "ORDER_ACCEPTED"
   | "ORDER_PREPARING"

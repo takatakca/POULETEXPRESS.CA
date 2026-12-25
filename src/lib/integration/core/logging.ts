@@ -1,7 +1,7 @@
 /**
  * integration_events — structured, redacted event log.
  *
- * There is no PPP database, so events are kept in a bounded in-memory ring and
+ * There is no Poulet Express database, so events are kept in a bounded in-memory ring and
  * mirrored to the server console. Payloads are NEVER stored: only a reference
  * (hash/id). Card data, passwords and tokens must never reach this module.
  */
