@@ -265,17 +265,45 @@ export function localizedDescription(
   return entity.descriptionEn;
 }
 
+/**
+ * Accent-free lowercase copy of a label, with the label position of each of its characters. Unlike `normalize`, it
+ * never collapses or trims, so a match found here can be marked at the right place in the original label.
+ */
+function foldWithPositions(label: string) {
+  let folded = "";
+  const spans: Array<[start: number, end: number]> = [];
+  let start = 0;
+  for (const char of label) {
+    const end = start + char.length;
+    const plain = char
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]/g, " ");
+    for (let k = 0; k < plain.length; k++) {
+      folded += plain[k];
+      spans.push([start, end]);
+    }
+    start = end;
+  }
+  return { folded, spans };
+}
+
 /** Splits a label so matched search terms can be emphasized without garish highlighting. */
 export function highlightParts(label: string, terms: string[]) {
   if (terms.length === 0) return [{ text: label, match: false }];
-  const normalizedLabel = normalize(label);
+  const { folded, spans } = foldWithPositions(label);
   const flags = new Array(label.length).fill(false);
   for (const term of terms) {
+    if (!term) continue;
     let from = 0;
-    while (from <= normalizedLabel.length) {
-      const idx = normalizedLabel.indexOf(term, from);
+    while (from <= folded.length) {
+      const idx = folded.indexOf(term, from);
       if (idx === -1) break;
-      for (let k = idx; k < idx + term.length && k < flags.length; k++) flags[k] = true;
+      for (let k = idx; k < idx + term.length; k++) {
+        const [start, end] = spans[k]!;
+        flags.fill(true, start, end);
+      }
       from = idx + term.length;
     }
   }

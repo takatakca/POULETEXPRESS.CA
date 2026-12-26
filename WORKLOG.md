@@ -1,3 +1,5 @@
+2026-12-26 | Claude (mission Matt) | claude/search-highlight-20261226 → PR | fusion, aucun déploiement | Surlignage de recherche décalé corrigé + 4 tests | rien à faire côté code
+
 2026-12-25 | Codex | fix/tanstack-release-20261225 → PR | contrôle CI | Dépendances TanStack épinglées sur la base d47e9b73. Contrôle local du verrou et du JSX réussi. | Vérifier la CI et distinguer la livraison publique.
 
 # WORKLOG
