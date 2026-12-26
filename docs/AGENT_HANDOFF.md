@@ -1,3 +1,7 @@
+## Contrôle TanStack du 25 décembre 2026
+
+Base validée à `d47e9b73f7fa0a77b56f346074532461a295a799`. La branche `fix/tanstack-release-20261225` reprend le correctif de dépendances de la famille PPP. Le contrôle local compare les versions, le verrou et le composant d’erreur avant et après retrait de la seule annotation de type. La CI de la PR doit confirmer la compilation. Le déploiement du domaine et la validation commerciale restent séparés.
+
 ## POULETEXPRESS.CA — PR #4 — 2026-12-21
 
 Sur la tête de départ `3b2ac4fe3c6251a4749599953eaf163f105dff30`, le conflit empêche la CI de PR. La CI complète s’exécute aussi sur les envois à la branche du clone. Conserver le contrôle de PR contre main après réconciliation.
