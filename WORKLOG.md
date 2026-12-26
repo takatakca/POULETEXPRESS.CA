@@ -1,3 +1,5 @@
+2026-12-25 | Codex | fix/tanstack-release-20261225 → PR | contrôle CI | Dépendances TanStack épinglées sur la base d47e9b73. Contrôle local du verrou et du JSX réussi. | Vérifier la CI et distinguer la livraison publique.
+
 # WORKLOG
 
 2026-12-25 | Claude C6 | clone-pppmtl-2026-12-14 → PR #4 | PR #4 | Union refaite avec main a0b6011 comme parent : code commun = main (aucun texte PPP réintroduit), ajouts = docs + annuaire 72 centres non branché à l'interface. | CI de la tête exacte, puis fusion si verte. Brancher l'annuaire = changement visuel, oui de Pierre requis.
